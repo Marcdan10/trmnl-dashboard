@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-11-28T11:41:34+02:00",
+  "modo": "ultimas",
+  "generado": "2026-11-28T19:54:26+02:00",
   "titulares": [
     {
-      "titular": "Así será el nuevo Museu del Barça",
+      "titular": "Los AirPods Pro 3 de Apple que también miden tus pulsaciones bajan de los 200 euros",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-28T01:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256263/asi-sera-nuevo-museu-barca.html"
+      "fecha": "2026-11-28T19:13:38+02:00",
+      "enlace": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261128/1004256694/apple-airpods-pro-3-oferta-amazon-black-friday-mkt-nrt.html"
+    },
+    {
+      "titular": "La lista del Barça para viajar a A Coruña con Rodri, Christensen y una perla del filial",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-28T19:07:58+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256700/lista-barca-viajar-coruna-rodri-christensen-perla-filial.html"
     },
     {
       "titular": "La reina Letizia juega a la boccia en la Zarzuela con 'El Langui'",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/paralimpicos/2026/11/26/reina-letizia-juega-boccia-zarzuela-langui.html"
     },
     {
-      "titular": "El Barça dejará visitar el vestuario del primer equipo en el Spotify Camp Nou",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-28T06:00:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256271/barca-dejara-visitar-vestuario-primer-equipo-spotify-camp-nou.html"
-    },
-    {
       "titular": "McGregor anuncia su regreso: \"La rodilla está a punto y el cuerpo a pleno rendimiento\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/combates-ufc/2026/11/26/mcgregor-anuncia-regreso-rodilla-punto-cuerpo-pleno-rendimiento.html"
     },
     {
-      "titular": "Casadó: \"A los laterales ya les he dicho qué es lo que desquicia a Lamine\"",
+      "titular": "Alex Márquez: \"Marc se va a gusto consigo mismo, en paz\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-28T07:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256317/casado-laterales-les-he-dicho-desquicia-lamine.html"
+      "fecha": "2026-11-28T19:05:58+02:00",
+      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261128/1004256668/alex-marquez.html"
     },
     {
-      "titular": "Marc Márquez: \"Me piden ya el undécimo... quiero saborear Valencia\"",
+      "titular": "14-13. Un gran Terrassa cae tras exigir hasta el último segundo al campeón Olympiacos",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-26T14:59:10+02:00",
-      "enlace": "https://www.marca.com/motor/motogp/gp-valencia/2026/11/26/marc-marquez-me-piden-undecimo-quiero-saborear-valencia.html"
+      "fecha": "2026-11-28T19:04:09+02:00",
+      "enlace": "https://www.mundodeportivo.com/waterpolo/20261128/1004256701/14-13-gran-terrassa-cae-exigir-ultimo-segundo-campeon-olympiacos.html"
     },
     {
-      "titular": "Aitana incendia Instagram: llega su colaboración soñada con un artista de más de 20 millones de oyentes mensuales",
+      "titular": "Elche - Atlético de Madrid, en directo",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-26T14:48:41+02:00",
-      "enlace": "https://www.marca.com/tiramillas/musica/2026/11/26/aitana-incendia-instagram-colaboracion-internacional-esperada-artista-20-millones-oyentes-mensuales-vez-cerca.html"
+      "fecha": "2026-11-28T19:00:08+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261128/1004254717/elche-atletico-madrid-directo-sigue-partido-laliga-ea-sports-vivo.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 19,
+    "antiguedad_minima_min": 40,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 61,
         "error": null,
-        "antiguedad_min": 2655,
+        "antiguedad_min": 3148,
         "descartados_por_gancho": 9
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 138,
+        "items": 137,
         "error": null,
-        "antiguedad_min": 19,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 40,
+        "descartados_por_gancho": 8
       },
       {
         "medio": "Sport",
