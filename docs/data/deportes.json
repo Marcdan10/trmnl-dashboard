@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-11-28T19:54:26+02:00",
+  "modo": "portadas",
+  "generado": "2026-11-29T01:13:41+02:00",
   "titulares": [
     {
-      "titular": "Los AirPods Pro 3 de Apple que también miden tus pulsaciones bajan de los 200 euros",
+      "titular": "El Madrid se la pega contra el muro del Alavés",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-28T19:13:38+02:00",
-      "enlace": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261128/1004256694/apple-airpods-pro-3-oferta-amazon-black-friday-mkt-nrt.html"
-    },
-    {
-      "titular": "La lista del Barça para viajar a A Coruña con Rodri, Christensen y una perla del filial",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-28T19:07:58+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256700/lista-barca-viajar-coruna-rodri-christensen-perla-filial.html"
+      "fecha": "2026-11-28T23:58:32+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261128/1004256810/madrid-pega-muro-alaves-pone-racha.html"
     },
     {
       "titular": "La reina Letizia juega a la boccia en la Zarzuela con 'El Langui'",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/paralimpicos/2026/11/26/reina-letizia-juega-boccia-zarzuela-langui.html"
     },
     {
+      "titular": "Así fue la acción por la que Bellingham fue expulsado tras intervenir el VAR",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-29T00:13:41+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261128/1004256812/asi-accion-bellingham-expulsado-intervenir-var.html"
+    },
+    {
       "titular": "McGregor anuncia su regreso: \"La rodilla está a punto y el cuerpo a pleno rendimiento\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/combates-ufc/2026/11/26/mcgregor-anuncia-regreso-rodilla-punto-cuerpo-pleno-rendimiento.html"
     },
     {
-      "titular": "Alex Márquez: \"Marc se va a gusto consigo mismo, en paz\"",
+      "titular": "Marc Márquez: \"Me piden ya el undécimo... quiero saborear Valencia\"",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-11-28T19:05:58+02:00",
-      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261128/1004256668/alex-marquez.html"
+      "fecha": "2026-11-26T14:59:10+02:00",
+      "enlace": "https://www.marca.com/motor/motogp/gp-valencia/2026/11/26/marc-marquez-me-piden-undecimo-quiero-saborear-valencia.html"
     },
     {
-      "titular": "14-13. Un gran Terrassa cae tras exigir hasta el último segundo al campeón Olympiacos",
+      "titular": "1-0: Mérida hace olvidar a Alcaraz poniendo a España a tiro de semifinales",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-28T19:04:09+02:00",
-      "enlace": "https://www.mundodeportivo.com/waterpolo/20261128/1004256701/14-13-gran-terrassa-cae-exigir-ultimo-segundo-campeon-olympiacos.html"
+      "fecha": "2026-11-26T19:50:51+02:00",
+      "enlace": "https://www.mundodeportivo.com/tenis/copa-davis/20261126/1004255943/1-0-merida-olvidar-alcaraz-poniendo-espana-tiro-semifinales.html"
     },
     {
-      "titular": "Elche - Atlético de Madrid, en directo",
+      "titular": "Aitana incendia Instagram: llega su colaboración soñada con un artista de más de 20 millones de oyentes mensuales",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-11-28T19:00:08+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261128/1004254717/elche-atletico-madrid-directo-sigue-partido-laliga-ea-sports-vivo.html"
+      "fecha": "2026-11-26T14:48:41+02:00",
+      "enlace": "https://www.marca.com/tiramillas/musica/2026/11/26/aitana-incendia-instagram-colaboracion-internacional-esperada-artista-20-millones-oyentes-mensuales-vez-cerca.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 40,
+    "antiguedad_minima_min": 25,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 61,
         "error": null,
-        "antiguedad_min": 3148,
+        "antiguedad_min": 3468,
         "descartados_por_gancho": 9
       },
       {
@@ -99,9 +99,9 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 137,
+        "items": 144,
         "error": null,
-        "antiguedad_min": 40,
+        "antiguedad_min": 25,
         "descartados_por_gancho": 8
       },
       {

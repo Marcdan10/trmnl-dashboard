@@ -1,17 +1,53 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-11-28T19:54:33+02:00",
+  "modo": "portadas",
+  "generado": "2026-11-29T01:13:47+02:00",
   "titulares": [
     {
-      "titular": "Una eco vascular de cuello y piernas podría indicar placas coronarias en asintomáticos con calcio coronario cero",
+      "titular": "Europa abre consulta sobre los requisitos para vales de exclusividad en antibióticos",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-28T21:58:16+02:00",
+      "enlace": "https://diariofarma.com/2026/11/28/europa-abre-consulta-sobre-los-requisitos-para-vales-de-exclusividad-en-antibioticos"
+    },
+    {
+      "titular": "La reserva estratégica no termina en el almacén",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-27T15:05:22+02:00",
+      "enlace": "https://elglobalfarma.com/opinion/editorial/carta-del-editor/la-reserva-estrategica-no-termina-en-el-almacen/"
+    },
+    {
+      "titular": "Redes territoriales, interconexión, IA... la sanidad se reformula para dejar atrás el hospitalocentrismo",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-11-28T19:13:31+02:00",
-      "enlace": "https://www.redaccionmedica.com/innovacion/avances/20261128/una-eco-vascular-de-cuello-piernas-podria-indicar-placas-coronarias-en-asintomaticos-con-calcio-coronario-cero/366543_0.html"
+      "fecha": "2026-11-28T18:56:21+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/20261128/redes-territoriales-interconexion-ia-la-sanidad-se-reformula-para-dejar-atras-el-hospitalocentrismo/366982_0.html"
+    },
+    {
+      "titular": "El COF de Córdoba entrega su Insignia de Oro a Práxedes Cruz y reconoce a las farmacias de Adamuz",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-28T21:29:13+02:00",
+      "enlace": "https://diariofarma.com/2026/11/28/el-cof-de-cordoba-entrega-su-insignia-de-oro-al-expresidente-praxedes-cruz-padilla"
+    },
+    {
+      "titular": "Por fin, un convenio para la farmacia",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-27T14:35:04+02:00",
+      "enlace": "https://elglobalfarma.com/opinion/editorial/por-fin-un-convenio-farmacia/"
     },
     {
       "titular": "España prepara un nuevo modelo de dispensación de la PrEP inyectable más allá del hospital",
@@ -30,42 +66,6 @@
       "consenso": 1,
       "fecha": "2026-11-28T11:22:09+02:00",
       "enlace": "https://diariofarma.com/2026/11/28/espana-renueva-su-convenio-para-financiar-el-consorcio-europeo-eu-openscreen-eric"
-    },
-    {
-      "titular": "Recops suma 340.000 productos comunicados y 1.700 empresas antes del cierre del plazo",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-27T18:23:50+02:00",
-      "enlace": "https://diariofarma.com/2026/11/27/recops-suma-340-000-productos-comunicados-y-1-700-empresas-antes-del-cierre-del-plazo"
-    },
-    {
-      "titular": "La reserva estratégica no termina en el almacén",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-27T15:05:22+02:00",
-      "enlace": "https://elglobalfarma.com/opinion/editorial/carta-del-editor/la-reserva-estrategica-no-termina-en-el-almacen/"
-    },
-    {
-      "titular": "Por fin, un convenio para la farmacia",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-27T14:35:04+02:00",
-      "enlace": "https://elglobalfarma.com/opinion/editorial/por-fin-un-convenio-farmacia/"
-    },
-    {
-      "titular": "Redes territoriales, interconexión, IA... la sanidad se reformula para dejar atrás el hospitalocentrismo",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-28T18:56:21+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/20261128/redes-territoriales-interconexion-ia-la-sanidad-se-reformula-para-dejar-atras-el-hospitalocentrismo/366982_0.html"
     }
   ],
   "salud": {
@@ -76,7 +76,7 @@
       "AEMPS",
       "EMA"
     ],
-    "antiguedad_minima_min": 40,
+    "antiguedad_minima_min": 195,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -84,7 +84,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 512,
+        "antiguedad_min": 195,
         "descartados_por_gancho": 0
       },
       {
@@ -93,7 +93,7 @@
         "ok": true,
         "items": 9,
         "error": null,
-        "antiguedad_min": 1729,
+        "antiguedad_min": 2048,
         "descartados_por_gancho": 1
       },
       {
@@ -102,7 +102,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 40,
+        "antiguedad_min": 360,
         "descartados_por_gancho": 0
       },
       {
