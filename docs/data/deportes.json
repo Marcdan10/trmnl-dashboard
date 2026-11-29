@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-11-29T05:52:27+02:00",
+  "modo": "ultimas",
+  "generado": "2026-11-29T14:51:46+02:00",
   "titulares": [
     {
-      "titular": "El Madrid se la pega contra el muro del Alavés",
+      "titular": "Artemis sorprende y gana el Rolex SailGP",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-28T23:58:32+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261128/1004256810/madrid-pega-muro-alaves-pone-racha.html"
+      "fecha": "2026-11-29T14:25:51+02:00",
+      "enlace": "https://www.mundodeportivo.com/vela/20261129/1004256961/artemis-sorprende-gana-rolex-sailgp.html"
+    },
+    {
+      "titular": "¿A qué hora se saben los resultados de las elecciones del 29N?",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-29T14:18:46+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004256956/hora-resultados-elecciones-29n-dct.html"
     },
     {
       "titular": "La reina Letizia juega a la boccia en la Zarzuela con 'El Langui'",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/paralimpicos/2026/11/26/reina-letizia-juega-boccia-zarzuela-langui.html"
     },
     {
-      "titular": "Así fue la acción por la que Bellingham fue expulsado tras intervenir el VAR",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-29T00:13:41+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261128/1004256812/asi-accion-bellingham-expulsado-intervenir-var.html"
-    },
-    {
       "titular": "McGregor anuncia su regreso: \"La rodilla está a punto y el cuerpo a pleno rendimiento\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/combates-ufc/2026/11/26/mcgregor-anuncia-regreso-rodilla-punto-cuerpo-pleno-rendimiento.html"
     },
     {
-      "titular": "Marc Márquez: \"Me piden ya el undécimo... quiero saborear Valencia\"",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-26T14:59:10+02:00",
-      "enlace": "https://www.marca.com/motor/motogp/gp-valencia/2026/11/26/marc-marquez-me-piden-undecimo-quiero-saborear-valencia.html"
-    },
-    {
-      "titular": "1-0: Mérida hace olvidar a Alcaraz poniendo a España a tiro de semifinales",
+      "titular": "El gran señalado en la derrota del Real Madrid",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-26T19:50:51+02:00",
-      "enlace": "https://www.mundodeportivo.com/tenis/copa-davis/20261126/1004255943/1-0-merida-olvidar-alcaraz-poniendo-espana-tiro-semifinales.html"
+      "fecha": "2026-11-29T14:12:29+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261129/1004256944/gran-senalado-derrota-real-madrid.html"
     },
     {
-      "titular": "Aitana incendia Instagram: llega su colaboración soñada con un artista de más de 20 millones de oyentes mensuales",
+      "titular": "La psicología habla de las personas que todavía escriben a papel la lista de la compra",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-26T14:48:41+02:00",
-      "enlace": "https://www.marca.com/tiramillas/musica/2026/11/26/aitana-incendia-instagram-colaboracion-internacional-esperada-artista-20-millones-oyentes-mensuales-vez-cerca.html"
+      "fecha": "2026-11-29T14:10:30+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004256955/psicologia-dice-personas-escriben-lista-compra-papel-no-anticuadas-procesamiento-mental-distinto-dct.html"
+    },
+    {
+      "titular": "Manu González, campeón del mundo de Moto2 tras un final de infarto y por solo 2,5 puntos",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-29T14:06:43+02:00",
+      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261129/1004256954/manu-gonzalez-campeon-mundo-moto2-final-infarto-2-5-puntos.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 267,
+    "antiguedad_minima_min": 25,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 61,
         "error": null,
-        "antiguedad_min": 3746,
+        "antiguedad_min": 4286,
         "descartados_por_gancho": 9
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 144,
+        "items": 136,
         "error": null,
-        "antiguedad_min": 267,
-        "descartados_por_gancho": 8
+        "antiguedad_min": 25,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "Sport",

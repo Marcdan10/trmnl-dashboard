@@ -1,9 +1,27 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "portadas",
-  "generado": "2026-11-29T05:52:32+02:00",
+  "modo": "ultimas",
+  "generado": "2026-11-29T14:51:52+02:00",
   "titulares": [
+    {
+      "titular": "Una oportunidad perdida para ordenar las homologaciones médicas",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-29T13:41:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/opinion/20261129/una-oportunidad-perdida-para-ordenar-las-homologaciones-medicas/367143_12.html"
+    },
+    {
+      "titular": "La Veterinaria redefine su rol en los toros: \"Hay que reforzar nuestras funciones para el bienestar animal\"",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-29T13:11:37+02:00",
+      "enlace": "https://www.redaccionmedica.com/salud-animal/20261129/la-veterinaria-redefine-su-rol-en-los-toros-hay-que-reforzar-nuestras-funciones-para-el-bienestar-animal/366341_0.html"
+    },
     {
       "titular": "Europa abre consulta sobre los requisitos para vales de exclusividad en antibióticos",
       "medios": [
@@ -12,24 +30,6 @@
       "consenso": 1,
       "fecha": "2026-11-28T21:58:16+02:00",
       "enlace": "https://diariofarma.com/2026/11/28/europa-abre-consulta-sobre-los-requisitos-para-vales-de-exclusividad-en-antibioticos"
-    },
-    {
-      "titular": "La reserva estratégica no termina en el almacén",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-27T15:05:22+02:00",
-      "enlace": "https://elglobalfarma.com/opinion/editorial/carta-del-editor/la-reserva-estrategica-no-termina-en-el-almacen/"
-    },
-    {
-      "titular": "Redes territoriales, interconexión, IA... la sanidad se reformula para dejar atrás el hospitalocentrismo",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-28T18:56:21+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/20261128/redes-territoriales-interconexion-ia-la-sanidad-se-reformula-para-dejar-atras-el-hospitalocentrismo/366982_0.html"
     },
     {
       "titular": "El COF de Córdoba entrega su Insignia de Oro a Práxedes Cruz y reconoce a las farmacias de Adamuz",
@@ -41,6 +41,15 @@
       "enlace": "https://diariofarma.com/2026/11/28/el-cof-de-cordoba-entrega-su-insignia-de-oro-al-expresidente-praxedes-cruz-padilla"
     },
     {
+      "titular": "La reserva estratégica no termina en el almacén",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-27T15:05:22+02:00",
+      "enlace": "https://elglobalfarma.com/opinion/editorial/carta-del-editor/la-reserva-estrategica-no-termina-en-el-almacen/"
+    },
+    {
       "titular": "Por fin, un convenio para la farmacia",
       "medios": [
         "El Global"
@@ -50,22 +59,13 @@
       "enlace": "https://elglobalfarma.com/opinion/editorial/por-fin-un-convenio-farmacia/"
     },
     {
-      "titular": "España prepara un nuevo modelo de dispensación de la PrEP inyectable más allá del hospital",
+      "titular": "El modelo sanitario en Colombia: ante la encrucijada de reformar o refundar",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-11-28T18:57:33+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261128/espana-prepara-un-nuevo-modelo-de-dispensacion-la-prep-inyectable-mas-alla-del-hospital/366568_0.html"
-    },
-    {
-      "titular": "España renueva su convenio para financiar el consorcio europeo Openscreen-Eric",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-28T11:22:09+02:00",
-      "enlace": "https://diariofarma.com/2026/11/28/espana-renueva-su-convenio-para-financiar-el-consorcio-europeo-eu-openscreen-eric"
+      "fecha": "2026-11-29T10:39:50+02:00",
+      "enlace": "https://www.redaccionmedica.com/opinion/20261129/el-modelo-sanitario-en-colombia-ante-la-encrucijada-de-reformar-refundar/366944_12.html"
     }
   ],
   "salud": {
@@ -76,7 +76,7 @@
       "AEMPS",
       "EMA"
     ],
-    "antiguedad_minima_min": 474,
+    "antiguedad_minima_min": 70,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -84,7 +84,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 474,
+        "antiguedad_min": 1013,
         "descartados_por_gancho": 0
       },
       {
@@ -93,17 +93,17 @@
         "ok": true,
         "items": 9,
         "error": null,
-        "antiguedad_min": 2327,
+        "antiguedad_min": 2866,
         "descartados_por_gancho": 1
       },
       {
         "medio": "Redacción Médica",
         "url": "https://www.redaccionmedica.com/rss/",
         "ok": true,
-        "items": 30,
+        "items": 29,
         "error": null,
-        "antiguedad_min": 638,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 70,
+        "descartados_por_gancho": 1
       },
       {
         "medio": "PMFarma",
