@@ -2,25 +2,25 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "ultimas",
-  "generado": "2026-11-29T14:51:46+02:00",
+  "generado": "2026-11-29T23:05:12+02:00",
   "titulares": [
     {
-      "titular": "Artemis sorprende y gana el Rolex SailGP",
+      "titular": "Duro comunicado del Manchester City contra el arbitraje ante el Arsenal",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T14:25:51+02:00",
-      "enlace": "https://www.mundodeportivo.com/vela/20261129/1004256961/artemis-sorprende-gana-rolex-sailgp.html"
+      "fecha": "2026-11-29T22:54:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261129/1004257121/duro-comunicado-manchester-city-arbitraje-arsenal.html"
     },
     {
-      "titular": "¿A qué hora se saben los resultados de las elecciones del 29N?",
+      "titular": "Hay 'caso Cherki' en el City: ni convocado ante el Arsenal",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T14:18:46+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004256956/hora-resultados-elecciones-29n-dct.html"
+      "fecha": "2026-11-29T22:51:53+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261129/1004257115/cherki.html"
     },
     {
       "titular": "La reina Letizia juega a la boccia en la Zarzuela con 'El Langui'",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/combates-ufc/2026/11/26/mcgregor-anuncia-regreso-rodilla-punto-cuerpo-pleno-rendimiento.html"
     },
     {
-      "titular": "El gran señalado en la derrota del Real Madrid",
+      "titular": "¡Último día del Black Friday! Estas son las ofertas que todavía puedes aprovechar: tecnología, hogar, moda y mucho más",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T14:12:29+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261129/1004256944/gran-senalado-derrota-real-madrid.html"
+      "fecha": "2026-11-29T22:44:02+02:00",
+      "enlace": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261129/1004256371/ultimo-dia-black-friday-son-ofertas-todavia-puedes-aprovechar-tecnologia-hogar-moda.html"
     },
     {
-      "titular": "La psicología habla de las personas que todavía escriben a papel la lista de la compra",
+      "titular": "Mourinho entra en el Top-5 del Madrid en una noche amarga",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T14:10:30+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004256955/psicologia-dice-personas-escriben-lista-compra-papel-no-anticuadas-procesamiento-mental-distinto-dct.html"
+      "fecha": "2026-11-29T22:43:35+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261129/1004257113/mourinho-entra-top-5-madrid-noche-amarga.html"
     },
     {
-      "titular": "Manu González, campeón del mundo de Moto2 tras un final de infarto y por solo 2,5 puntos",
+      "titular": "El Casademont Zaragoza y Valencia Basket no fallan: así queda la clasificación",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T14:06:43+02:00",
-      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261129/1004256954/manu-gonzalez-campeon-mundo-moto2-final-infarto-2-5-puntos.html"
+      "fecha": "2026-11-29T22:41:16+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/liga-femenina/20261129/1004257116/casademont-zaragoza-valencia-basket-no-fallan-asi-queda-clasificacion-liga-femenina-endesa-novena-jornada.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 25,
+    "antiguedad_minima_min": 11,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 61,
         "error": null,
-        "antiguedad_min": 4286,
+        "antiguedad_min": 4779,
         "descartados_por_gancho": 9
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 136,
+        "items": 149,
         "error": null,
-        "antiguedad_min": 25,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 11,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",

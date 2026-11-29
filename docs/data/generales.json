@@ -2,62 +2,61 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-11-29T14:51:42+02:00",
+  "generado": "2026-11-29T23:05:08+02:00",
   "titulares": [
     {
-      "titular": "Elecciones generales 29N, en directo | Sánchez ve “una movilización histórica” y Feijóo pide a los españoles que “voten con memoria”",
-      "medios": [
-        "El País",
-        "La Vanguardia"
-      ],
-      "consenso": 2,
-      "fecha": "2026-11-29T14:42:45+02:00",
-      "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html"
-    },
-    {
-      "titular": "De romper calentadores en los boxes a tocar el cielo: Manu González, campeón del mundo de Moto2",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-29T14:35:16+02:00",
-      "enlace": "https://www.abc.es/deportes/motos/romper-calentadores-boxes-tocar-cielo-manu-gonzalez-20261122125906-nt.html"
-    },
-    {
-      "titular": "Los candidatos ejercen su derecho al voto en una jornada sin sobresaltos",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-29T14:16:26+02:00",
-      "enlace": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html"
-    },
-    {
-      "titular": "Pedro Pascal, sobre la separación de su madre de niño por la dictadura en Chile: “He estado en terapia durante la mayor parte de mi vida adulta”",
+      "titular": "Italia - España en directo, la final de la Copa Davis en vivo | Musetti y Vavassori ganan el primer set",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T13:53:35+02:00",
-      "enlace": "https://elpais.com/gente/2026-11-29/pedro-pascal-sobre-la-separacion-de-su-madre-de-nino-por-la-dictadura-en-chile-he-estado-en-terapia-durante-la-mayor-parte-de-mi-vida-adulta.html"
+      "fecha": "2026-11-29T23:00:48+02:00",
+      "enlace": "https://elpais.com/deportes/tenis/2026-11-29/italia-espana-en-directo-la-final-de-la-copa-davis-en-vivo.html"
     },
     {
-      "titular": "Pedro Pascal reconoce haber tenido pensamientos suicidas",
+      "titular": "El PP y Vox consolidan la mayoría absoluta con 185 escaños, al 50% escrutado",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-29T22:55:39+02:00",
+      "enlace": "https://www.abc.es/espana/pp-vox-superan-mayoria-absoluta-escrutado-20261129213327-nt.html"
+    },
+    {
+      "titular": "Resultados de las elecciones generales 29N, en directo | Con el 50% del voto el PP y Vox sumarían 185 escaños",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-29T22:55:35+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html"
+    },
+    {
+      "titular": "Calculadora de pactos: ¿quién puede gobernar?",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-29T22:52:28+02:00",
+      "enlace": "https://www.abc.es/espana/elecciones-29n-candidato-puede-formar-gobierno-20261129210147-nt.html"
+    },
+    {
+      "titular": "El escrutinio, en directo | PP, Vox y UPN suman 183 escaños con un 33% escrutado",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T13:23:23+02:00",
-      "enlace": "https://www.lavanguardia.com/gente/20261129/11696245/pedro-pascal-reconoce-haber-tenido-pensamientos-suicidas.html"
+      "fecha": "2026-11-29T22:37:13+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html"
     },
     {
-      "titular": "Marc Márquez correrá su última carrera con moto y casco dorados",
+      "titular": "Un matrimonio muere por inhalación de humo en el incendio de su casa en Lleida",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T12:59:48+02:00",
-      "enlace": "https://www.lavanguardia.com/deportes/motociclismo/20261129/11696231/ducati-imita-marc-marquez-le-despide-carteles-hiciste-toca-cielo-dos-veces.html"
+      "fecha": "2026-11-29T22:11:47+02:00",
+      "enlace": "https://www.lavanguardia.com/local/lleida/20261129/11696412/dos-muertos-vivienda-lleida-combustion-latente-monoxido-carbono.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -75,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 8,
+    "antiguedad_minima_min": 4,
     "detalle": [
       {
         "medio": "RTVE",
@@ -83,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2352346,
+        "antiguedad_min": 2352840,
         "descartados_por_gancho": 0
       },
       {
@@ -91,35 +90,35 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 500",
+        "error": "HTTP 429",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 138,
+        "items": 128,
         "error": null,
-        "antiguedad_min": 8,
-        "descartados_por_gancho": 9
+        "antiguedad_min": 4,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 138,
+        "items": 132,
         "error": null,
-        "antiguedad_min": 71,
-        "descartados_por_gancho": 21
+        "antiguedad_min": 27,
+        "descartados_por_gancho": 18
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 24,
+        "items": 22,
         "error": null,
-        "antiguedad_min": 16,
-        "descartados_por_gancho": 1
+        "antiguedad_min": 9,
+        "descartados_por_gancho": 3
       }
     ]
   }
