@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-11-30T04:49:46+02:00",
+  "modo": "ultimas",
+  "generado": "2026-11-30T14:48:10+02:00",
   "titulares": [
     {
-      "titular": "El PP de Feijóo gana las elecciones y sumaría con Vox para gobernar",
+      "titular": "Manu González, el campeón más ajustado de la historia que tuvo que aprender de dos golpes de los que pocos se levantan",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-30T00:36:02+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004257125/pp-alberto-nunez-feijoo-gana-elecciones-generales-sumaria-vox-echar-sanchez-gobierno-dct.html"
+      "fecha": "2026-11-30T14:23:33+02:00",
+      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261130/1004257296/manu-gonzalez-campeon-ajustado-historia-tuvo-aprender-dos-golpes-poca-gente-levanta.html"
+    },
+    {
+      "titular": "Pellegrini puede cambiar a diez u once jugadores en Almendralejo",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-30T14:20:01+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/betis/20261130/1004257347/pellegrini-cambiar-diez-u-once-jugadores-almendralejo.html"
     },
     {
       "titular": "La reina Letizia juega a la boccia en la Zarzuela con 'El Langui'",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/paralimpicos/2026/11/26/reina-letizia-juega-boccia-zarzuela-langui.html"
     },
     {
-      "titular": "Feijóo celebra su victoria: \"Vamos con fuerza, vamos con ganas\"",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-30T01:23:49+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/elecciones/20261130/1004257185/feijoo-celebra-victoria-fuerza-ganas.html"
-    },
-    {
       "titular": "McGregor anuncia su regreso: \"La rodilla está a punto y el cuerpo a pleno rendimiento\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/combates-ufc/2026/11/26/mcgregor-anuncia-regreso-rodilla-punto-cuerpo-pleno-rendimiento.html"
     },
     {
-      "titular": "Pedro Sánchez da la cara: \"Las urnas han hablado y los demócratas vamos a acatar su resultado\"",
+      "titular": "Simeone cuida a Barrios para el Barcelona",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-30T00:49:56+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004257165/pedro-sanchez-da-cara-perder-elecciones-urnas-han-hablado-democratas-acatar-resultado-enciendan-motosierra-estaremos-enfrente-dct.html"
+      "fecha": "2026-11-30T14:17:18+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261130/1004257348/simeone-cuida-barrios-barcelona.html"
     },
     {
-      "titular": "Marc Márquez: \"Me piden ya el undécimo... quiero saborear Valencia\"",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-26T14:59:10+02:00",
-      "enlace": "https://www.marca.com/motor/motogp/gp-valencia/2026/11/26/marc-marquez-me-piden-undecimo-quiero-saborear-valencia.html"
-    },
-    {
-      "titular": "Abascal, tras arrasar en las elecciones: \"Misión cumplida. Se va porque le hemos echado todos\"",
+      "titular": "Adrián Fresneda se mete en la final de la Copa del Mundo de Uzbekistán en 85 kilos",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-30T00:29:28+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004257151/santiago-abascal-rompe-silencio-pronuncia-primera-vez-arrasar-elecciones-mision-cumplida-le-hemos-echado-todos-dct.html"
+      "fecha": "2026-11-30T14:16:41+02:00",
+      "enlace": "https://www.mundodeportivo.com/boxeo/20261130/1004257350/adrian-fresneda-mete-final-copa-mundo-uzbekistan-85-kilos.html"
+    },
+    {
+      "titular": "Ya hay fecha y hora para el Barça-Real Sociedad",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-30T14:14:56+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 193,
+    "antiguedad_minima_min": 24,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 61,
         "error": null,
-        "antiguedad_min": 5124,
+        "antiguedad_min": 5722,
         "descartados_por_gancho": 9
       },
       {
@@ -99,9 +99,9 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 152,
+        "items": 141,
         "error": null,
-        "antiguedad_min": 193,
+        "antiguedad_min": 24,
         "descartados_por_gancho": 6
       },
       {
