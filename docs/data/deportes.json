@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-11-29T23:05:12+02:00",
+  "modo": "portadas",
+  "generado": "2026-11-30T04:49:46+02:00",
   "titulares": [
     {
-      "titular": "Duro comunicado del Manchester City contra el arbitraje ante el Arsenal",
+      "titular": "El PP de Feijóo gana las elecciones y sumaría con Vox para gobernar",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T22:54:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261129/1004257121/duro-comunicado-manchester-city-arbitraje-arsenal.html"
-    },
-    {
-      "titular": "Hay 'caso Cherki' en el City: ni convocado ante el Arsenal",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-29T22:51:53+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261129/1004257115/cherki.html"
+      "fecha": "2026-11-30T00:36:02+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004257125/pp-alberto-nunez-feijoo-gana-elecciones-generales-sumaria-vox-echar-sanchez-gobierno-dct.html"
     },
     {
       "titular": "La reina Letizia juega a la boccia en la Zarzuela con 'El Langui'",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/paralimpicos/2026/11/26/reina-letizia-juega-boccia-zarzuela-langui.html"
     },
     {
+      "titular": "Feijóo celebra su victoria: \"Vamos con fuerza, vamos con ganas\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-30T01:23:49+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/elecciones/20261130/1004257185/feijoo-celebra-victoria-fuerza-ganas.html"
+    },
+    {
       "titular": "McGregor anuncia su regreso: \"La rodilla está a punto y el cuerpo a pleno rendimiento\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/combates-ufc/2026/11/26/mcgregor-anuncia-regreso-rodilla-punto-cuerpo-pleno-rendimiento.html"
     },
     {
-      "titular": "¡Último día del Black Friday! Estas son las ofertas que todavía puedes aprovechar: tecnología, hogar, moda y mucho más",
+      "titular": "Pedro Sánchez da la cara: \"Las urnas han hablado y los demócratas vamos a acatar su resultado\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T22:44:02+02:00",
-      "enlace": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261129/1004256371/ultimo-dia-black-friday-son-ofertas-todavia-puedes-aprovechar-tecnologia-hogar-moda.html"
+      "fecha": "2026-11-30T00:49:56+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004257165/pedro-sanchez-da-cara-perder-elecciones-urnas-han-hablado-democratas-acatar-resultado-enciendan-motosierra-estaremos-enfrente-dct.html"
     },
     {
-      "titular": "Mourinho entra en el Top-5 del Madrid en una noche amarga",
+      "titular": "Marc Márquez: \"Me piden ya el undécimo... quiero saborear Valencia\"",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T22:43:35+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261129/1004257113/mourinho-entra-top-5-madrid-noche-amarga.html"
+      "fecha": "2026-11-26T14:59:10+02:00",
+      "enlace": "https://www.marca.com/motor/motogp/gp-valencia/2026/11/26/marc-marquez-me-piden-undecimo-quiero-saborear-valencia.html"
     },
     {
-      "titular": "El Casademont Zaragoza y Valencia Basket no fallan: así queda la clasificación",
+      "titular": "Abascal, tras arrasar en las elecciones: \"Misión cumplida. Se va porque le hemos echado todos\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-29T22:41:16+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/liga-femenina/20261129/1004257116/casademont-zaragoza-valencia-basket-no-fallan-asi-queda-clasificacion-liga-femenina-endesa-novena-jornada.html"
+      "fecha": "2026-11-30T00:29:28+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261129/1004257151/santiago-abascal-rompe-silencio-pronuncia-primera-vez-arrasar-elecciones-mision-cumplida-le-hemos-echado-todos-dct.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 11,
+    "antiguedad_minima_min": 193,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 61,
         "error": null,
-        "antiguedad_min": 4779,
+        "antiguedad_min": 5124,
         "descartados_por_gancho": 9
       },
       {
@@ -99,9 +99,9 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 149,
+        "items": 152,
         "error": null,
-        "antiguedad_min": 11,
+        "antiguedad_min": 193,
         "descartados_por_gancho": 6
       },
       {
