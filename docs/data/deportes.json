@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-01T05:27:38+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-01T23:48:12+02:00",
   "titulares": [
     {
-      "titular": "Raphinha manda en la Bota de Oro: a ritmo de Messi y Cristiano",
+      "titular": "El CTA da la razón al Sevilla: el VAR no debió anular el gol de Juan Iglesias",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-01T01:46:34+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257550/raphinha-vuela-bota-oro.html"
+      "fecha": "2026-12-01T23:26:31+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/sevilla/20261201/1004258095/cta-da-razon-sevilla-var-no-debio-anular-gol-juan-iglesias.html"
+    },
+    {
+      "titular": "El Xokas no se corta y responde a Mbappé: \"Eres un traidor al país que te da de comer y otras muchas cosas\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-01T23:24:23+02:00",
+      "enlace": "https://www.mundodeportivo.com/vaya-mundo/20261201/1004258096/xokas-no-corta-responde-kylian-mbappe-traidor-pais-te-da-comer-muchas-cosas-dct.html"
     },
     {
       "titular": "La reina Letizia juega a la boccia en la Zarzuela con 'El Langui'",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/paralimpicos/2026/11/26/reina-letizia-juega-boccia-zarzuela-langui.html"
     },
     {
-      "titular": "Ya hay fecha y hora para el Barça-Real Sociedad",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-30T14:14:56+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html"
-    },
-    {
       "titular": "McGregor anuncia su regreso: \"La rodilla está a punto y el cuerpo a pleno rendimiento\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/combates-ufc/2026/11/26/mcgregor-anuncia-regreso-rodilla-punto-cuerpo-pleno-rendimiento.html"
     },
     {
-      "titular": "0-0: Fortuño salva un punto para un Espanyol congelado",
+      "titular": "Luís Castro, tras el KO en Copa: \"No lo jugamos como una final\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-01T00:06:47+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261130/1004257585/espanyol-getafe.html"
+      "fecha": "2026-12-01T23:03:09+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/20261201/1004258091/luis-castro-ko-copa-no-jugamos-final.html"
     },
     {
-      "titular": "Marc Márquez: \"Me piden ya el undécimo... quiero saborear Valencia\"",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-26T14:59:10+02:00",
-      "enlace": "https://www.marca.com/motor/motogp/gp-valencia/2026/11/26/marc-marquez-me-piden-undecimo-quiero-saborear-valencia.html"
-    },
-    {
-      "titular": "Jornada de récord en Primera: ¡Ninguna victoria local!",
+      "titular": "2-3: Pyshchur rescata al Girona sobre la bocina en El Alcoraz",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-01T00:40:52+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261130/1004257608/jornada-record-primera-ninguna-victoria-local.html"
+      "fecha": "2026-12-01T22:33:58+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/girona-fc/20261201/1004258086/pyshchur-rescata-girona-sobre-bocina-alcoraz.html"
+    },
+    {
+      "titular": "Neymar: \"Nunca quise irme del Barça\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-01T22:33:07+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004258085/neymar-nunca-quise-irme-barca.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 221,
+    "antiguedad_minima_min": 21,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 61,
         "error": null,
-        "antiguedad_min": 6602,
+        "antiguedad_min": 7702,
         "descartados_por_gancho": 9
       },
       {
@@ -99,9 +99,9 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 145,
+        "items": 135,
         "error": null,
-        "antiguedad_min": 221,
+        "antiguedad_min": 21,
         "descartados_por_gancho": 8
       },
       {
