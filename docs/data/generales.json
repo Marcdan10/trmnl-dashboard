@@ -1,63 +1,9 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "ultimas",
-  "generado": "2026-11-30T14:48:02+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-01T05:27:34+02:00",
   "titulares": [
-    {
-      "titular": "Resultados de las elecciones generales 29N, en directo | Abascal pone como condiciones a Feijóo la “prioridad nacional” y la “remigración”",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-30T14:31:14+02:00",
-      "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html"
-    },
-    {
-      "titular": "El cinturón rojo de Madrid queda reducido a tres distritos del sur y Vox crece en casi toda la ciudad",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-30T14:29:40+02:00",
-      "enlace": "https://elpais.com/espana/madrid/2026-11-30/usera-villaverde-y-puente-de-vallecas-los-unicos-tres-distritos-de-madrid-capital-donde-resiste-el-psoe.html"
-    },
-    {
-      "titular": "Última hora de la dimisión de Pedro Sánchez tras los resultados de las elecciones generales 2026, reacciones en directo",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-30T14:24:45+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261130/11696363/resultados-elecciones-generales-2026-espana-29n-escrutinio-ganador-ultima-hora-en-directo.html"
-    },
-    {
-      "titular": "Carlos Herrera, sobre la dimisión de Pedro Sánchez: «Es una buena noticia para todos»",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-30T14:22:45+02:00",
-      "enlace": "https://www.abc.es/recreo/carlos-herrera-dice-espanoles-piensan-sobre-dimision-20261130130210-nt.html"
-    },
-    {
-      "titular": "Abascal promete un «cambio profundo y total en la política española»",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-30T14:22:10+02:00",
-      "enlace": "https://www.abc.es/espana/pedro-sanchez-dimite-tras-resultados-elecciones-victoria-20261130113904-di.html"
-    },
-    {
-      "titular": "El crédito privado rebasa los 33.000 millones tras multiplicarse por siete en cuatro años",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-30T14:06:45+02:00",
-      "enlace": "https://www.lavanguardia.com/economia/20261130/11696973/credito-privado-rebasa-33-000-millones-multiplicarse-siete-cuatro-anos.html"
-    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -66,6 +12,61 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
+    },
+    {
+      "titular": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
+      "medios": [
+        "El País",
+        "La Vanguardia"
+      ],
+      "consenso": 2,
+      "fecha": "2026-11-30T14:18:44+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html"
+    },
+    {
+      "titular": "Carlos III se adelanta al 80 cumpleaños de Camila con un regalo muy especial: rebautiza una carrera de Ascot con su nombre",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-01T02:45:15+02:00",
+      "enlace": "https://www.abc.es/gente/original-regalo-anticipado-rey-carlos-camila-80o-20261201014515-nt.html"
+    },
+    {
+      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+      "medios": [
+        "RTVE"
+      ],
+      "consenso": 1,
+      "fecha": "2022-06-10T00:03:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
+    },
+    {
+      "titular": "Todas las transiciones del PSOE: gestoras y batallas contra el aparato",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-30T19:37:09+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-11-30/todas-las-transiciones-del-psoe-gestoras-y-batallas-contra-el-aparato.html"
+    },
+    {
+      "titular": "Vivir mejor, un «acto de rebelión» que está más al alcance de lo que imaginamos",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-01T02:43:14+02:00",
+      "enlace": "https://www.abc.es/bienestar/importancia-asumir-vivir-mejor-acto-rebelion-alcance-20261201014314-nt.html"
+    },
+    {
+      "titular": "El segundo adiós de Pedro Sánchez... diez años después",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-30T14:53:38+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261130/11697148/segundo-adios-pedro-sanchez-diez-anos.html"
     }
   ],
   "salud": {
@@ -74,7 +75,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 16,
+    "antiguedad_minima_min": 162,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2353783,
+        "antiguedad_min": 2354662,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +98,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 141,
+        "items": 143,
         "error": null,
-        "antiguedad_min": 16,
-        "descartados_por_gancho": 9
+        "antiguedad_min": 306,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 140,
+        "items": 144,
         "error": null,
-        "antiguedad_min": 23,
-        "descartados_por_gancho": 21
+        "antiguedad_min": 211,
+        "descartados_por_gancho": 15
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 21,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 25,
-        "descartados_por_gancho": 4
+        "antiguedad_min": 162,
+        "descartados_por_gancho": 1
       }
     ]
   }

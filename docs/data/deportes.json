@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-11-30T14:48:10+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-01T05:27:38+02:00",
   "titulares": [
     {
-      "titular": "Manu González, el campeón más ajustado de la historia que tuvo que aprender de dos golpes de los que pocos se levantan",
+      "titular": "Raphinha manda en la Bota de Oro: a ritmo de Messi y Cristiano",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-30T14:23:33+02:00",
-      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261130/1004257296/manu-gonzalez-campeon-ajustado-historia-tuvo-aprender-dos-golpes-poca-gente-levanta.html"
-    },
-    {
-      "titular": "Pellegrini puede cambiar a diez u once jugadores en Almendralejo",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-11-30T14:20:01+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/betis/20261130/1004257347/pellegrini-cambiar-diez-u-once-jugadores-almendralejo.html"
+      "fecha": "2026-12-01T01:46:34+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257550/raphinha-vuela-bota-oro.html"
     },
     {
       "titular": "La reina Letizia juega a la boccia en la Zarzuela con 'El Langui'",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/paralimpicos/2026/11/26/reina-letizia-juega-boccia-zarzuela-langui.html"
     },
     {
+      "titular": "Ya hay fecha y hora para el Barça-Real Sociedad",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-11-30T14:14:56+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html"
+    },
+    {
       "titular": "McGregor anuncia su regreso: \"La rodilla está a punto y el cuerpo a pleno rendimiento\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/combates-ufc/2026/11/26/mcgregor-anuncia-regreso-rodilla-punto-cuerpo-pleno-rendimiento.html"
     },
     {
-      "titular": "Simeone cuida a Barrios para el Barcelona",
+      "titular": "0-0: Fortuño salva un punto para un Espanyol congelado",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-30T14:17:18+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261130/1004257348/simeone-cuida-barrios-barcelona.html"
+      "fecha": "2026-12-01T00:06:47+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261130/1004257585/espanyol-getafe.html"
     },
     {
-      "titular": "Adrián Fresneda se mete en la final de la Copa del Mundo de Uzbekistán en 85 kilos",
+      "titular": "Marc Márquez: \"Me piden ya el undécimo... quiero saborear Valencia\"",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-11-30T14:16:41+02:00",
-      "enlace": "https://www.mundodeportivo.com/boxeo/20261130/1004257350/adrian-fresneda-mete-final-copa-mundo-uzbekistan-85-kilos.html"
+      "fecha": "2026-11-26T14:59:10+02:00",
+      "enlace": "https://www.marca.com/motor/motogp/gp-valencia/2026/11/26/marc-marquez-me-piden-undecimo-quiero-saborear-valencia.html"
     },
     {
-      "titular": "Ya hay fecha y hora para el Barça-Real Sociedad",
+      "titular": "Jornada de récord en Primera: ¡Ninguna victoria local!",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-11-30T14:14:56+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257342/hay-fecha-hora-barca-real-sociedad.html"
+      "fecha": "2026-12-01T00:40:52+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261130/1004257608/jornada-record-primera-ninguna-victoria-local.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 24,
+    "antiguedad_minima_min": 221,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 61,
         "error": null,
-        "antiguedad_min": 5722,
+        "antiguedad_min": 6602,
         "descartados_por_gancho": 9
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 141,
+        "items": 145,
         "error": null,
-        "antiguedad_min": 24,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 221,
+        "descartados_por_gancho": 8
       },
       {
         "medio": "Sport",
