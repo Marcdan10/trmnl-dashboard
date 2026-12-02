@@ -2,61 +2,62 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-12-01T23:48:07+02:00",
+  "generado": "2026-12-02T19:11:14+02:00",
   "titulares": [
     {
-      "titular": "Reacciones tras las elecciones generales 29N, en directo | Ferraz ofrece presidir la gestora del PSOE a Francina Armengol",
+      "titular": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
+      "medios": [
+        "El País",
+        "La Vanguardia"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-02T19:07:31+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html"
+    },
+    {
+      "titular": "Inditex sortea los efectos del conflicto en Irán con récord de ventas y beneficios hasta el tercer trimestre",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-01T23:31:52+02:00",
-      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-01/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html"
+      "fecha": "2026-12-02T18:52:45+02:00",
+      "enlace": "https://cincodias.elpais.com/companias/2026-12-02/inditex-eleva-un-8-sus-ventas-y-roza-los-5000-millones-de-beneficio-hasta-octubre.html"
     },
     {
-      "titular": "Emi, Vandelvira y Villa Retiro, los nuevos dos estrellas Michelin",
+      "titular": "De Francia a Siberia, pasando por Italia: el ADN revela los 'viajes secretos' de los europeos durante la Edad del Hielo",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-01T23:18:55+02:00",
-      "enlace": "https://www.abc.es/gastronomia/come-emi-vandelvira-villa-retiro-nuevos-dos-20261201215312-nt.html"
+      "fecha": "2026-12-02T18:47:20+02:00",
+      "enlace": "https://www.abc.es/ciencia/francia-siberia-pasando-italia-adn-revela-viajes-20261202171812-nt.html"
     },
     {
-      "titular": "Así se come en Voro, un restaurante con recetario andaluz y despensa balear",
+      "titular": "Al menos ocho muertos en varios ataques rusos en las afueras de Kiev",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-01T23:12:58+02:00",
-      "enlace": "https://www.abc.es/gastronomia/come-cuesta-voro-nuevo-tres-estrellas-michelin-20261201214245-nt.html"
+      "fecha": "2026-12-02T18:41:26+02:00",
+      "enlace": "https://www.abc.es/internacional/ocho-muertos-varios-ataques-rusos-afueras-kiev-20261202165835-nt.html"
     },
     {
-      "titular": "Delcy Rodríguez anuncia indultos en Venezuela",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-01T23:00:12+02:00",
-      "enlace": "https://elpais.com/america/2026-12-01/delcy-rodriguez-anuncia-indultos-en-venezuela.html"
-    },
-    {
-      "titular": "La Copa es única: el Reus sonroja al Racing (3-1)",
+      "titular": "Halladas moléculas esenciales para la vida en el asteroide Bennu",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-01T22:41:11+02:00",
-      "enlace": "https://www.lavanguardia.com/deportes/futbol/20261201/11698441/copa-unica-reus-sonroja-racing-3-1.html"
+      "fecha": "2026-12-02T18:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/ciencia/20261202/11698287/halladas-moleculas-esenciales-vida-asteroide-bennu.html"
     },
     {
-      "titular": "Kylian Mbappé defiende a Ester Expósito tras los insultos por parte de El Xokas: “No puedo estar más orgulloso de ella”",
+      "titular": "El macrojuicio contra el Barrio 18 y el reconocimiento de la Unesco a la cocina china, en las imágenes del día",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-01T22:37:11+02:00",
-      "enlace": "https://www.lavanguardia.com/gente/20261201/11698440/kylian-mbappe-defiende-ester-exposito-insultos-parte-xokas-mas-orgulloso.html"
+      "fecha": "2026-12-02T17:47:25+02:00",
+      "enlace": "https://www.lavanguardia.com/fotos/20261202/11698918/macrojuicio-barrio-18-reconocimiento-unesco-cocina-china-imagenes-dia.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -74,7 +75,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 16,
+    "antiguedad_minima_min": 3,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2355763,
+        "antiguedad_min": 2356926,
         "descartados_por_gancho": 0
       },
       {
@@ -90,26 +91,26 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 500",
+        "error": "HTTP 403",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 155,
+        "items": 151,
         "error": null,
-        "antiguedad_min": 16,
-        "descartados_por_gancho": 4
+        "antiguedad_min": 3,
+        "descartados_por_gancho": 3
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 144,
+        "items": 140,
         "error": null,
-        "antiguedad_min": 66,
-        "descartados_por_gancho": 15
+        "antiguedad_min": 71,
+        "descartados_por_gancho": 14
       },
       {
         "medio": "ABC",
@@ -117,7 +118,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 29,
+        "antiguedad_min": 23,
         "descartados_por_gancho": 0
       }
     ]

@@ -2,7 +2,7 @@
   "pantalla": "economia",
   "titulo": "Economía",
   "modo": "ultimas",
-  "generado": "2026-12-01T23:48:10+02:00",
+  "generado": "2026-12-02T19:11:16+02:00",
   "titulares": [
     {
       "titular": "Etxebarri, mejor restaurante del mundo en 2026",
@@ -78,7 +78,7 @@
       "INE",
       "Banco de España"
     ],
-    "antiguedad_minima_min": 38516,
+    "antiguedad_minima_min": 39679,
     "detalle": [
       {
         "medio": "Expansión",
@@ -86,7 +86,7 @@
         "ok": true,
         "items": 71,
         "error": null,
-        "antiguedad_min": 38516,
+        "antiguedad_min": 39679,
         "descartados_por_gancho": 1
       },
       {
@@ -118,7 +118,7 @@
         "url": "https://www.ine.es/dyngs/Prensa/rss.htm",
         "ok": false,
         "items": 0,
-        "error": "HTTP 404",
+        "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certific",
         "antiguedad_min": null
       },
       {
