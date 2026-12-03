@@ -2,62 +2,61 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-12-02T19:11:14+02:00",
+  "generado": "2026-12-03T20:58:43+02:00",
   "titulares": [
     {
-      "titular": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
-      "medios": [
-        "El País",
-        "La Vanguardia"
-      ],
-      "consenso": 2,
-      "fecha": "2026-12-02T19:07:31+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html"
-    },
-    {
-      "titular": "Inditex sortea los efectos del conflicto en Irán con récord de ventas y beneficios hasta el tercer trimestre",
+      "titular": "Jensen Huang reconoce que se produjo contrabando de chips de Nvidia a China",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-02T18:52:45+02:00",
-      "enlace": "https://cincodias.elpais.com/companias/2026-12-02/inditex-eleva-un-8-sus-ventas-y-roza-los-5000-millones-de-beneficio-hasta-octubre.html"
+      "fecha": "2026-12-03T20:49:48+02:00",
+      "enlace": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html"
     },
     {
-      "titular": "De Francia a Siberia, pasando por Italia: el ADN revela los 'viajes secretos' de los europeos durante la Edad del Hielo",
+      "titular": "Los Premios Cinco Días a la Innovación Empresarial 2026, en directo",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-03T20:46:54+02:00",
+      "enlace": "https://cincodias.elpais.com/fortunas/2026-12-03/los-premios-cinco-dias-a-la-innovacion-empresarial-2026-se-entregaran-este-jueves.html"
+    },
+    {
+      "titular": "Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-02T18:47:20+02:00",
-      "enlace": "https://www.abc.es/ciencia/francia-siberia-pasando-italia-adn-revela-viajes-20261202171812-nt.html"
+      "fecha": "2026-12-03T20:39:06+02:00",
+      "enlace": "https://www.abc.es/internacional/dinamarca-busca-proteccion-bajo-paraguas-nuclear-francia-20261203172509-nt.html"
     },
     {
-      "titular": "Al menos ocho muertos en varios ataques rusos en las afueras de Kiev",
+      "titular": "«¿Usted cree que Elvis está vivo?»: el Congreso abronca a Huang y cuestiona su credibilidad",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-02T18:41:26+02:00",
-      "enlace": "https://www.abc.es/internacional/ocho-muertos-varios-ataques-rusos-afueras-kiev-20261202165835-nt.html"
+      "fecha": "2026-12-03T20:39:02+02:00",
+      "enlace": "https://www.abc.es/internacional/jensen-huang-intenta-despejar-ante-senado-sospechas-20261203193902-nt.html"
     },
     {
-      "titular": "Halladas moléculas esenciales para la vida en el asteroide Bennu",
+      "titular": "Cuatro sindicatos de periodistas franceses salen en defensa de Silvia Intxaurrondo",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-02T18:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/ciencia/20261202/11698287/halladas-moleculas-esenciales-vida-asteroide-bennu.html"
+      "fecha": "2026-12-03T20:00:01+02:00",
+      "enlace": "https://www.lavanguardia.com/television/20261203/11700269/cuatro-sindicatos-periodistas-franceses-salen-defensa-silvia-intxaurrondo.html"
     },
     {
-      "titular": "El macrojuicio contra el Barrio 18 y el reconocimiento de la Unesco a la cocina china, en las imágenes del día",
+      "titular": "Más de 50.000 especies están amenazadas de extinción por primera vez en la historia",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-02T17:47:25+02:00",
-      "enlace": "https://www.lavanguardia.com/fotos/20261202/11698918/macrojuicio-barrio-18-reconocimiento-unesco-cocina-china-imagenes-dia.html"
+      "fecha": "2026-12-03T19:52:40+02:00",
+      "enlace": "https://www.lavanguardia.com/vida/20261203/11700087/mas-50-000-especies-amenazadas-extincion-tierra-servimedia20261203.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -75,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 3,
+    "antiguedad_minima_min": 8,
     "detalle": [
       {
         "medio": "RTVE",
@@ -83,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2356926,
+        "antiguedad_min": 2358473,
         "descartados_por_gancho": 0
       },
       {
@@ -91,26 +90,26 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 403",
+        "error": "HTTP 429",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 151,
+        "items": 147,
         "error": null,
-        "antiguedad_min": 3,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 8,
+        "descartados_por_gancho": 4
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 140,
+        "items": 137,
         "error": null,
-        "antiguedad_min": 71,
-        "descartados_por_gancho": 14
+        "antiguedad_min": 58,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "ABC",
@@ -118,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 23,
+        "antiguedad_min": 19,
         "descartados_por_gancho": 0
       }
     ]
