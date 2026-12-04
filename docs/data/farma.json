@@ -1,8 +1,8 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-03T20:58:55+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-04T11:52:33+02:00",
   "titulares": [
     {
       "titular": "Andalucía crea su Red de I+D de Salud Pública y relanza la EASP hasta 2030",
@@ -14,31 +14,22 @@
       "enlace": "https://diariofarma.com/2026/12/03/andalucia-crea-su-red-de-investigacion-de-salud-publica-y-relanza-la-easp-hasta-2030"
     },
     {
-      "titular": "Gate2Health aterriza en Euskadi: GSK y Basque Health Cluster unen fuerzas para impulsar la innovación sanitaria",
+      "titular": "La industria farmacéutica reivindica su capacidad de respuesta ante futuras emergencias sanitarias",
       "medios": [
         "El Global"
       ],
       "consenso": 1,
-      "fecha": "2026-12-03T19:28:35+02:00",
-      "enlace": "https://elglobalfarma.com/industria/gate2health-euskadi-gsk-basque-health-cluster-innovacion-sanitaria/"
+      "fecha": "2026-12-04T09:53:19+02:00",
+      "enlace": "https://elglobalfarma.com/industria/industria-farmaceutica-capacidad-respuesta-futuras-emergencias-sanitarias/"
     },
     {
-      "titular": "El drama sanitario tras la tragedia migratoria de El Hierro: \"Fallecen sin que sepamos ni quiénes son\"",
+      "titular": "Las farmacias dispensarán medicamentos devueltos (y otras 16 novedades de la reforma farmacéutica europea)",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-03T18:38:57+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/20261203/el-drama-sanitario-tras-la-tragedia-migratoria-de-hierro-fallecen-sin-que-sepamos-ni-quienes-son/367582_0.html"
-    },
-    {
-      "titular": "Sanidad confirma que la prórroga de la especialidad de Infecciosas se debe a la falta de un informe preceptivo",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-03T18:25:55+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261203/sanidad-confirma-que-la-prorroga-de-especialidad-infecciosas-se-debe-falta-un-informe-preceptivo/367616_0.html"
+      "fecha": "2026-12-04T11:10:19+02:00",
+      "enlace": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/las-farmacias-dispensaran-medicamentos-devueltos-otras-novedades-de-la-reforma-farmaceutica-europea/367703_0.html"
     },
     {
       "titular": "Europa pierde peso en ensayos de vacunas pese a contar con 85 candidatos clínicos",
@@ -50,22 +41,31 @@
       "enlace": "https://diariofarma.com/2026/12/03/europa-pierde-peso-en-ensayos-de-vacunas-pese-a-contar-con-85-candidatos-clinicos"
     },
     {
-      "titular": "Faus Moliner ficha a Beatriz Cocina como socia para reforzar su presencia en Madrid",
+      "titular": "Gate2Health aterriza en Euskadi: GSK y Basque Health Cluster unen fuerzas para impulsar la innovación sanitaria",
       "medios": [
         "El Global"
       ],
       "consenso": 1,
-      "fecha": "2026-12-03T17:15:00+02:00",
-      "enlace": "https://elglobalfarma.com/mas/faus-moliner-ficha-beatriz-cocina-socia-reforzar-presencia-madrid/"
+      "fecha": "2026-12-03T19:28:35+02:00",
+      "enlace": "https://elglobalfarma.com/industria/gate2health-euskadi-gsk-basque-health-cluster-innovacion-sanitaria/"
     },
     {
-      "titular": "Los fármacos contra la obesidad y la diabetes podrían reducir las recaídas en la adicción a los opioides",
+      "titular": "Alejandro, el médico que se presenta por cuarta vez al MIR: \"O consigo Pediatría o me voy a Irlanda\"",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-03T18:12:11+02:00",
-      "enlace": "https://www.redaccionmedica.com/innovacion/avances/20261203/los-farmacos-contra-la-obesidad-diabetes-podrian-reducir-las-recaidas-en-adiccion-los-opioides/367590_0.html"
+      "fecha": "2026-12-04T06:02:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/mir/20261204/alejandro-el-medico-que-se-presenta-por-cuarta-vez-al-mir-consigo-pediatria-me-voy-irlanda/367436_0.html"
+    },
+    {
+      "titular": "La Aemps da la bienvenida a la reforma farmacéutica y anuncia tres medidas clave para diciembre",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-03T17:28:12+02:00",
+      "enlace": "https://diariofarma.com/2026/12/03/la-aemps-da-la-bienvenida-a-la-reforma-farmaceutica-y-anuncia-tres-medidas-clave-para-diciembre"
     }
   ],
   "salud": {
@@ -76,7 +76,7 @@
       "AEMPS",
       "EMA"
     ],
-    "antiguedad_minima_min": 36,
+    "antiguedad_minima_min": 42,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -84,7 +84,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 36,
+        "antiguedad_min": 929,
         "descartados_por_gancho": 0
       },
       {
@@ -93,7 +93,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 90,
+        "antiguedad_min": 119,
         "descartados_por_gancho": 0
       },
       {
@@ -102,7 +102,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 139,
+        "antiguedad_min": 42,
         "descartados_por_gancho": 0
       },
       {

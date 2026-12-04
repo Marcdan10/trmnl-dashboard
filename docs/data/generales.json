@@ -1,63 +1,9 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "ultimas",
-  "generado": "2026-12-03T20:58:43+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-04T11:52:24+02:00",
   "titulares": [
-    {
-      "titular": "Jensen Huang reconoce que se produjo contrabando de chips de Nvidia a China",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-03T20:49:48+02:00",
-      "enlace": "https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html"
-    },
-    {
-      "titular": "Los Premios Cinco Días a la Innovación Empresarial 2026, en directo",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-03T20:46:54+02:00",
-      "enlace": "https://cincodias.elpais.com/fortunas/2026-12-03/los-premios-cinco-dias-a-la-innovacion-empresarial-2026-se-entregaran-este-jueves.html"
-    },
-    {
-      "titular": "Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-03T20:39:06+02:00",
-      "enlace": "https://www.abc.es/internacional/dinamarca-busca-proteccion-bajo-paraguas-nuclear-francia-20261203172509-nt.html"
-    },
-    {
-      "titular": "«¿Usted cree que Elvis está vivo?»: el Congreso abronca a Huang y cuestiona su credibilidad",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-03T20:39:02+02:00",
-      "enlace": "https://www.abc.es/internacional/jensen-huang-intenta-despejar-ante-senado-sospechas-20261203193902-nt.html"
-    },
-    {
-      "titular": "Cuatro sindicatos de periodistas franceses salen en defensa de Silvia Intxaurrondo",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-03T20:00:01+02:00",
-      "enlace": "https://www.lavanguardia.com/television/20261203/11700269/cuatro-sindicatos-periodistas-franceses-salen-defensa-silvia-intxaurrondo.html"
-    },
-    {
-      "titular": "Más de 50.000 especies están amenazadas de extinción por primera vez en la historia",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-03T19:52:40+02:00",
-      "enlace": "https://www.lavanguardia.com/vida/20261203/11700087/mas-50-000-especies-amenazadas-extincion-tierra-servimedia20261203.html"
-    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -66,6 +12,61 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
+    },
+    {
+      "titular": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-04T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html"
+    },
+    {
+      "titular": "El PP da por hecho que Vox entrará en el Gobierno",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-04T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261204/11700321/pp-da-hecho-vox-entrara-gobierno.html"
+    },
+    {
+      "titular": "El precio de la vivienda sube un 11,9% y acumula ya 12 años y medio ininterrumpidos al alza",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-04T11:38:31+02:00",
+      "enlace": "https://www.abc.es/economia/precio-vivienda-sube-119-acumula-anos-medio-20261204101132-nt.html"
+    },
+    {
+      "titular": "Al menos cinco muertos por un incidente en un centro de investigación nuclear en Rusia",
+      "medios": [
+        "El País",
+        "ABC"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-04T11:30:15+02:00",
+      "enlace": "https://www.abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html"
+    },
+    {
+      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+      "medios": [
+        "RTVE"
+      ],
+      "consenso": 1,
+      "fecha": "2022-06-10T00:03:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
+    },
+    {
+      "titular": "El futuro Gobierno del PP enterrará el Tratado de Barcelona de amistad entre España y Francia",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-03T16:49:08+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261203/11700076/tratado-barcelona-cae-legislatura-sanchez.html"
     }
   ],
   "salud": {
@@ -74,7 +75,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 8,
+    "antiguedad_minima_min": 3,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2358473,
+        "antiguedad_min": 2359367,
         "descartados_por_gancho": 0
       },
       {
@@ -90,26 +91,26 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 429",
+        "error": "HTTP 500",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 147,
+        "items": 148,
         "error": null,
-        "antiguedad_min": 8,
-        "descartados_por_gancho": 4
+        "antiguedad_min": 3,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 137,
+        "items": 127,
         "error": null,
-        "antiguedad_min": 58,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 95,
+        "descartados_por_gancho": 17
       },
       {
         "medio": "ABC",
@@ -117,7 +118,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 19,
+        "antiguedad_min": 13,
         "descartados_por_gancho": 0
       }
     ]

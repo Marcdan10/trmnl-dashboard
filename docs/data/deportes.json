@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-03T20:58:48+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-04T11:52:27+02:00",
   "titulares": [
     {
-      "titular": "Tragedia en Italia: muere un exjugador del Lecce de 23 años",
+      "titular": "Tunkara, otra joya de La Masia, el gran impacto del Mundial sub-17",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-03T20:21:38+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/serie-a/20261203/1004258897/tragedia-italia-muere-exjugador-lecce-23-anos.html"
-    },
-    {
-      "titular": "Nate Reuvers, operado de una fractura ósea del pie, estará varios meses de baja",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-03T20:18:38+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261203/1004258899/nate-reuvers-operado-fractura-osea-pie-estara-meses-baja.html"
+      "fecha": "2026-12-04T10:28:47+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259030/tunkara-joya-masia-gran-impacto-mundial-sub-17.html"
     },
     {
       "titular": "Una bandera rusa siete años después",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/natacion/mundial/2026/12/02/bandera-rusa-siete-anos-despues.html"
     },
     {
+      "titular": "Los Libres del GP de Abu Dhabi, en directo",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-04T10:55:43+02:00",
+      "enlace": "https://www.mundodeportivo.com/motor/f1/20261204/1004258707/f1-gp-abu-dhabi-directo-libres-1-libres-2-formula-1-yas-marina-fernando-alonso-carlos-sainz.html"
+    },
+    {
       "titular": "La advertencia de Gabriel Rufián ante una posible abstención del PSOE para un Gobierno del PP en solitario: \"Un respeto\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/02/advertencia-gabriel-rufian-posible-abstencion-psoe-gobierno-pp-solitario-respeto.html"
     },
     {
-      "titular": "SYM Maxsym 465 Turbo: ¿Merece la pena tanto lío para ganar 7 CV?",
+      "titular": "\"Los que hemos jugado al fútbol sabemos que cuando arrastras el pie...\"",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-03T20:06:38+02:00",
-      "enlace": "https://www.mundodeportivo.com/solomoto/20261203/1004257919/sym-maxsym-465-turbo-merece-pena-tanto-lio-ganar-7-cv.html"
+      "fecha": "2026-12-02T16:40:11+02:00",
+      "enlace": "https://www.marca.com/futbol/primera-division/2026/12/02/laporta-madrid-dedique-hablar.html"
     },
     {
-      "titular": "Es oficial: Benita Castejón confirma el número de 'El Gordo' de la Lotería de Navidad 2026",
+      "titular": "Las razones por las que Madrid es favorita para albergar la final del Mundial 2030",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-03T20:01:43+02:00",
-      "enlace": "https://www.mundodeportivo.com/elotromundo/television/20261203/1004258893/oficial-benita-castejon-confirma-numero-gordo-loteria-navidad-2026-dct.html"
+      "fecha": "2026-12-04T10:49:44+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/mundial/20261204/1004259035/razon-madrid-favorita-albergar-final-mundial-2030.html"
     },
     {
-      "titular": "1-0: Tunkara mete a España en cuartos y habrá duelo morboso",
+      "titular": "Alonso no estará el jueves: \"Motivos personales\"",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-03T20:00:55+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/20261203/1004258894/1-0-tunkara-mete-espana-cuartos-habra-duelo-morboso.html"
+      "fecha": "2026-12-02T16:37:11+02:00",
+      "enlace": "https://www.marca.com/motor/formula1/gp-abu-dhabi/2026/12/02/alonso-pierde-tambien-jueves-abu-dhabi.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 37,
+    "antiguedad_minima_min": 27,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 69,
         "error": null,
-        "antiguedad_min": 1656,
+        "antiguedad_min": 2550,
         "descartados_por_gancho": 5
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 137,
+        "items": 132,
         "error": null,
-        "antiguedad_min": 37,
-        "descartados_por_gancho": 4
+        "antiguedad_min": 27,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "Sport",
