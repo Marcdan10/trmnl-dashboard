@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-04T20:37:15+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-05T03:29:09+02:00",
   "titulares": [
     {
-      "titular": "Deco responde al Madrid: “Parece que los jugadores van con la cartilla de lo que tienen que decir”",
+      "titular": "Loco y brutal empate entre Espanyol y Alavés",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T20:27:17+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259270/deco-responde-madrid-parece-jugadores-cartilla-decir.html"
-    },
-    {
-      "titular": "La marchadora olímpica Laura García-Caro anuncia su retirada a los 31 años",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T20:25:47+02:00",
-      "enlace": "https://www.mundodeportivo.com/atletismo/20261204/1004259272/marchadora-olimpica-laura-garcia-caro-anuncia-retirada-31-anos.html"
+      "fecha": "2026-12-05T00:19:05+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261204/1004259327/espanyol-alaves.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
+      "titular": "Deco y el mercado invernal: \"Si no sale nadie, es imposible fichar\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-04T21:15:44+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259285/deco2.html"
+    },
+    {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "'La bola negra' hace historia en su camino a los Oscar",
+      "titular": "Deco responde al Madrid: \"Hablan hasta jugadores que no saben quién es Negreira\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T20:21:57+02:00",
-      "enlace": "https://www.mundodeportivo.com/elotromundo/television/20261204/1004259269/bola-negra-historia-camino-oscar-pelicula-habla-no-inglesa-mas-nominaciones-critics-choice-awards-dct.html"
+      "fecha": "2026-12-04T20:27:17+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259270/deco-responde-madrid-parece-jugadores-cartilla-decir.html"
     },
     {
-      "titular": "Ya hay once inicial de España ante Venezuela: la joven azulgrana Aïcha Cámara debuta",
+      "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T20:08:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/femenino/seleccion-espanola/20261204/1004259267/hay-once-inicial-espana-venezuela-joven-azulgrana-aicha-camara-debuta.html"
+      "fecha": "2026-12-04T13:07:33+02:00",
+      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
     },
     {
-      "titular": "El Zaragoza-Barça, el primer día de los 1/16 coperos: todos los horarios, confirmados",
+      "titular": "Así quedan los dieciseisavos de final de la Copa del Rey: emociones fuertes",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T20:06:04+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259263/zaragoza-barca-primer-dia-1-16-coperos-todos-horarios-confirmados.html"
+      "fecha": "2026-12-04T14:37:24+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261204/1004259144/asi-quedan-dieciseisavos-copa-rey.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 9,
+    "antiguedad_minima_min": 135,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 434,
+        "antiguedad_min": 846,
         "descartados_por_gancho": 5
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 137,
+        "items": 141,
         "error": null,
-        "antiguedad_min": 9,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 135,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "Sport",
