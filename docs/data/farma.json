@@ -1,9 +1,27 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "portadas",
-  "generado": "2026-12-05T11:39:34+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-05T20:34:39+02:00",
   "titulares": [
+    {
+      "titular": "Mitos y verdades en el fin de los desabastecimientos de medicamentos: \"Hay vulnerabilidades\"",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-05T19:15:57+02:00",
+      "enlace": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261205/mitos-verdades-en-el-fin-de-los-desabastecimientos-medicamentos-hay-vulnerabilidades/367511_0.html"
+    },
+    {
+      "titular": "La quiebra de Eliance obliga a la sanidad a recurrir a contratos exprés para garantizar helicópteros de emergencias",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-05T18:37:05+02:00",
+      "enlace": "https://www.redaccionmedica.com/autonomias/20261205/la-quiebra-de-eliance-obliga-la-sanidad-recurrir-contratos-expres-para-garantizar-helicopteros-emergencias/367818_0.html"
+    },
     {
       "titular": "La Red Únicas arranca en Cataluña para compartir datos EE.RR. pediátricas",
       "medios": [
@@ -12,24 +30,6 @@
       "consenso": 1,
       "fecha": "2026-12-04T20:55:28+02:00",
       "enlace": "https://diariofarma.com/2026/12/04/la-red-unicas-arranca-en-cataluna-para-compartir-datos-ee-rr-pediatricas"
-    },
-    {
-      "titular": "Las seis medidas del nuevo paquete farmacéutico europeo para mejorar el acceso a los medicamentos",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T14:34:43+02:00",
-      "enlace": "https://elglobalfarma.com/politica/medidas-nuevo-paquete-farmaceutico-europeo-mejorar-acceso-medicamentos/"
-    },
-    {
-      "titular": "Primaria asume nuevas competencias en violencia digital: \"Necesitamos protocolos específicos de derivación\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-05T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/medicina/20261205/primaria-asume-nuevas-competencias-en-violencia-digital-necesitamos-protocolos-especificos-de-derivacion/366765_0.html"
     },
     {
       "titular": "El CGCOF traslada al Rey el compromiso social y asistencial de la farmacia española",
@@ -41,6 +41,15 @@
       "enlace": "https://diariofarma.com/2026/12/04/el-cgcof-traslada-al-rey-el-compromiso-social-y-asistencial-de-la-farmacia-espanola"
     },
     {
+      "titular": "Las seis medidas del nuevo paquete farmacéutico europeo para mejorar el acceso a los medicamentos",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-04T14:34:43+02:00",
+      "enlace": "https://elglobalfarma.com/politica/medidas-nuevo-paquete-farmaceutico-europeo-mejorar-acceso-medicamentos/"
+    },
+    {
       "titular": "La Farmacia pone en valor ante el Rey su contribución a España: «Es una de las grandes fortalezas de nuestro SNS»",
       "medios": [
         "El Global"
@@ -50,22 +59,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/farmacia-rey-contribucion-espana-grandes-fortalezas-sistema-nacional-salud/"
     },
     {
-      "titular": "No es oro todo lo que reluce en la sanidad privada",
+      "titular": "Colgar la bata, pero no la vocación: los médicos senior tiene este plan para seguir en consulta",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-05T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/opinion/20261205/no-es-oro-todo-lo-que-reluce-en-la-sanidad-privada/366579_12.html"
-    },
-    {
-      "titular": "La Eurocámara avala reformar los reglamentos europeos de productos sanitarios e in vitro",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T20:29:09+02:00",
-      "enlace": "https://diariofarma.com/2026/12/04/la-eurocamara-avala-reformar-los-reglamentos-europeos-de-productos-sanitarios-e-in-vitro"
+      "fecha": "2026-12-05T17:00:35+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/medicina/20261205/colgar-la-bata-pero-no-vocacion-los-medicos-senior-tiene-este-plan-para-seguir-en-consulta/367527_0.html"
     }
   ],
   "salud": {
@@ -76,7 +76,7 @@
       "AEMPS",
       "EMA"
     ],
-    "antiguedad_minima_min": 339,
+    "antiguedad_minima_min": 78,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -84,7 +84,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 884,
+        "antiguedad_min": 1419,
         "descartados_por_gancho": 0
       },
       {
@@ -93,7 +93,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 1264,
+        "antiguedad_min": 1799,
         "descartados_por_gancho": 0
       },
       {
@@ -102,7 +102,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 339,
+        "antiguedad_min": 78,
         "descartados_por_gancho": 0
       },
       {

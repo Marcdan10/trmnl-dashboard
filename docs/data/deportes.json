@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-05T11:39:28+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-05T20:34:32+02:00",
   "titulares": [
     {
-      "titular": "¡Estratosférico récord del mundo júnior de Luca Hoek en los 50 libre!",
+      "titular": "Así es ahora Sabrina Salerno (58 años), la cantante italiana que arrasó en los 80",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-05T08:25:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/natacion/20261205/1004259393/estratosferico-record-mundo-junior-luca-hoek-50-libre.html"
+      "fecha": "2026-12-05T20:27:16+02:00",
+      "enlace": "https://www.mundodeportivo.com/elotromundo/gente/20261205/1004259587/asi-sabrina-salerno-58-anos-mitica-cantante-italiana-galeria-dct.html"
+    },
+    {
+      "titular": "Alonso saca la calculadora: \"Con un motor normal podríamos haber liderado la mayoría de Q1 este año\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-05T20:19:14+02:00",
+      "enlace": "https://www.mundodeportivo.com/motor/f1/20261205/1004259548/fernando-alonso-saca-calculadora-motor-normal-haber-liderado-mayoria-q1-ano-hay-cosas-escapan-nuestro-control-dos-segundos-perdemos-1-7-rectas.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
-      "titular": "Objetivo del Barça: nueve arriba para presionar al Madrid",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-05T05:45:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259318/objetivo-nueve-presionar-madrid.html"
-    },
-    {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
       "medios": [
         "Marca"
@@ -41,32 +41,31 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "Horario, canal y dónde ver por TV el Barcelona - Celta de Vigo de LaLiga EA Sports",
+      "titular": "Horario, canal y dónde ver por TV hoy el Barcelona - Celta de Vigo",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T19:27:06+02:00",
+      "fecha": "2026-12-05T20:17:04+02:00",
       "enlace": "https://www.mundodeportivo.com/horarios/futbol/20261204/1004259246/horario-canal-ver-tv-barcelona-celta-vigo-laliga-ea-sports.html"
     },
     {
-      "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
+      "titular": "Barcelona - Celta de Vigo, en directo",
       "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T13:07:33+02:00",
-      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
-    },
-    {
-      "titular": "Detienen a Anas Andaloussi, colaborador de ‘El Hormiguero’, acusado de blanqueo de dinero y narcotráfico",
-      "medios": [
-        "Marca",
         "Mundo Deportivo"
       ],
-      "consenso": 2,
-      "fecha": "2026-12-04T12:06:29+02:00",
-      "enlace": "https://www.marca.com/tiramillas/television/2026/12/04/detienen-anas-andaloussi-colaborador-hormiguero-acusado-blanqueo-dinero-narcotrafico.html"
+      "consenso": 1,
+      "fecha": "2026-12-05T20:13:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004257624/barcelona-celta-vigo-directo-laliga-ea-sports-futbol-primera-division.html"
+    },
+    {
+      "titular": "Se confirman los peores augurios para el Espanyol y el PSG",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-05T20:12:30+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261205/1004259546/confirman-peores-augurios-espanyol-psg-moscardo-sufre-rotura-ligamento-cruzado.html"
     }
   ],
   "salud": {
@@ -76,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 33,
+    "antiguedad_minima_min": 7,
     "detalle": [
       {
         "medio": "Marca",
@@ -84,7 +83,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 1336,
+        "antiguedad_min": 1871,
         "descartados_por_gancho": 5
       },
       {
@@ -102,8 +101,8 @@
         "ok": true,
         "items": 134,
         "error": null,
-        "antiguedad_min": 33,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 7,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "Sport",
