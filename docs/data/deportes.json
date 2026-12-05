@@ -2,16 +2,16 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "portadas",
-  "generado": "2026-12-05T03:29:09+02:00",
+  "generado": "2026-12-05T11:39:28+02:00",
   "titulares": [
     {
-      "titular": "Loco y brutal empate entre Espanyol y Alavés",
+      "titular": "¡Estratosférico récord del mundo júnior de Luca Hoek en los 50 libre!",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-05T00:19:05+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261204/1004259327/espanyol-alaves.html"
+      "fecha": "2026-12-05T08:25:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/natacion/20261205/1004259393/estratosferico-record-mundo-junior-luca-hoek-50-libre.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -23,13 +23,13 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
-      "titular": "Deco y el mercado invernal: \"Si no sale nadie, es imposible fichar\"",
+      "titular": "Objetivo del Barça: nueve arriba para presionar al Madrid",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T21:15:44+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259285/deco2.html"
+      "fecha": "2026-12-05T05:45:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259318/objetivo-nueve-presionar-madrid.html"
     },
     {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
@@ -41,13 +41,13 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "Deco responde al Madrid: \"Hablan hasta jugadores que no saben quién es Negreira\"",
+      "titular": "Horario, canal y dónde ver por TV el Barcelona - Celta de Vigo de LaLiga EA Sports",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T20:27:17+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259270/deco-responde-madrid-parece-jugadores-cartilla-decir.html"
+      "fecha": "2026-12-04T19:27:06+02:00",
+      "enlace": "https://www.mundodeportivo.com/horarios/futbol/20261204/1004259246/horario-canal-ver-tv-barcelona-celta-vigo-laliga-ea-sports.html"
     },
     {
       "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
@@ -59,13 +59,14 @@
       "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
     },
     {
-      "titular": "Así quedan los dieciseisavos de final de la Copa del Rey: emociones fuertes",
+      "titular": "Detienen a Anas Andaloussi, colaborador de ‘El Hormiguero’, acusado de blanqueo de dinero y narcotráfico",
       "medios": [
+        "Marca",
         "Mundo Deportivo"
       ],
-      "consenso": 1,
-      "fecha": "2026-12-04T14:37:24+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261204/1004259144/asi-quedan-dieciseisavos-copa-rey.html"
+      "consenso": 2,
+      "fecha": "2026-12-04T12:06:29+02:00",
+      "enlace": "https://www.marca.com/tiramillas/television/2026/12/04/detienen-anas-andaloussi-colaborador-hormiguero-acusado-blanqueo-dinero-narcotrafico.html"
     }
   ],
   "salud": {
@@ -75,7 +76,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 135,
+    "antiguedad_minima_min": 33,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +84,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 846,
+        "antiguedad_min": 1336,
         "descartados_por_gancho": 5
       },
       {
@@ -99,9 +100,9 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 141,
+        "items": 134,
         "error": null,
-        "antiguedad_min": 135,
+        "antiguedad_min": 33,
         "descartados_por_gancho": 5
       },
       {

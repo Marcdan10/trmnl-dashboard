@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-05T03:29:05+02:00",
+  "generado": "2026-12-05T11:39:24+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,31 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido",
+      "titular": "El PSOE busca una tregua en la era del ‘postsanchismo’",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T13:48:40+02:00",
-      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html"
+      "fecha": "2026-12-05T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-busca-una-tregua-en-la-era-del-postsanchismo.html"
     },
     {
-      "titular": "PP y Vox negocian un acuerdo para aprobar todos los presupuestos de la legislatura",
+      "titular": "El PSOE abre hoy el proceso de sucesión de Sánchez con una gestora plural",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T12:03:52+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261204/11700765/pp-vox-negocian-acuerdo-aprobar-todos-presupuestos-legislatura.html"
+      "fecha": "2026-12-05T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261205/11701286/psoe-activa-hoy-gestora-plural-pilotara-transicion-sanchez.html"
     },
     {
-      "titular": "De profesión, funcionario: las plazas no han dejado de crecer desde 2018",
+      "titular": "El PSOE cierra filas en un Comité Federal para dibujar el futuro del partido tras el sanchismo",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-05T02:36:59+02:00",
-      "enlace": "https://www.abc.es/economia/cuentas-corrientes/falsa-profesion-funcionario-plazas-dejado-crecer-2018-20261204012856-nt.html"
+      "fecha": "2026-12-05T11:13:19+02:00",
+      "enlace": "https://www.abc.es/espana/comite-federal-psoe-tras-dimision-pedro-sanchez-directo-20261205115352-di.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
+      "titular": "Armengol espanta los fantasmas de la gestora de 2017",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-04T18:35:15+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-04/el-supremo-rechaza-la-querella-de-vox-contra-sanchez-y-bolanos-por-el-informe-de-la-uco.html"
+      "fecha": "2026-12-05T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html"
     },
     {
-      "titular": "Las iguanas esconden un secreto capaz de frenar algunos de los virus más mortales",
+      "titular": "El PSOE diseña una gestora con unanimidad de los líderes territoriales para pilotar la transición",
       "medios": [
-        "ABC"
+        "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-05T02:34:18+02:00",
-      "enlace": "https://www.abc.es/salud/iguanas-esconden-secreto-capaz-frenar-virus-mortales-20261203200000-nt.html"
+      "fecha": "2026-12-04T12:54:35+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 50,
+    "antiguedad_minima_min": 6,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2360304,
+        "antiguedad_min": 2360794,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +97,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 147,
+        "items": 142,
         "error": null,
-        "antiguedad_min": 50,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 6,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 138,
+        "items": 128,
         "error": null,
-        "antiguedad_min": 119,
-        "descartados_por_gancho": 12
+        "antiguedad_min": 41,
+        "descartados_por_gancho": 16
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 23,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 52,
-        "descartados_por_gancho": 2
+        "antiguedad_min": 26,
+        "descartados_por_gancho": 1
       }
     ]
   }
