@@ -1,27 +1,9 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-06T19:22:59+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-07T01:30:23+02:00",
   "titulares": [
-    {
-      "titular": "Más allá del hospital: la enfermera gestora de casos, 'puente' entre la sanidad y los servicios sociales",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-06T19:15:58+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261206/mas-alla-del-hospital-la-enfermera-gestora-de-casos-puente-entre-sanidad-los-servicios-sociales/364742_0.html"
-    },
-    {
-      "titular": "Un estudio demuestra el beneficio de los suplementos de vitaminas para el ojo seco, aunque no como único tratamiento",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-06T18:31:57+02:00",
-      "enlace": "https://www.redaccionmedica.com/nutricion/20261206/un-estudio-demuestra-el-beneficio-de-los-suplementos-vitaminas-para-ojo-seco-aunque-no-como-unico-tratamiento/367824_0.html"
-    },
     {
       "titular": "‘Farmacópolis’ logra una aceptación del 78 % al ingreso en pacientes crónicos de Hellín",
       "medios": [
@@ -30,15 +12,6 @@
       "consenso": 1,
       "fecha": "2026-12-06T18:18:48+02:00",
       "enlace": "https://diariofarma.com/2026/12/06/farmacopolis-logra-una-aceptacion-del-78-al-ingreso-en-pacientes-cronicos-de-hellin"
-    },
-    {
-      "titular": "La Red Únicas arranca en Cataluña para compartir datos EE.RR. pediátricas",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T20:55:28+02:00",
-      "enlace": "https://diariofarma.com/2026/12/04/la-red-unicas-arranca-en-cataluna-para-compartir-datos-ee-rr-pediatricas"
     },
     {
       "titular": "Las seis medidas del nuevo paquete farmacéutico europeo para mejorar el acceso a los medicamentos",
@@ -50,6 +23,24 @@
       "enlace": "https://elglobalfarma.com/politica/medidas-nuevo-paquete-farmaceutico-europeo-mejorar-acceso-medicamentos/"
     },
     {
+      "titular": "Más allá del hospital: la enfermera gestora de casos, 'puente' entre la sanidad y los servicios sociales",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-06T19:15:58+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261206/mas-alla-del-hospital-la-enfermera-gestora-de-casos-puente-entre-sanidad-los-servicios-sociales/364742_0.html"
+    },
+    {
+      "titular": "La Red Únicas arranca en Cataluña para compartir datos EE.RR. pediátricas",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-04T20:55:28+02:00",
+      "enlace": "https://diariofarma.com/2026/12/04/la-red-unicas-arranca-en-cataluna-para-compartir-datos-ee-rr-pediatricas"
+    },
+    {
       "titular": "La Farmacia pone en valor ante el Rey su contribución a España: «Es una de las grandes fortalezas de nuestro SNS»",
       "medios": [
         "El Global"
@@ -59,24 +50,34 @@
       "enlace": "https://elglobalfarma.com/farmacia/farmacia-rey-contribucion-espana-grandes-fortalezas-sistema-nacional-salud/"
     },
     {
-      "titular": "El envejecimiento de riñón, hígado y sistema inmune se refleja más en la covarianza de marcadores que en sus niveles",
+      "titular": "El ICO reservará antes de Navidad dos sillas para los pacientes en su segundo centro oncológico integral",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-06T18:25:52+02:00",
-      "enlace": "https://www.redaccionmedica.com/longevidad/20261206/el-envejecimiento-de-rinon-higado-sistema-inmune-se-refleja-mas-en-la-covarianza-marcadores-que-sus-niveles/367810_0.html"
+      "fecha": "2026-12-06T17:20:26+02:00",
+      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261206/el-ico-reservara-antes-de-navidad-dos-sillas-para-los-pacientes-en-su-segundo-centro-oncologico-integral/367251_0.html"
+    },
+    {
+      "titular": "El CGCOF traslada al Rey el compromiso social y asistencial de la farmacia española",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-04T20:41:47+02:00",
+      "enlace": "https://diariofarma.com/2026/12/04/el-cgcof-traslada-al-rey-el-compromiso-social-y-asistencial-de-la-farmacia-espanola"
     }
   ],
   "salud": {
     "feeds_totales": 7,
-    "feeds_ok": 4,
+    "feeds_ok": 3,
     "feeds_caidos": [
       "PMFarma",
       "AEMPS",
-      "EMA"
+      "EMA",
+      "FiercePharma"
     ],
-    "antiguedad_minima_min": 6,
+    "antiguedad_minima_min": 374,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -84,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 64,
+        "antiguedad_min": 431,
         "descartados_por_gancho": 0
       },
       {
@@ -93,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 3168,
+        "antiguedad_min": 3535,
         "descartados_por_gancho": 0
       },
       {
@@ -102,7 +103,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 6,
+        "antiguedad_min": 374,
         "descartados_por_gancho": 0
       },
       {
@@ -132,11 +133,10 @@
       {
         "medio": "FiercePharma",
         "url": "https://www.fiercepharma.com/rss/xml",
-        "ok": true,
+        "ok": false,
         "items": 0,
-        "error": null,
-        "antiguedad_min": null,
-        "descartados_por_gancho": 0
+        "error": "HTTP 403",
+        "antiguedad_min": null
       }
     ]
   }

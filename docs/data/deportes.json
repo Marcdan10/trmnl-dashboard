@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-06T19:22:54+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-07T01:30:19+02:00",
   "titulares": [
     {
-      "titular": "\"El ADN ha dejado que no hay prácticamente ADN de carácter árabe o semita en la Península Ibérica\"",
+      "titular": "5-6: El Betis reina ante el Atlético en una noche loca, cáotica, surrealista e histórica",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-06T18:56:03+02:00",
-      "enlace": "https://www.mundodeportivo.com/tressesenta/20261206/1004259739/jose-luis-corral-historiador-adn-dejado-clarisimo-no-hay-practicamente-adn-caracter-arabe-semita-peninsula-iberica-smd-hst.html"
-    },
-    {
-      "titular": "Luisa Oñate, pensionista: \"Nada de pensiones privadas. Son una estafa. Si viene otra crisis, perdemos los ahorros\"",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-06T18:53:44+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261206/1004259931/luisa-onate-pensionista-peor-casos-2050-habra-17-pib-pensiones-pensiones-privadas-son-estafa-viene-crisis-2008-perdemos-todos-ahorros-dnr-dct.html"
+      "fecha": "2026-12-07T00:22:22+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261206/1004260032/betis-reina-atletico-noche-loca-caotica-surrealista-e-historica.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
+      "titular": "El 1x1 del Atlético de Madrid contra el Real Betis",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-07T00:22:47+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261206/1004260025/1x1-atletico-madrid-real-betis-balpmpie.html"
+    },
+    {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "Matías Prats: \"Yo era mal estudiante, me costaba mucho superar las asignaturas y los cursos. Ya en el colegio visité varios internados\"",
+      "titular": "1-1: Un Real Madrid en inferioridad empata en San Mamés y queda a ocho del Barça",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-06T18:47:40+02:00",
-      "enlace": "https://www.mundodeportivo.com/elotromundo/television/20261206/1004259929/matias-prats-periodista-mal-estudiante-me-costaba-superar-asignaturas-cursos-colegio-visite-internados-dct.html"
+      "fecha": "2026-12-06T19:14:56+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261206/1004259932/asd.html"
     },
     {
-      "titular": "El Sunderland gana por sorpresa en campo del Newcastle",
+      "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-06T18:44:59+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261206/1004259928/sunderland-gana-sorpresa-campo-newcastle.html"
+      "fecha": "2026-12-04T13:07:33+02:00",
+      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
     },
     {
-      "titular": "El Dortmund reina en el 'Revierderby' y recupera el liderato",
+      "titular": "Mourinho: \"¿Se nos ha ido LaLiga? A lo mejor se nos fue antes de empezar\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-06T18:42:51+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/bundesliga/20261206/1004259923/dortmund-reina-revierderby-recupera-liderato.html"
+      "fecha": "2026-12-06T19:42:12+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261206/1004259954/mourinho-ido-laliga-mejor-empezar.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 26,
+    "antiguedad_minima_min": 45,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 3240,
+        "antiguedad_min": 3607,
         "descartados_por_gancho": 5
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 135,
+        "items": 139,
         "error": null,
-        "antiguedad_min": 26,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 45,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",
