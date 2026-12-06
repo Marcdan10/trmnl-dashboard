@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-06T02:43:25+02:00",
+  "generado": "2026-12-06T10:27:28+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,31 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+      "titular": "¿Quién dio la victoria a PP y Vox? Barrios pobres, abstencionistas y fugados de la izquierda",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-05T14:20:53+02:00",
-      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html"
+      "fecha": "2026-12-06T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-06/quien-dio-la-victoria-a-pp-y-vox-barrios-pobres-abstencionistas-y-fugas-de-la-izquierda.html"
     },
     {
-      "titular": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+      "titular": "Las lecciones ya aprendidas de PP y Vox dan pistas sobre el futuro nuevo Gobierno",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-05T13:47:38+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html"
+      "fecha": "2026-12-06T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261206/11701783/lecciones-aprendidas-pp-vox.html"
     },
     {
-      "titular": "Luca Hoek lleva a la natación española a la élite de la velocidad",
+      "titular": "Los nombres que maneja Feijóo para su Gobierno: núcleo duro y experiencia en gestión",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-06T01:21:50+02:00",
-      "enlace": "https://www.abc.es/deportes/luca-hoek-lleva-natacion-espanola-elite-velocidad-20261205152815-nt.html"
+      "fecha": "2026-12-06T10:23:35+02:00",
+      "enlace": "https://www.abc.es/espana/puzzle-feijoo-20261206011605-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "El Gobierno garantiza una transición conforme a la ley tras la llamada del PP exigiendo “neutralidad institucional”",
+      "titular": "Euskadi, una excepción al avance de la derecha: “Hay miedo a Vox y a sus políticas”",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-05T16:29:44+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-05/el-pp-pide-al-psoe-que-no-adquiera-compromiso-de-gasto-ni-haga-nombramientos-en-la-transicion-de-gobierno.html"
+      "fecha": "2026-12-06T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-06/euskadi-una-excepcion-al-avance-de-la-derecha-hay-miedo-a-vox-y-a-sus-politicas.html"
     },
     {
-      "titular": "Illa trata de preservar el legado de Sánchez en Catalunya en la nueva hoja de ruta del PSOE",
+      "titular": "Madrid se vuelca con Urda y traslada allí su Navidad por un día: «El pueblo está tristón, hacía falta algo así»",
       "medios": [
-        "La Vanguardia"
+        "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-05T16:16:51+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261205/11701715/illa-trata-preservar-legado-sanchez-catalunya-nueva-hoja-ruta-psoe.html"
+      "fecha": "2026-12-06T09:54:31+02:00",
+      "enlace": "https://www.abc.es/espana/madrid/ayuso-urda-bueno-20261206001920-nt.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 81,
+    "antiguedad_minima_min": 3,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2361698,
+        "antiguedad_min": 2362162,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +97,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 140,
+        "items": 130,
         "error": null,
-        "antiguedad_min": 85,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 162,
+        "descartados_por_gancho": 10
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 131,
+        "items": 133,
         "error": null,
-        "antiguedad_min": 98,
-        "descartados_por_gancho": 14
+        "antiguedad_min": 88,
+        "descartados_por_gancho": 17
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 24,
+        "items": 22,
         "error": null,
-        "antiguedad_min": 81,
-        "descartados_por_gancho": 1
+        "antiguedad_min": 3,
+        "descartados_por_gancho": 3
       }
     ]
   }
