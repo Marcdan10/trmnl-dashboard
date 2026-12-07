@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-07T07:43:28+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-07T20:08:02+02:00",
   "titulares": [
     {
-      "titular": "Radiografía de los 100 goles de Raphinha con el Barça: todo lo que hay que saber",
+      "titular": "El preocupante parte médico de Iago Aspas",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T01:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004259926/radiografia-100-goles-raphinha-barca-hay.html"
+      "fecha": "2026-12-07T19:58:05+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/celta-vigo/20261207/1004260315/preocupante-parte-medico-iago-aspas.html"
+    },
+    {
+      "titular": "Robinho, preso por una violación en grupo, podrá pedir permisos para trabajar fuera de prisión",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-07T19:53:30+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/internacional/20261207/1004260312/robinho-preso-violacion-grupo-podra-pedir-permisos-trabajar-fuera-prision.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
-      "titular": "Aday Mara hace sufrir a Doncic y el desenlace es un absoluto drama",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-07T06:51:51+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/nba/20261207/1004260064/aday-mara-sufrir-doncic-desenlace-absoluto-drama.html"
-    },
-    {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "5-6: El Betis reina ante el Atlético en una noche loca, cáotica, surrealista e histórica",
+      "titular": "Danila So Delgado, récord de goles en un partido internacional",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T00:22:22+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261206/1004260032/betis-reina-atletico-noche-loca-caotica-surrealista-e-historica.html"
+      "fecha": "2026-12-07T19:46:19+02:00",
+      "enlace": "https://www.mundodeportivo.com/balonmano/20261207/1004260310/delgado-record-goles-partido-internacional.html"
     },
     {
-      "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T13:07:33+02:00",
-      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
-    },
-    {
-      "titular": "1-1: Un Real Madrid en inferioridad empata en San Mamés y queda a ocho del Barça",
+      "titular": "La prioridad del Espanyol en el mercado de invierno",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-06T19:14:56+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261206/1004259932/asd.html"
+      "fecha": "2026-12-07T19:41:55+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261207/1004260307/prioridad-espanyol-mercado-invierno.html"
+    },
+    {
+      "titular": "4-3: El Burgos firma una remontada de locura ante el Cádiz",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-07T19:37:45+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/20261207/1004260303/burgos-firma-remontada-locura-cadiz.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 51,
+    "antiguedad_minima_min": 9,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 3980,
+        "antiguedad_min": 4725,
         "descartados_por_gancho": 5
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 138,
+        "items": 132,
         "error": null,
-        "antiguedad_min": 51,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 9,
+        "descartados_por_gancho": 2
       },
       {
         "medio": "Sport",

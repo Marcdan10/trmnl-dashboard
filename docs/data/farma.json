@@ -1,17 +1,44 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "portadas",
-  "generado": "2026-12-07T07:43:32+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-07T20:08:07+02:00",
   "titulares": [
     {
-      "titular": "‘Farmacópolis’ logra una aceptación del 78 % al ingreso en pacientes crónicos de Hellín",
+      "titular": "La SEFH traslada desde Orlando las novedades farmacoterapéuticas del encuentro ASHP",
       "medios": [
         "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-06T18:18:48+02:00",
-      "enlace": "https://diariofarma.com/2026/12/06/farmacopolis-logra-una-aceptacion-del-78-al-ingreso-en-pacientes-cronicos-de-hellin"
+      "fecha": "2026-12-07T19:24:08+02:00",
+      "enlace": "https://diariofarma.com/2026/12/07/la-sefh-traslada-desde-orlando-las-novedades-farmacoterapeuticas-del-encuentro-ashp"
+    },
+    {
+      "titular": "El PP reclama al Gobierno conocer los gastos detallados de Sanidad para el traspaso de poderes",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-07T19:07:15+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/20261207/el-pp-reclama-al-gobierno-conocer-los-gastos-detallados-de-sanidad-para-el-traspaso-poderes/367842_0.html"
+    },
+    {
+      "titular": "Bellvitge avanza en el ensayo CAR-T para la miastenia gravis: buena tolerancia, a la espera de eficacia",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-07T18:59:05+02:00",
+      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261207/bellvitge-avanza-en-el-ensayo-car-t-para-la-miastenia-gravis-buena-tolerancia-espera-de-eficacia/367415_0.html"
+    },
+    {
+      "titular": "Castilla y León impulsa un plan hasta 2030 para frenar el consumo de antibióticos",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-07T12:42:25+02:00",
+      "enlace": "https://diariofarma.com/2026/12/07/castilla-y-leon-impulsa-un-plan-hasta-2030-para-frenar-el-consumo-de-antibioticos"
     },
     {
       "titular": "Las seis medidas del nuevo paquete farmacéutico europeo para mejorar el acceso a los medicamentos",
@@ -23,24 +50,6 @@
       "enlace": "https://elglobalfarma.com/politica/medidas-nuevo-paquete-farmaceutico-europeo-mejorar-acceso-medicamentos/"
     },
     {
-      "titular": "\"La sanidad concertada va a perder atractivo para quienes aspiran después a una plaza en el sistema público\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-07T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/empresas/sanidad-privada/20261207/la-sanidad-concertada-va-perder-atractivo-para-quienes-aspiran-despues-una-plaza-en-el-sistema-publico/365082_0.html"
-    },
-    {
-      "titular": "La Red Únicas arranca en Cataluña para compartir datos EE.RR. pediátricas",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T20:55:28+02:00",
-      "enlace": "https://diariofarma.com/2026/12/04/la-red-unicas-arranca-en-cataluna-para-compartir-datos-ee-rr-pediatricas"
-    },
-    {
       "titular": "La Farmacia pone en valor ante el Rey su contribución a España: «Es una de las grandes fortalezas de nuestro SNS»",
       "medios": [
         "El Global"
@@ -50,34 +59,24 @@
       "enlace": "https://elglobalfarma.com/farmacia/farmacia-rey-contribucion-espana-grandes-fortalezas-sistema-nacional-salud/"
     },
     {
-      "titular": "Un estudio encuentra la fórmula para reducir la afluencia excesiva de pacientes a Atención Primaria",
+      "titular": "La presión asistencial de Urgencias 'abandona' una parte clave para el paciente",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/servicios-sociales/20261207/un-estudio-encuentra-la-formula-para-reducir-afluencia-excesiva-de-pacientes-atencion-primaria/367362_0.html"
-    },
-    {
-      "titular": "El CGCOF traslada al Rey el compromiso social y asistencial de la farmacia española",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T20:41:47+02:00",
-      "enlace": "https://diariofarma.com/2026/12/04/el-cgcof-traslada-al-rey-el-compromiso-social-y-asistencial-de-la-farmacia-espanola"
+      "fecha": "2026-12-07T17:31:36+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/medicina/20261207/la-presion-asistencial-de-urgencias-abandona-una-parte-clave-para-el-paciente/367835_0.html"
     }
   ],
   "salud": {
     "feeds_totales": 7,
-    "feeds_ok": 3,
+    "feeds_ok": 4,
     "feeds_caidos": [
       "PMFarma",
       "AEMPS",
-      "EMA",
-      "FiercePharma"
+      "EMA"
     ],
-    "antiguedad_minima_min": 103,
+    "antiguedad_minima_min": 43,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +84,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 804,
+        "antiguedad_min": 43,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +93,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 3908,
+        "antiguedad_min": 4653,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +102,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 103,
+        "antiguedad_min": 60,
         "descartados_por_gancho": 0
       },
       {
@@ -133,10 +132,11 @@
       {
         "medio": "FiercePharma",
         "url": "https://www.fiercepharma.com/rss/xml",
-        "ok": false,
+        "ok": true,
         "items": 0,
-        "error": "HTTP 403",
-        "antiguedad_min": null
+        "error": null,
+        "antiguedad_min": null,
+        "descartados_por_gancho": 0
       }
     ]
   }
