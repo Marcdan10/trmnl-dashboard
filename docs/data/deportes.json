@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-08T08:10:32+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-08T20:54:13+02:00",
   "titulares": [
     {
-      "titular": "El once que medita Flick ante el Manchester City",
+      "titular": "Koke señala el camino para salir del bache: \"Volver a nuestra identidad\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T22:33:58+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260364/once-medita-flick-manchester-city.html"
+      "fecha": "2026-12-08T20:22:39+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261208/1004260661/koke-senala-camino-salir-bache-volver-nuestra-identidad.html"
+    },
+    {
+      "titular": "Dabone impulsa al Barça hasta lo más alto de la Liga U",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-08T20:18:58+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/liga-u/20261208/1004260655/dabone-impulsa-barca-alto-liga-u.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
-      "titular": "Rodri: \"Soy un poco pesado con Lamine, un poco padre\"",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-07T14:31:38+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260196/rodri-poco-pesado-lamine-poco-padre.html"
-    },
-    {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T13:07:33+02:00",
-      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
-    },
-    {
-      "titular": "6-1: El Sevilla no tiene piedad con un Málaga sin pulso",
+      "titular": "El pueblo de Catalunya donde más veces ha tocado 'El Gordo' de la Lotería de Navidad",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T23:59:29+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/sevilla/20261207/1004260382/sevilla-no-piedad-malaga-pulso.html"
+      "fecha": "2026-12-08T20:17:35+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261208/1004260653/pueblo-catalunya-veces-tocado-gordo-loteria-navidad-dct.html"
     },
     {
-      "titular": "Flick, sobre la lesión de Pedri: \"No estoy contento, cada jugador tiene que ser honesto\"",
+      "titular": "“No hay ninguna razón para dudar de los resultados de Pogacar, un ciclista como Tadej puede pasar tres controles al día, incluso uno durante la noche”",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T15:13:29+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260204/flick-sobre-lesion-pedri-no-contento-jugador-honesto.html"
+      "fecha": "2026-12-08T20:17:20+02:00",
+      "enlace": "https://www.mundodeportivo.com/ciclismo/20261208/1004260658/no-hay-ninguna-razon-dudar-resultados-pogacar-ciclista-tadej-pasar-tres-controles-dia-noche.html"
+    },
+    {
+      "titular": "Hamilton planta cara a Musk: \"Soy rico. Examinadme. El silencio sería lo más fácil, pero no lo correcto\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-08T20:13:31+02:00",
+      "enlace": "https://www.mundodeportivo.com/motor/f1/20261208/1004260650/lewis-hamilton-planta-cara-elon-musk-han-vuelto-cuestion-mi-mi-estilo-vida-pago-rico-examinadme-lupa-silencio-seria-facil-no-me-pareceria-correcto.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 400,
+    "antiguedad_minima_min": 31,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 5447,
+        "antiguedad_min": 6211,
         "descartados_por_gancho": 5
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 134,
+        "items": 133,
         "error": null,
-        "antiguedad_min": 400,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 31,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",
