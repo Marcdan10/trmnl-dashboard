@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-07T20:08:02+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-08T08:10:32+02:00",
   "titulares": [
     {
-      "titular": "El preocupante parte médico de Iago Aspas",
+      "titular": "El once que medita Flick ante el Manchester City",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T19:58:05+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/celta-vigo/20261207/1004260315/preocupante-parte-medico-iago-aspas.html"
-    },
-    {
-      "titular": "Robinho, preso por una violación en grupo, podrá pedir permisos para trabajar fuera de prisión",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-07T19:53:30+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/internacional/20261207/1004260312/robinho-preso-violacion-grupo-podra-pedir-permisos-trabajar-fuera-prision.html"
+      "fecha": "2026-12-07T22:33:58+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260364/once-medita-flick-manchester-city.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
+      "titular": "Rodri: \"Soy un poco pesado con Lamine, un poco padre\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-07T14:31:38+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260196/rodri-poco-pesado-lamine-poco-padre.html"
+    },
+    {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "Danila So Delgado, récord de goles en un partido internacional",
+      "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T19:46:19+02:00",
-      "enlace": "https://www.mundodeportivo.com/balonmano/20261207/1004260310/delgado-record-goles-partido-internacional.html"
+      "fecha": "2026-12-04T13:07:33+02:00",
+      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
     },
     {
-      "titular": "La prioridad del Espanyol en el mercado de invierno",
+      "titular": "6-1: El Sevilla no tiene piedad con un Málaga sin pulso",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T19:41:55+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261207/1004260307/prioridad-espanyol-mercado-invierno.html"
+      "fecha": "2026-12-07T23:59:29+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/sevilla/20261207/1004260382/sevilla-no-piedad-malaga-pulso.html"
     },
     {
-      "titular": "4-3: El Burgos firma una remontada de locura ante el Cádiz",
+      "titular": "Flick, sobre la lesión de Pedri: \"No estoy contento, cada jugador tiene que ser honesto\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T19:37:45+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/20261207/1004260303/burgos-firma-remontada-locura-cadiz.html"
+      "fecha": "2026-12-07T15:13:29+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260204/flick-sobre-lesion-pedri-no-contento-jugador-honesto.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 9,
+    "antiguedad_minima_min": 400,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 4725,
+        "antiguedad_min": 5447,
         "descartados_por_gancho": 5
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 132,
+        "items": 134,
         "error": null,
-        "antiguedad_min": 9,
-        "descartados_por_gancho": 2
+        "antiguedad_min": 400,
+        "descartados_por_gancho": 3
       },
       {
         "medio": "Sport",

@@ -1,8 +1,8 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-07T20:08:07+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-08T08:10:36+02:00",
   "titulares": [
     {
       "titular": "La SEFH traslada desde Orlando las novedades farmacoterapéuticas del encuentro ASHP",
@@ -14,22 +14,22 @@
       "enlace": "https://diariofarma.com/2026/12/07/la-sefh-traslada-desde-orlando-las-novedades-farmacoterapeuticas-del-encuentro-ashp"
     },
     {
-      "titular": "El PP reclama al Gobierno conocer los gastos detallados de Sanidad para el traspaso de poderes",
+      "titular": "Las seis medidas del nuevo paquete farmacéutico europeo para mejorar el acceso a los medicamentos",
       "medios": [
-        "Redacción Médica"
+        "El Global"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T19:07:15+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/20261207/el-pp-reclama-al-gobierno-conocer-los-gastos-detallados-de-sanidad-para-el-traspaso-poderes/367842_0.html"
+      "fecha": "2026-12-04T14:34:43+02:00",
+      "enlace": "https://elglobalfarma.com/politica/medidas-nuevo-paquete-farmaceutico-europeo-mejorar-acceso-medicamentos/"
     },
     {
-      "titular": "Bellvitge avanza en el ensayo CAR-T para la miastenia gravis: buena tolerancia, a la espera de eficacia",
+      "titular": "Fin al embudo de la carrera profesional en sanidad: el Supremo estudia resolver automáticamente las denuncias",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T18:59:05+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261207/bellvitge-avanza-en-el-ensayo-car-t-para-la-miastenia-gravis-buena-tolerancia-espera-de-eficacia/367415_0.html"
+      "fecha": "2026-12-08T06:00:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/derecho-sanitario/20261208/fin-al-embudo-de-la-carrera-profesional-en-sanidad-el-supremo-estudia-resolver-automaticamente-las-denuncias/367418_0.html"
     },
     {
       "titular": "Castilla y León impulsa un plan hasta 2030 para frenar el consumo de antibióticos",
@@ -41,15 +41,6 @@
       "enlace": "https://diariofarma.com/2026/12/07/castilla-y-leon-impulsa-un-plan-hasta-2030-para-frenar-el-consumo-de-antibioticos"
     },
     {
-      "titular": "Las seis medidas del nuevo paquete farmacéutico europeo para mejorar el acceso a los medicamentos",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T14:34:43+02:00",
-      "enlace": "https://elglobalfarma.com/politica/medidas-nuevo-paquete-farmaceutico-europeo-mejorar-acceso-medicamentos/"
-    },
-    {
       "titular": "La Farmacia pone en valor ante el Rey su contribución a España: «Es una de las grandes fortalezas de nuestro SNS»",
       "medios": [
         "El Global"
@@ -59,13 +50,22 @@
       "enlace": "https://elglobalfarma.com/farmacia/farmacia-rey-contribucion-espana-grandes-fortalezas-sistema-nacional-salud/"
     },
     {
-      "titular": "La presión asistencial de Urgencias 'abandona' una parte clave para el paciente",
+      "titular": "Joan, el pediatra que acompaña a sus pacientes con su violín: \"La atención debe ir más allá del diagnóstico y los fármacos\"",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-07T17:31:36+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/medicina/20261207/la-presion-asistencial-de-urgencias-abandona-una-parte-clave-para-el-paciente/367835_0.html"
+      "fecha": "2026-12-08T06:00:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/medicina/20261208/joan-el-pediatra-que-acompana-sus-pacientes-con-su-violin-la-atencion-debe-ir-mas-alla-del-diagnostico-los-farmacos/366545_0.html"
+    },
+    {
+      "titular": "Industria pone en valor el modelo integrado de fabricación de vacunas de Hipra",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-07T12:24:15+02:00",
+      "enlace": "https://diariofarma.com/2026/12/07/industria-pone-en-valor-el-modelo-integrado-de-fabricacion-de-vacunas-de-hipra"
     }
   ],
   "salud": {
@@ -76,7 +76,7 @@
       "AEMPS",
       "EMA"
     ],
-    "antiguedad_minima_min": 43,
+    "antiguedad_minima_min": 130,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -84,7 +84,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 43,
+        "antiguedad_min": 766,
         "descartados_por_gancho": 0
       },
       {
@@ -93,17 +93,17 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 4653,
+        "antiguedad_min": 5375,
         "descartados_por_gancho": 0
       },
       {
         "medio": "Redacción Médica",
         "url": "https://www.redaccionmedica.com/rss/",
         "ok": true,
-        "items": 30,
+        "items": 29,
         "error": null,
-        "antiguedad_min": 60,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 130,
+        "descartados_por_gancho": 1
       },
       {
         "medio": "PMFarma",
