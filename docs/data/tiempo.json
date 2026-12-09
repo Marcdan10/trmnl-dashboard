@@ -1,10 +1,90 @@
 {
   "ciudad": "Barcelona",
-  "generado": "2026-12-09T03:58:46",
+  "generado": "2026-12-09T17:43:43",
   "horas": [
     {
+      "hora": "18",
+      "temp": 13,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "19",
+      "temp": 13,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "20",
+      "temp": 12,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "21",
+      "temp": 11,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "22",
+      "temp": 10,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "23",
+      "temp": 10,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "00",
+      "temp": 10,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "01",
+      "temp": 10,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "02",
+      "temp": 10,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "03",
+      "temp": 10,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
       "hora": "04",
-      "temp": 9,
+      "temp": 10,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -12,98 +92,18 @@
     },
     {
       "hora": "05",
-      "temp": 9,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
-    },
-    {
-      "hora": "06",
-      "temp": 9,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "07",
-      "temp": 9,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "08",
-      "temp": 9,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
-    },
-    {
-      "hora": "09",
-      "temp": 9,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "10",
-      "temp": 9,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "sol"
-    },
-    {
-      "hora": "11",
       "temp": 10,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
-      "icono": "sol"
-    },
-    {
-      "hora": "12",
-      "temp": 11,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "sol"
-    },
-    {
-      "hora": "13",
-      "temp": 12,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "sol"
-    },
-    {
-      "hora": "14",
-      "temp": 13,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "15",
-      "temp": 13,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "sol"
+      "icono": "luna"
     }
   ],
   "dias": [
     {
       "etiqueta": "jue 10",
-      "max": 15,
-      "min": 10,
+      "max": 14,
+      "min": 9,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -113,6 +113,16 @@
     {
       "etiqueta": "vie 11",
       "max": 15,
+      "min": 10,
+      "prob": 3,
+      "mm": 0,
+      "mostrar_prob": false,
+      "destacar": false,
+      "icono": "nube"
+    },
+    {
+      "etiqueta": "sáb 12",
+      "max": 16,
       "min": 9,
       "prob": 0,
       "mm": 0,
@@ -121,19 +131,9 @@
       "icono": "nube"
     },
     {
-      "etiqueta": "sáb 12",
-      "max": 15,
-      "min": 9,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "destacar": false,
-      "icono": "sol"
-    },
-    {
       "etiqueta": "dom 13",
       "max": 16,
-      "min": 7,
+      "min": 11,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -162,9 +162,9 @@
     },
     {
       "etiqueta": "mié 16",
-      "max": 13,
+      "max": 15,
       "min": 5,
-      "prob": 2,
+      "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
       "destacar": false,

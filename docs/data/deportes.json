@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-09T05:58:40+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-09T19:43:17+02:00",
   "titulares": [
     {
-      "titular": "2-1: ¡Victoria de equipazo ante un gran City!",
+      "titular": "Inicio espectacular de Audrey Pascual en la Copa del Mundo esquí alpino paralímpico con dos medallas de plata",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-08T23:53:23+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260679/barca-city.html"
+      "fecha": "2026-12-09T19:22:35+02:00",
+      "enlace": "https://www.mundodeportivo.com/deportes-invierno/20261209/1004261089/inicio-espectacular-audrey-pascual-copa-mundo-esqui-alpino-paralimpico-dos-medallas-plata.html"
+    },
+    {
+      "titular": "A partir del 22 de enero, estos patinetes eléctricos ya no podrán circular más",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-09T19:01:57+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261209/1004261060/dgt-cambia-normas-partir-22-enero-2027-patinetes-electricos-no-podran-circular-dct.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
-      "titular": "Así queda la clasificación de la Champions con el Barça ya líder provisional",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-08T23:50:43+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260734/asi-queda-clasificacion-champions.html"
-    },
-    {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "Raphinha: \"Puedo mejorar mucho\"",
+      "titular": "Horario, canal y dónde ver por TV hoy el Arsenal - Real Madrid",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-09T00:27:06+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260742/raphia.html"
+      "fecha": "2026-12-09T18:56:36+02:00",
+      "enlace": "https://www.mundodeportivo.com/horarios/futbol/20261208/1004260668/horario-canal-ver-tv-arsenal-real-madrid-uefa-champions-league.html"
     },
     {
-      "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T13:07:33+02:00",
-      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
-    },
-    {
-      "titular": "Fermín, sobre su celebración: \"​​No va por los árbitros ni va por Mourinho\"",
+      "titular": "Paredes, envuelto en una pelea callejera con intercambio de golpes",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-09T00:55:28+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260745/fermin-sobre-celebracion-no-arbitros-mourinho.html"
+      "fecha": "2026-12-09T18:52:32+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/internacional/20261209/1004261074/paredes-envuelto-pelea-callejera-intercambio-golpes.html"
+    },
+    {
+      "titular": "Tapia, Coello, Bea González y mucho más: consigue el especial de las Premier Padel Finals de Barcelona con MD",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-09T18:40:41+02:00",
+      "enlace": "https://www.mundodeportivo.com/padel/premier-padel/20261209/1004261041/tapia-coello-bea-gonzalez-consigue-especial-premier-padel-finals-barcelona-mundo-deportivo.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 256,
+    "antiguedad_minima_min": 20,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 6755,
+        "antiguedad_min": 7580,
         "descartados_por_gancho": 5
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 138,
+        "items": 131,
         "error": null,
-        "antiguedad_min": 256,
-        "descartados_por_gancho": 10
+        "antiguedad_min": 20,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",
