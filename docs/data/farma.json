@@ -1,17 +1,26 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-08T20:54:20+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-09T05:58:46+02:00",
   "titulares": [
     {
-      "titular": "La ciencia rompe el mito de que el erasmus es una fiesta: así aprenden los estudiantes de la sanidad",
+      "titular": "España avala simplificar productos sanitarios e in vitro y exige vigilancia en alto riesgo",
       "medios": [
-        "Redacción Médica"
+        "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-08T19:30:23+02:00",
-      "enlace": "https://www.redaccionmedica.com/formacion/estudiantes/20261208/la-ciencia-rompe-el-mito-de-que-erasmus-es-una-fiesta-asi-aprenden-los-estudiantes-la-sanidad/367852_0.html"
+      "fecha": "2026-12-08T14:32:06+02:00",
+      "enlace": "https://diariofarma.com/2026/12/08/espana-avala-simplificar-productos-sanitarios-e-in-vitro-y-exige-vigilancia-en-alto-riesgo"
+    },
+    {
+      "titular": "Las seis medidas del nuevo paquete farmacéutico europeo para mejorar el acceso a los medicamentos",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-04T14:34:43+02:00",
+      "enlace": "https://elglobalfarma.com/politica/medidas-nuevo-paquete-farmaceutico-europeo-mejorar-acceso-medicamentos/"
     },
     {
       "titular": "Los decanos asumen la IA en Medicina con cautela ética y abren la puerta a un TFG más oral",
@@ -23,15 +32,6 @@
       "enlace": "https://www.redaccionmedica.com/formacion/estudiantes/20261208/los-decanos-asumen-la-ia-en-medicina-con-cautela-etica-abren-puerta-un-tfg-mas-oral/367473_0.html"
     },
     {
-      "titular": "España avala simplificar productos sanitarios e in vitro y exige vigilancia en alto riesgo",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-08T14:32:06+02:00",
-      "enlace": "https://diariofarma.com/2026/12/08/espana-avala-simplificar-productos-sanitarios-e-in-vitro-y-exige-vigilancia-en-alto-riesgo"
-    },
-    {
       "titular": "Alicante suma un segundo robot para dosificar fármacos en centros sociosanitarios",
       "medios": [
         "Diariofarma"
@@ -39,15 +39,6 @@
       "consenso": 1,
       "fecha": "2026-12-08T13:59:41+02:00",
       "enlace": "https://diariofarma.com/2026/12/08/alicante-refuerza-con-un-segundo-robot-la-preparacion-de-dosis-unitarias-en-centros-sociosanitarios"
-    },
-    {
-      "titular": "Las seis medidas del nuevo paquete farmacéutico europeo para mejorar el acceso a los medicamentos",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-04T14:34:43+02:00",
-      "enlace": "https://elglobalfarma.com/politica/medidas-nuevo-paquete-farmaceutico-europeo-mejorar-acceso-medicamentos/"
     },
     {
       "titular": "La Farmacia pone en valor ante el Rey su contribución a España: «Es una de las grandes fortalezas de nuestro SNS»",
@@ -66,17 +57,27 @@
       "consenso": 1,
       "fecha": "2026-12-08T18:06:46+02:00",
       "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261208/monica-garcia-reclama-una-normativa-europea-mas-estricta-frente-los-nuevos-productos-de-tabaco/367850_0.html"
+    },
+    {
+      "titular": "Bruselas evalúa el Reglamento ETS y sopesa cobrar tasas a la industria por consultas",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-08T13:50:10+02:00",
+      "enlace": "https://diariofarma.com/2026/12/08/bruselas-evalua-el-reglamento-de-ets-y-sopesa-cobrar-tasas-a-la-industria-por-consultas"
     }
   ],
   "salud": {
     "feeds_totales": 7,
-    "feeds_ok": 4,
+    "feeds_ok": 3,
     "feeds_caidos": [
       "PMFarma",
       "AEMPS",
-      "EMA"
+      "EMA",
+      "FiercePharma"
     ],
-    "antiguedad_minima_min": 83,
+    "antiguedad_minima_min": 628,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -84,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 382,
+        "antiguedad_min": 926,
         "descartados_por_gancho": 0
       },
       {
@@ -93,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 6139,
+        "antiguedad_min": 6683,
         "descartados_por_gancho": 0
       },
       {
@@ -102,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 83,
+        "antiguedad_min": 628,
         "descartados_por_gancho": 1
       },
       {
@@ -132,11 +133,10 @@
       {
         "medio": "FiercePharma",
         "url": "https://www.fiercepharma.com/rss/xml",
-        "ok": true,
+        "ok": false,
         "items": 0,
-        "error": null,
-        "antiguedad_min": null,
-        "descartados_por_gancho": 0
+        "error": "HTTP 403",
+        "antiguedad_min": null
       }
     ]
   }

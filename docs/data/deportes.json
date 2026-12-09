@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-08T20:54:13+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-09T05:58:40+02:00",
   "titulares": [
     {
-      "titular": "Koke señala el camino para salir del bache: \"Volver a nuestra identidad\"",
+      "titular": "2-1: ¡Victoria de equipazo ante un gran City!",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-08T20:22:39+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261208/1004260661/koke-senala-camino-salir-bache-volver-nuestra-identidad.html"
-    },
-    {
-      "titular": "Dabone impulsa al Barça hasta lo más alto de la Liga U",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-08T20:18:58+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/liga-u/20261208/1004260655/dabone-impulsa-barca-alto-liga-u.html"
+      "fecha": "2026-12-08T23:53:23+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260679/barca-city.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
+      "titular": "Así queda la clasificación de la Champions con el Barça ya líder provisional",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-08T23:50:43+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260734/asi-queda-clasificacion-champions.html"
+    },
+    {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "El pueblo de Catalunya donde más veces ha tocado 'El Gordo' de la Lotería de Navidad",
+      "titular": "Raphinha: \"Puedo mejorar mucho\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-08T20:17:35+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261208/1004260653/pueblo-catalunya-veces-tocado-gordo-loteria-navidad-dct.html"
+      "fecha": "2026-12-09T00:27:06+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260742/raphia.html"
     },
     {
-      "titular": "“No hay ninguna razón para dudar de los resultados de Pogacar, un ciclista como Tadej puede pasar tres controles al día, incluso uno durante la noche”",
+      "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-08T20:17:20+02:00",
-      "enlace": "https://www.mundodeportivo.com/ciclismo/20261208/1004260658/no-hay-ninguna-razon-dudar-resultados-pogacar-ciclista-tadej-pasar-tres-controles-dia-noche.html"
+      "fecha": "2026-12-04T13:07:33+02:00",
+      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
     },
     {
-      "titular": "Hamilton planta cara a Musk: \"Soy rico. Examinadme. El silencio sería lo más fácil, pero no lo correcto\"",
+      "titular": "Fermín, sobre su celebración: \"​​No va por los árbitros ni va por Mourinho\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-08T20:13:31+02:00",
-      "enlace": "https://www.mundodeportivo.com/motor/f1/20261208/1004260650/lewis-hamilton-planta-cara-elon-musk-han-vuelto-cuestion-mi-mi-estilo-vida-pago-rico-examinadme-lupa-silencio-seria-facil-no-me-pareceria-correcto.html"
+      "fecha": "2026-12-09T00:55:28+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260745/fermin-sobre-celebracion-no-arbitros-mourinho.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 31,
+    "antiguedad_minima_min": 256,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 6211,
+        "antiguedad_min": 6755,
         "descartados_por_gancho": 5
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 133,
+        "items": 138,
         "error": null,
-        "antiguedad_min": 31,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 256,
+        "descartados_por_gancho": 10
       },
       {
         "medio": "Sport",
