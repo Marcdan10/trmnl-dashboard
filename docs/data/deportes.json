@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-09T19:43:17+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-10T09:17:16+02:00",
   "titulares": [
     {
-      "titular": "Inicio espectacular de Audrey Pascual en la Copa del Mundo esquí alpino paralímpico con dos medallas de plata",
+      "titular": "Dani Olmo-Rodri-Fermín: otro tridente para Flick",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-09T19:22:35+02:00",
-      "enlace": "https://www.mundodeportivo.com/deportes-invierno/20261209/1004261089/inicio-espectacular-audrey-pascual-copa-mundo-esqui-alpino-paralimpico-dos-medallas-plata.html"
-    },
-    {
-      "titular": "A partir del 22 de enero, estos patinetes eléctricos ya no podrán circular más",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-09T19:01:57+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261209/1004261060/dgt-cambia-normas-partir-22-enero-2027-patinetes-electricos-no-podran-circular-dct.html"
+      "fecha": "2026-12-10T01:30:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261097/dani-olmo-rodri-fermin-tridente-flick.html"
     },
     {
       "titular": "Malestar en el PSOE por la emergente popularidad de Borja Sanjuán como posible sucesor de Pedro Sánchez",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/04/malestar-psoe-emergente-popularidad-borja-sanjuan-hecho-reflexiones-sentido.html"
     },
     {
+      "titular": "2-4: El Real Madrid aleja los fantasmas ganando al Arsenal",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-09T23:59:27+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261209/1004261206/real-madrid-aleja-fantasmas-ganando-arsenal.html"
+    },
+    {
       "titular": "El ciclista francés Aurélien Paret-Peintre anuncia que padece un linfoma",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/ciclismo/2026/12/04/ciclista-frances-aurelien-paret-peintre-anuncia-padece-linfoma.html"
     },
     {
-      "titular": "Horario, canal y dónde ver por TV hoy el Arsenal - Real Madrid",
+      "titular": "El sorteo de Copa, en directo: Real Madrid, Barça, Atlético y la Real entran en el bombo",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-09T18:56:36+02:00",
-      "enlace": "https://www.mundodeportivo.com/horarios/futbol/20261208/1004260668/horario-canal-ver-tv-arsenal-real-madrid-uefa-champions-league.html"
+      "fecha": "2026-12-04T13:07:33+02:00",
+      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
     },
     {
-      "titular": "Paredes, envuelto en una pelea callejera con intercambio de golpes",
+      "titular": "Problema solventado en el Barça: ya hay defensa fija",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-09T18:52:32+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/internacional/20261209/1004261074/paredes-envuelto-pelea-callejera-intercambio-golpes.html"
+      "fecha": "2026-12-10T06:00:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261120/problema-solventado-barca-hay-defensa-fija.html"
     },
     {
-      "titular": "Tapia, Coello, Bea González y mucho más: consigue el especial de las Premier Padel Finals de Barcelona con MD",
+      "titular": "Lisandro y Schlotterbeck se enfrían",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-09T18:40:41+02:00",
-      "enlace": "https://www.mundodeportivo.com/padel/premier-padel/20261209/1004261041/tapia-coello-bea-gonzalez-consigue-especial-premier-padel-finals-barcelona-mundo-deportivo.html"
+      "fecha": "2026-12-10T07:00:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261113/lisandro-schlotterbeck-enfrian.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 20,
+    "antiguedad_minima_min": 28,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 72,
         "error": null,
-        "antiguedad_min": 7580,
+        "antiguedad_min": 8394,
         "descartados_por_gancho": 5
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 131,
+        "items": 133,
         "error": null,
-        "antiguedad_min": 20,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 28,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "Sport",
