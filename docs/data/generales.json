@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-10T09:17:11+02:00",
+  "generado": "2026-12-11T02:28:56+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,31 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral",
+      "titular": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T06:30:01+02:00",
-      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-10/el-triunfo-de-la-derecha-no-frena-la-agitacion-sobre-un-supuesto-fraude-electoral.html"
+      "fecha": "2026-12-10T22:32:16+02:00",
+      "enlace": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html"
     },
     {
-      "titular": "La ultraderecha en Sajonia-Anhalt quiere empezar a gobernar contra la “migración descontrolada”",
+      "titular": "Eisenkot, nuevo primer ministro israelí por la mínima",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T07:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261210/11704436/sajonia-anhalt-siegmund-ultraderecha-migracion-alemania-primeros-planes-gobierno.html"
+      "fecha": "2026-12-10T22:20:25+02:00",
+      "enlace": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html"
     },
     {
-      "titular": "De la Espriella denuncia un intento de atentado con drones por disidencias de las FARC",
+      "titular": "Defensa abre el plazo para 116 plazas fijas en los Arsenales de la Armada: solo piden la ESO y no puntúa la experiencia",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T08:40:14+02:00",
-      "enlace": "https://www.abc.es/internacional/espriella-denuncia-intento-atentado-drones-disidencias-farc-20261210074014-nt.html"
+      "fecha": "2026-12-11T02:19:39+02:00",
+      "enlace": "https://www.abc.es/economia/cuentas-corrientes/defensa-abre-plazo-116-plazas-fijas-arsenales-20261211011841-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Abascal quiere sumar el gobierno de Feijóo al futuro eje ultra París-Roma-Madrid",
+      "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T06:30:01+02:00",
-      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html"
+      "fecha": "2026-12-10T22:20:07+02:00",
+      "enlace": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html"
     },
     {
-      "titular": "Putin hablará de guerra, paz y pensiones en su maratón televisivo anual",
+      "titular": "Gadi Eisenkot, el general que ha destronado a Netanyahu",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T07:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261210/11704188/putin-hablara-de-guerra-paz-y-pensiones-en-su-maraton-televisivo-anual-linea-directa.html"
+      "fecha": "2026-12-10T13:48:51+02:00",
+      "enlace": "https://www.lavanguardia.com/internacional/20261210/11704894/gadi-eisenkot-general-destronar-netanyahu.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 10,
+    "antiguedad_minima_min": 9,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2367852,
+        "antiguedad_min": 2368883,
         "descartados_por_gancho": 0
       },
       {
@@ -97,19 +97,19 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 140,
+        "items": 144,
         "error": null,
-        "antiguedad_min": 10,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 83,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 120,
+        "items": 131,
         "error": null,
-        "antiguedad_min": 77,
-        "descartados_por_gancho": 12
+        "antiguedad_min": 242,
+        "descartados_por_gancho": 11
       },
       {
         "medio": "ABC",
@@ -117,7 +117,7 @@
         "ok": true,
         "items": 24,
         "error": null,
-        "antiguedad_min": 36,
+        "antiguedad_min": 9,
         "descartados_por_gancho": 1
       }
     ]
