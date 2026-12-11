@@ -1,9 +1,64 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "portadas",
-  "generado": "2026-12-11T02:28:56+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-11T17:36:36+02:00",
   "titulares": [
+    {
+      "titular": "El coleccionista que ha comprado el vestido de Diana por 5 millones: «No me sobra la plata»",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-11T17:18:40+02:00",
+      "enlace": "https://www.abc.es/gente/coleccionista-comprado-vestido-diana-millones-sobra-plata-20261211143112-nt.html"
+    },
+    {
+      "titular": "Expedientan otras vez a Intaurrondo por criticar a Feijóo",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-11T17:18:26+02:00",
+      "enlace": "https://www.abc.es/espana/jec-abre-nuevo-expediente-intxaurrondo-criticas-feijoo-20261211152744-nt.html"
+    },
+    {
+      "titular": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-11T17:16:50+02:00",
+      "enlace": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html"
+    },
+    {
+      "titular": "El Institut del Teatre de Barcelona abre un expediente por acoso sexual a un profesor denunciado por 11 alumnos",
+      "medios": [
+        "El País",
+        "La Vanguardia"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-11T17:11:08+02:00",
+      "enlace": "https://elpais.com/sociedad/2026-12-11/el-institut-del-teatre-de-barcelona-abre-un-expediente-por-acoso-sexual-a-un-profesor-denunciado-por-once-alumnos.html"
+    },
+    {
+      "titular": "La fama tiene un precio (y menudo precio)",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-11T17:05:50+02:00",
+      "enlace": "https://www.lavanguardia.com/gente/corazon/20261211/11706247/fama-precio-menudo-precio.html"
+    },
+    {
+      "titular": "El final del 2026 de Enric Mas inspira al Movistar para la nueva temporada",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-11T17:03:47+02:00",
+      "enlace": "https://www.lavanguardia.com/deportes/ciclismo/20261211/11706252/final-2026-enric-inspira-movistar-nueva-temporada.html"
+    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -12,60 +67,6 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
-    },
-    {
-      "titular": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-10T22:32:16+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html"
-    },
-    {
-      "titular": "Eisenkot, nuevo primer ministro israelí por la mínima",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-10T22:20:25+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html"
-    },
-    {
-      "titular": "Defensa abre el plazo para 116 plazas fijas en los Arsenales de la Armada: solo piden la ESO y no puntúa la experiencia",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-11T02:19:39+02:00",
-      "enlace": "https://www.abc.es/economia/cuentas-corrientes/defensa-abre-plazo-116-plazas-fijas-arsenales-20261211011841-nt.html"
-    },
-    {
-      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
-      "medios": [
-        "RTVE"
-      ],
-      "consenso": 1,
-      "fecha": "2022-06-10T00:03:00+02:00",
-      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
-    },
-    {
-      "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-10T22:20:07+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html"
-    },
-    {
-      "titular": "Gadi Eisenkot, el general que ha destronado a Netanyahu",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-10T13:48:51+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261210/11704894/gadi-eisenkot-general-destronar-netanyahu.html"
     }
   ],
   "salud": {
@@ -74,7 +75,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 9,
+    "antiguedad_minima_min": 17,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2368883,
+        "antiguedad_min": 2369791,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +98,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 144,
+        "items": 143,
         "error": null,
-        "antiguedad_min": 83,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 19,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 131,
+        "items": 134,
         "error": null,
-        "antiguedad_min": 242,
-        "descartados_por_gancho": 11
+        "antiguedad_min": 30,
+        "descartados_por_gancho": 16
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 24,
+        "items": 25,
         "error": null,
-        "antiguedad_min": 9,
-        "descartados_por_gancho": 1
+        "antiguedad_min": 17,
+        "descartados_por_gancho": 0
       }
     ]
   }
