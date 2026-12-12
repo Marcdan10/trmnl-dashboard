@@ -1,64 +1,9 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "ultimas",
-  "generado": "2026-12-11T17:36:36+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-12T09:58:16+02:00",
   "titulares": [
-    {
-      "titular": "El coleccionista que ha comprado el vestido de Diana por 5 millones: «No me sobra la plata»",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-11T17:18:40+02:00",
-      "enlace": "https://www.abc.es/gente/coleccionista-comprado-vestido-diana-millones-sobra-plata-20261211143112-nt.html"
-    },
-    {
-      "titular": "Expedientan otras vez a Intaurrondo por criticar a Feijóo",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-11T17:18:26+02:00",
-      "enlace": "https://www.abc.es/espana/jec-abre-nuevo-expediente-intxaurrondo-criticas-feijoo-20261211152744-nt.html"
-    },
-    {
-      "titular": "La comunidad científica reclama a Feijóo que mantenga el Ministerio de Ciencia",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-11T17:16:50+02:00",
-      "enlace": "https://elpais.com/ciencia/2026-12-11/la-comunidad-cientifica-reclama-a-feijoo-que-mantenga-el-ministerio-de-ciencia.html"
-    },
-    {
-      "titular": "El Institut del Teatre de Barcelona abre un expediente por acoso sexual a un profesor denunciado por 11 alumnos",
-      "medios": [
-        "El País",
-        "La Vanguardia"
-      ],
-      "consenso": 2,
-      "fecha": "2026-12-11T17:11:08+02:00",
-      "enlace": "https://elpais.com/sociedad/2026-12-11/el-institut-del-teatre-de-barcelona-abre-un-expediente-por-acoso-sexual-a-un-profesor-denunciado-por-once-alumnos.html"
-    },
-    {
-      "titular": "La fama tiene un precio (y menudo precio)",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-11T17:05:50+02:00",
-      "enlace": "https://www.lavanguardia.com/gente/corazon/20261211/11706247/fama-precio-menudo-precio.html"
-    },
-    {
-      "titular": "El final del 2026 de Enric Mas inspira al Movistar para la nueva temporada",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-11T17:03:47+02:00",
-      "enlace": "https://www.lavanguardia.com/deportes/ciclismo/20261211/11706252/final-2026-enric-inspira-movistar-nueva-temporada.html"
-    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -67,6 +12,60 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
+    },
+    {
+      "titular": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-12T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html"
+    },
+    {
+      "titular": "Puigdemont vuelve a Catalunya nueve años después sin haber definido su futuro político",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-12T01:05:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261212/11706366/puigdemont-nueve-anos.html"
+    },
+    {
+      "titular": "Puigdemont vuelve a una Cataluña sin mayoría independentista y con el soberanismo fragmentado",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-12T09:44:07+02:00",
+      "enlace": "https://www.abc.es/espana/cataluna/puigdemont-vuelve-cataluna-mayoria-independentista-soberanismo-fragmentado-20261212012219-nt.html"
+    },
+    {
+      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+      "medios": [
+        "RTVE"
+      ],
+      "consenso": 1,
+      "fecha": "2022-06-10T00:03:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
+    },
+    {
+      "titular": "Auditorías, hoteles y sospechas: Feijóo sigue la pista de Juan Manuel Moreno para pactar con Vox",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-11T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-11/auditorias-hoteles-y-sospechas-feijoo-sigue-la-pista-de-juan-manuel-moreno-para-pactar-con-vox.html"
+    },
+    {
+      "titular": "Las primeras horas de Puigdemont en Catalunya: En coche oficial al Parlament y visita a Amer",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-12T01:05:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261212/11706356/primeras-horas-puigdemont-catalunya-coche-oficial-parlament-visita-amer.html"
     }
   ],
   "salud": {
@@ -75,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 17,
+    "antiguedad_minima_min": 11,
     "detalle": [
       {
         "medio": "RTVE",
@@ -83,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2369791,
+        "antiguedad_min": 2370773,
         "descartados_por_gancho": 0
       },
       {
@@ -98,28 +97,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 143,
+        "items": 129,
         "error": null,
-        "antiguedad_min": 19,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 11,
+        "descartados_por_gancho": 9
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 134,
+        "items": 122,
         "error": null,
-        "antiguedad_min": 30,
-        "descartados_por_gancho": 16
+        "antiguedad_min": 68,
+        "descartados_por_gancho": 17
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 23,
         "error": null,
-        "antiguedad_min": 17,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 14,
+        "descartados_por_gancho": 2
       }
     ]
   }

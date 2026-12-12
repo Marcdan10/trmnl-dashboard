@@ -1,26 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-11T17:36:41+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-12T09:58:20+02:00",
   "titulares": [
     {
-      "titular": "Nandu Jubany presenta su nuevo coche y su nuevo compañero de viaje para el Dakar 2027",
+      "titular": "El líder Barça quiere más: prohibido relajarse ante el colista Málaga",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-11T17:22:06+02:00",
-      "enlace": "https://www.mundodeportivo.com/motor/rally-dakar/20261211/1004261882/nandu-jubany-presenta-nuevo-coche-nuevo-companero-viaje-dakar.html"
+      "fecha": "2026-12-12T08:00:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004261881/lider-barca-quiere-prohibido-relajarse-colista-malaga.html"
     },
     {
-      "titular": "Sorteo del Mundial 2027 de Brasil",
+      "titular": "El secreto del nuevo estilismo de Lamine Yamal: la hermana de Rosalía",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-11T17:17:06+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/femenino/20261211/1004261886/sorteo-mundial-2027-brasil-equipos-fase-grupos-partidos.html"
+      "fecha": "2026-12-12T08:00:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261212/1004262003/secreto-nuevo-estilismo-lamine-yamal-hermana-rosalia.html"
     },
     {
       "titular": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/2026/12/10/ultimo-jaleo-chimy-avila-planton-peineta-justificacion.html"
     },
     {
-      "titular": "La Junta Electoral abre un segundo expediente a Intxaurrondo tras sus palabras sobre Feijóo",
+      "titular": "Italia no convence a Balde: tiene otras prioridades",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-11T17:14:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/elotromundo/television/20261211/1004261885/junta-electoral-central-abre-segundo-expediente-silvia-intxaurrondo-palabras-sobre-alberto-nunez-feijoo-dct.html"
+      "fecha": "2026-12-11T22:48:05+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261995/italia-no-convence-balde-prioridades.html"
     },
     {
-      "titular": "Patri y Aitana entran en la lista del Barça para visitar al colista Valencia",
+      "titular": "Imputan a Andrew Tate por mantener relaciones sexuales con una menor de 15 años",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-11T17:02:08+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261880/patri-aitana-entran-lista-barca-visitar-colista-valencia.html"
+      "fecha": "2026-12-10T15:20:26+02:00",
+      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/10/imputan-nuevos-cargos-andrew-tate-mantener-relaciones-sexuales-menor-15-anos-2012.html"
     },
     {
-      "titular": "Ganadores Game Awards 2026: GTA VI arrasa y solo se le escapa el premio que le quitó un clásico de Nintendo",
+      "titular": "Hugo González hace historia: los Celtics tumban a Wembanyama y sus Spurs y ganan la Copa NBA",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-11T16:59:14+02:00",
-      "enlace": "https://www.mundodeportivo.com/videojuegos/20261211/1004261851/ganadores-game-awards-2026-gta-vi-arrasa-le-escapa-premio-le-quito-clasico-nintendo.html"
+      "fecha": "2026-12-12T06:47:59+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/nba/20261212/1004262064/hugo-gonzalez-historia-celtics-tumban-wembanyama-spurs-ganan-copa-nba.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 14,
+    "antiguedad_minima_min": 41,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 66,
         "error": null,
-        "antiguedad_min": 1543,
+        "antiguedad_min": 2525,
         "descartados_por_gancho": 10
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 130,
+        "items": 135,
         "error": null,
-        "antiguedad_min": 14,
-        "descartados_por_gancho": 8
+        "antiguedad_min": 41,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "Sport",
