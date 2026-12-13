@@ -1,9 +1,27 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "portadas",
-  "generado": "2026-12-13T01:47:08+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-13T13:12:24+02:00",
   "titulares": [
+    {
+      "titular": "El grado de Veterinaria que viene: más prácticas tuteladas y acercamiento al mundo rural con miras a 2030",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-13T12:10:41+02:00",
+      "enlace": "https://www.redaccionmedica.com/salud-animal/20261213/el-grado-de-veterinaria-que-viene-mas-practicas-tuteladas-acercamiento-al-mundo-rural-con-miras/368039_0.html"
+    },
+    {
+      "titular": "El adiós de \"Cuchillo Loco\", el cirujano español que dejó estas 2 lecciones para el futuro",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-13T12:06:12+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/20261213/el-adios-de-cuchillo-loco-el-cirujano-espanol-que-dejo-estas-lecciones-para-futuro/368224_0.html"
+    },
     {
       "titular": "Canadá acusa el efecto de la política MFN con 23 lanzamientos cancelados",
       "medios": [
@@ -12,15 +30,6 @@
       "consenso": 1,
       "fecha": "2026-12-12T13:45:56+02:00",
       "enlace": "https://diariofarma.com/2026/12/12/canada-acusa-el-efecto-de-la-politica-mfn-con-23-lanzamientos-cancelados"
-    },
-    {
-      "titular": "El comité de ética organizacional, un 'espacio consultivo' que acerca \"la decisión más prudente\" a sanidad",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-12T19:26:36+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261212/el-comite-de-etica-organizacional-un-espacio-consultivo-que-acerca-la-decision-mas-prudente-sanidad/364443_0.html"
     },
     {
       "titular": "SIGenES avanza en la integración del dato genómico y evaluación de la cartera del SNS",
@@ -32,53 +41,43 @@
       "enlace": "https://diariofarma.com/2026/12/12/sigenes-avanza-en-la-integracion-del-dato-genomico-y-la-evaluacion-de-la-cartera-del-sns"
     },
     {
-      "titular": "\"Buena parte de la asistencia depende de que los cirujanos sigan operando de forma voluntaria cuando acaban su jornada\"",
+      "titular": "El CHMP recomienda la aprobación de diez medicamentos en diciembre",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-11T14:31:38+02:00",
+      "enlace": "https://elglobalfarma.com/industria/chmp-recomendacion-aprobacion-medicamentos-diciembre/"
+    },
+    {
+      "titular": "Convocados los Premios Fundación Lilly de Investigación Biomédica 2027",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-11T14:19:46+02:00",
+      "enlace": "https://elglobalfarma.com/industria/convocatoria-premios-fundacion-lilly-investigacion-biomedica-2027/"
+    },
+    {
+      "titular": "Trabajo en equipo y cooperación",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-12T15:51:26+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261212/buena-parte-de-la-asistencia-depende-que-los-cirujanos-sigan-operando-forma-voluntaria-cuando-acaban-su-jornada/365234_0.html"
-    },
-    {
-      "titular": "La medicina de precisión exige financiación estable, profesionales y trabajo en red",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-12T13:29:45+02:00",
-      "enlace": "https://diariofarma.com/2026/12/12/la-medicina-de-precision-exige-financiacion-estable-profesionales-y-trabajo-en-red"
-    },
-    {
-      "titular": "El Supremo avala cambiar la fecha del examen MIR por creencias religiosas",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-12T13:30:04+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/20261212/el-supremo-avala-cambiar-la-fecha-del-examen-mir-por-creencias-religiosas/368079_0.html"
-    },
-    {
-      "titular": "Del diagnóstico molecular a los resultados en salud: el reto del gobierno del dato",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-12T13:29:32+02:00",
-      "enlace": "https://diariofarma.com/2026/12/12/del-diagnostico-molecular-a-los-resultados-en-salud-el-reto-del-gobierno-del-dato"
+      "fecha": "2026-12-13T06:10:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/opinion/20261213/trabajo-en-equipo-cooperacion/368122_12.html"
     }
   ],
   "salud": {
     "feeds_totales": 7,
-    "feeds_ok": 2,
+    "feeds_ok": 3,
     "feeds_caidos": [
-      "El Global",
       "PMFarma",
       "AEMPS",
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 380,
+    "antiguedad_minima_min": 61,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -86,25 +85,26 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 720,
+        "antiguedad_min": 1406,
         "descartados_por_gancho": 0
       },
       {
         "medio": "El Global",
         "url": "https://elglobal.es/feed/",
-        "ok": false,
-        "items": 0,
-        "error": "URLError: <urlopen error timed out>",
-        "antiguedad_min": null
+        "ok": true,
+        "items": 10,
+        "error": null,
+        "antiguedad_min": 2800,
+        "descartados_por_gancho": 0
       },
       {
         "medio": "Redacción Médica",
         "url": "https://www.redaccionmedica.com/rss/",
         "ok": true,
-        "items": 30,
+        "items": 29,
         "error": null,
-        "antiguedad_min": 380,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 61,
+        "descartados_por_gancho": 1
       },
       {
         "medio": "PMFarma",
