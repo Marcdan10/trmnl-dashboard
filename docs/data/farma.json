@@ -1,44 +1,17 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-13T13:12:24+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-14T04:34:52+02:00",
   "titulares": [
     {
-      "titular": "El grado de Veterinaria que viene: más prácticas tuteladas y acercamiento al mundo rural con miras a 2030",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-13T12:10:41+02:00",
-      "enlace": "https://www.redaccionmedica.com/salud-animal/20261213/el-grado-de-veterinaria-que-viene-mas-practicas-tuteladas-acercamiento-al-mundo-rural-con-miras/368039_0.html"
-    },
-    {
-      "titular": "El adiós de \"Cuchillo Loco\", el cirujano español que dejó estas 2 lecciones para el futuro",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-13T12:06:12+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/20261213/el-adios-de-cuchillo-loco-el-cirujano-espanol-que-dejo-estas-lecciones-para-futuro/368224_0.html"
-    },
-    {
-      "titular": "Canadá acusa el efecto de la política MFN con 23 lanzamientos cancelados",
+      "titular": "Matute reclama una reforma del acceso a la innovación y del modelo de compra pública",
       "medios": [
         "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-12T13:45:56+02:00",
-      "enlace": "https://diariofarma.com/2026/12/12/canada-acusa-el-efecto-de-la-politica-mfn-con-23-lanzamientos-cancelados"
-    },
-    {
-      "titular": "SIGenES avanza en la integración del dato genómico y evaluación de la cartera del SNS",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-12T13:29:52+02:00",
-      "enlace": "https://diariofarma.com/2026/12/12/sigenes-avanza-en-la-integracion-del-dato-genomico-y-la-evaluacion-de-la-cartera-del-sns"
+      "fecha": "2026-12-13T23:02:40+02:00",
+      "enlace": "https://diariofarma.com/2026/12/13/matute-reclama-una-reforma-del-acceso-a-la-innovacion-y-del-modelo-de-compra-publica"
     },
     {
       "titular": "El CHMP recomienda la aprobación de diez medicamentos en diciembre",
@@ -48,6 +21,24 @@
       "consenso": 1,
       "fecha": "2026-12-11T14:31:38+02:00",
       "enlace": "https://elglobalfarma.com/industria/chmp-recomendacion-aprobacion-medicamentos-diciembre/"
+    },
+    {
+      "titular": "España encara el Espacio Europeo de Datos con solidez tecnológica pero sin perfiles profesionales estratégicos",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-13T18:37:48+02:00",
+      "enlace": "https://www.redaccionmedica.com/actualidad/20261213/reforzar-los-servicios-de-informatica-sumar-perfiles-especificos-la-receta-para-compartir-datos-sanitarios-en-europa/368037_0.html"
+    },
+    {
+      "titular": "La FDA lanza 29 guías para nuevos genéricos y actualiza criterios sobre péptidos GLP-1",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-13T19:41:44+02:00",
+      "enlace": "https://diariofarma.com/2026/12/13/la-fda-lanza-29-guias-para-nuevos-genericos-y-actualiza-criterios-sobre-peptidos-glp-1"
     },
     {
       "titular": "Convocados los Premios Fundación Lilly de Investigación Biomédica 2027",
@@ -66,6 +57,15 @@
       "consenso": 1,
       "fecha": "2026-12-13T06:10:00+02:00",
       "enlace": "https://www.redaccionmedica.com/opinion/20261213/trabajo-en-equipo-cooperacion/368122_12.html"
+    },
+    {
+      "titular": "Salud reconoce el papel asistencial de la farmacia riojana y sus resultados en el ámbito rural",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-13T19:23:43+02:00",
+      "enlace": "https://diariofarma.com/2026/12/13/salud-reconoce-el-papel-asistencial-de-la-farmacia-riojana-y-sus-resultados-en-el-ambito-rural"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 61,
+    "antiguedad_minima_min": 272,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 1406,
+        "antiguedad_min": 332,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 2800,
+        "antiguedad_min": 3723,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 61,
+        "antiguedad_min": 272,
         "descartados_por_gancho": 1
       },
       {

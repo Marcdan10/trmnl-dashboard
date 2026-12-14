@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-13T13:12:18+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-14T04:34:46+02:00",
   "titulares": [
     {
-      "titular": "\"No me extrañaría que le llamaran de la selección española\"",
+      "titular": "Pasqual Maragall, una vida dedicada a Barcelona, Catalunya y al deporte",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-13T12:48:35+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/internacional/20261213/1004262465/no-me-extranaria-le-llamaran-seleccion-espanola.html"
-    },
-    {
-      "titular": "Abu Simbel fue salvado en los 60 de las aguas del Nilo: hoy se encuentra dentro de una montaña artificial",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-13T12:32:37+02:00",
-      "enlace": "https://www.mundodeportivo.com/tressesenta/20261213/1004262464/anos-60-desmontaron-abu-simbel-salvarlo-aguas-nilo-hoy-templos-reconstruidos-montana-artificial-smd-hst.html"
+      "fecha": "2026-12-13T23:48:39+02:00",
+      "enlace": "https://www.mundodeportivo.com/juegos-olimpicos/20261213/1004262269/pasqual-maragall-vida-dedicada-barcelona-catalunya-deporte.html"
     },
     {
       "titular": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/mundo-marca/2026/12/10/gonzalez-fuertes-desvela-soportaba-futbolistas-dime-quieras-bajame-brazos-video.html"
     },
     {
+      "titular": "Todas las reacciones del mundo de la política a la muerte de Pasqual Maragall",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-14T00:28:51+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261213/1004262711/todas-reacciones-mundo-politica-muerte-pasqual-maragall-dct.html"
+    },
+    {
       "titular": "El último jaleo del Chimy Ávila: un plantón, una peineta y una justificación",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/2026/12/10/ultimo-jaleo-chimy-avila-planton-peineta-justificacion.html"
     },
     {
-      "titular": "Los minutos más caros y un oasis en Zaragoza",
+      "titular": "17 de octubre de 1986: Maragall, Barcelona y el sueño cumplido",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-13T12:27:54+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262429/minutos-caros.html"
+      "fecha": "2026-12-13T23:48:45+02:00",
+      "enlace": "https://www.mundodeportivo.com/juegos-olimpicos/20261213/1004262232/17-octubre-1986-maragall-barcelona-sueno-cumplido.html"
     },
     {
-      "titular": "Los expropietarios de los Lakers ultiman la adquisición de un equipo de la Euroliga",
+      "titular": "Imputan a Andrew Tate por mantener relaciones sexuales con una menor de 15 años",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-13T12:25:26+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261213/1004262463/expropietarios-lakers-ultiman-adquisicion-equipo-euroliga.html"
+      "fecha": "2026-12-10T15:20:26+02:00",
+      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/10/imputan-nuevos-cargos-andrew-tate-mantener-relaciones-sexuales-menor-15-anos-2012.html"
     },
     {
-      "titular": "El Betis pierde en casa lo que gana fuera",
+      "titular": "El mundo del deporte despide a Pasqual Maragall, el alcalde olímpico",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-13T12:06:47+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/betis/20261213/1004262457/betis-pierde-casa-gana-fuera.html"
+      "fecha": "2026-12-14T01:07:07+02:00",
+      "enlace": "https://www.mundodeportivo.com/otros-deportes/20261214/1004262743/mundo-deporte-despide-pasqual-maragall-alcalde-olimpico.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 23,
+    "antiguedad_minima_min": 184,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 66,
         "error": null,
-        "antiguedad_min": 4159,
+        "antiguedad_min": 5081,
         "descartados_por_gancho": 10
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 135,
+        "items": 138,
         "error": null,
-        "antiguedad_min": 23,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 184,
+        "descartados_por_gancho": 8
       },
       {
         "medio": "Sport",
