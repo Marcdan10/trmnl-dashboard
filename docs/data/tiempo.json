@@ -1,7 +1,39 @@
 {
   "ciudad": "Barcelona",
-  "generado": "2026-12-14T18:19:36",
+  "generado": "2026-12-15T14:15:55",
   "horas": [
+    {
+      "hora": "15",
+      "temp": 14,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "sol"
+    },
+    {
+      "hora": "16",
+      "temp": 14,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "sol"
+    },
+    {
+      "hora": "17",
+      "temp": 14,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "18",
+      "temp": 14,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
     {
       "hora": "19",
       "temp": 13,
@@ -12,7 +44,7 @@
     },
     {
       "hora": "20",
-      "temp": 12,
+      "temp": 13,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -28,7 +60,7 @@
     },
     {
       "hora": "22",
-      "temp": 12,
+      "temp": 11,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -36,7 +68,7 @@
     },
     {
       "hora": "23",
-      "temp": 11,
+      "temp": 10,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -44,75 +76,33 @@
     },
     {
       "hora": "00",
-      "temp": 11,
+      "temp": 10,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
-      "icono": "luna"
+      "icono": "nube"
     },
     {
       "hora": "01",
-      "temp": 11,
+      "temp": 9,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
-      "icono": "luna"
+      "icono": "nube"
     },
     {
       "hora": "02",
-      "temp": 10,
+      "temp": 9,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
-      "icono": "luna"
-    },
-    {
-      "hora": "03",
-      "temp": 10,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
-    },
-    {
-      "hora": "04",
-      "temp": 10,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
-    },
-    {
-      "hora": "05",
-      "temp": 10,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
-    },
-    {
-      "hora": "06",
-      "temp": 10,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
+      "icono": "nube"
     }
   ],
   "dias": [
     {
-      "etiqueta": "mar 15",
-      "max": 15,
-      "min": 9,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "destacar": false,
-      "icono": "sol"
-    },
-    {
       "etiqueta": "mié 16",
-      "max": 15,
+      "max": 16,
       "min": 8,
       "prob": 0,
       "mm": 0,
@@ -124,8 +114,8 @@
       "etiqueta": "jue 17",
       "max": 14,
       "min": 10,
-      "prob": 61,
-      "mm": 10.9,
+      "prob": 77,
+      "mm": 31.3,
       "mostrar_prob": true,
       "destacar": true,
       "icono": "lluvia"
@@ -134,27 +124,27 @@
       "etiqueta": "vie 18",
       "max": 13,
       "min": 10,
-      "prob": 65,
-      "mm": 0.8,
-      "mostrar_prob": true,
-      "destacar": false,
-      "icono": "nube"
-    },
-    {
-      "etiqueta": "sáb 19",
-      "max": 15,
-      "min": 6,
-      "prob": 31,
+      "prob": 47,
       "mm": 0,
       "mostrar_prob": true,
       "destacar": false,
       "icono": "nube"
     },
     {
-      "etiqueta": "dom 20",
+      "etiqueta": "sáb 19",
       "max": 14,
       "min": 9,
-      "prob": 33,
+      "prob": 55,
+      "mm": 4.5,
+      "mostrar_prob": true,
+      "destacar": true,
+      "icono": "lluvia"
+    },
+    {
+      "etiqueta": "dom 20",
+      "max": 14,
+      "min": 7,
+      "prob": 35,
       "mm": 0,
       "mostrar_prob": true,
       "destacar": false,
@@ -162,11 +152,21 @@
     },
     {
       "etiqueta": "lun 21",
-      "max": 15,
-      "min": 7,
-      "prob": 3,
+      "max": 14,
+      "min": 8,
+      "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
+      "destacar": false,
+      "icono": "nube"
+    },
+    {
+      "etiqueta": "mar 22",
+      "max": 15,
+      "min": 8,
+      "prob": 10,
+      "mm": 0,
+      "mostrar_prob": true,
       "destacar": false,
       "icono": "nube"
     }
@@ -174,7 +174,7 @@
   "aviso": {
     "activo": true,
     "alcance": "semana",
-    "texto": "Lluvia prevista el jue 17 · 61%"
+    "texto": "Lluvia prevista el jue 17 · 77%"
   },
   "atribucion": "Open-Meteo (CC BY 4.0)"
 }
