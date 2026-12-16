@@ -1,26 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-16T09:04:41+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-16T20:11:18+02:00",
   "titulares": [
     {
-      "titular": "El Barça noquea a cabezazos a un orgulloso Zaragoza",
+      "titular": "Doblete de Cristiano, que alcanza los 991 goles pero le 'roban' un récord",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-15T23:55:16+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263541/zaragoza-barca.html"
+      "fecha": "2026-12-16T19:56:31+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/liga-arabia-saudi/20261216/1004263896/le-roban-record-cristiano-ronaldo.html"
     },
     {
-      "titular": "La niebla, protagonista en la previa del Zaragoza - Barça",
+      "titular": "PSG - Mamelodi Sundowns, en directo",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-15T20:24:25+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263516/niebla-protagonista-previa-zaragoza-barca.html"
+      "fecha": "2026-12-16T19:52:16+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/copa-intercontinental/20261216/1004263811/psg-mamelodi-sundowns-directo-final-copa-intercontinental-2026.html"
     },
     {
       "titular": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/2026/12/10/ultimo-jaleo-chimy-avila-planton-peineta-justificacion.html"
     },
     {
-      "titular": "Un Barça serio y un gran Europa",
+      "titular": "Brindis perico por la Navidad y el nuevo año en un escenario especial",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-16T01:34:46+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263651/barca-serio-gran-europa.html"
+      "fecha": "2026-12-16T19:51:27+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261216/1004263894/espanyol.html"
     },
     {
-      "titular": "Histórico Europa: Se carga al Málaga y ya está en octavos de final de la Copa del Rey (1-0)",
+      "titular": "Fernando Belasteguín estrena 'Bela, el Boss' en Movistar Plus y repasa su histórico legado",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-15T22:14:10+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261215/1004263555/historico-europa-carga-malaga-octavos-final-copa-rey.html"
+      "fecha": "2026-12-16T19:50:54+02:00",
+      "enlace": "https://www.mundodeportivo.com/padel/premier-padel/20261216/1004263880/fernando-belasteguin-estrena-bela-boss-movistar-plus-repasa-historico-legado.html"
     },
     {
-      "titular": "Imputan a Andrew Tate por mantener relaciones sexuales con una menor de 15 años",
+      "titular": "Defensa confirma un nuevo centro tecnológico para reforzar las capacidades militares",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T15:20:26+02:00",
-      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/10/imputan-nuevos-cargos-andrew-tate-mantener-relaciones-sexuales-menor-15-anos-2012.html"
+      "fecha": "2026-12-16T19:38:09+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261216/1004263884/oficial-ministerio-defensa-confirma-puesta-marcha-nuevo-centro-tecnologico-reforzar-capacidades-militares-espana-dml-dct.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 6,
+    "antiguedad_minima_min": 14,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 66,
         "error": null,
-        "antiguedad_min": 8231,
+        "antiguedad_min": 8898,
         "descartados_por_gancho": 10
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 139,
+        "items": 131,
         "error": null,
-        "antiguedad_min": 6,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 14,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "Sport",
