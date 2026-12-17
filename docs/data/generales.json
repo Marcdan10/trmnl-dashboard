@@ -2,43 +2,43 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-12-17T15:36:29+02:00",
+  "generado": "2026-12-17T20:46:59+02:00",
   "titulares": [
     {
-      "titular": "'Vivienda', palabra del año 2026 para la FundéuRAE: puedes farmear aura y seguir en casa de tus padres",
+      "titular": "El PP reprocha que siguen sin recibir la información prometida a pesar de la «reunión cordial»",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T15:22:46+02:00",
-      "enlace": "https://www.abc.es/cultura/aura-migrante-guerra-hibrida-vivienda-palabra-ano-20261217111603-nt.html"
+      "fecha": "2026-12-17T20:33:10+02:00",
+      "enlace": "https://www.abc.es/espana/pp-reprocha-moncloa-siguen-recibir-informacion-prometida-20261217182355-nt.html"
     },
     {
-      "titular": "Investigan a un monitor escolar tras denuncias de agresiones sexuales a niñas de seis años",
+      "titular": "Lista de premios de Lotería Nacional del jueves 10 de diciembre",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T15:19:06+02:00",
-      "enlace": "https://www.abc.es/espana/comunidad-valenciana/alicante/investigan-monitor-escolar-tras-denuncias-agresiones-sexuales-20261217141617-nt.html"
+      "fecha": "2026-12-17T20:31:15+02:00",
+      "enlace": "https://www.abc.es/loterias/loteria-nacional/loteria-nacional-hoy-directo-comprobar-resultados-sorteo-jueves-20261217155839-di.html"
     },
     {
-      "titular": "Consumo alerta de varios patés con semillas venenosas vendidos en España y otros cuatro países europeos",
+      "titular": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T15:17:40+02:00",
-      "enlace": "https://elpais.com/sociedad/2026-12-17/consumo-alerta-de-varios-pates-con-semillas-venenosas-vendidos-en-espana-y-otros-cuatro-paises-europeos.html"
+      "fecha": "2026-12-17T20:31:05+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html"
     },
     {
-      "titular": "El BCE sube el precio del dinero al 2,75% antes de su gran renovación",
+      "titular": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T15:15:15+02:00",
-      "enlace": "https://elpais.com/economia/2026-12-17/el-bce-sube-el-precio-del-dinero-al-275-antes-de-su-gran-renovacion.html"
+      "fecha": "2026-12-17T20:30:06+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html"
     },
     {
       "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
@@ -47,17 +47,17 @@
         "ABC"
       ],
       "consenso": 2,
-      "fecha": "2026-12-17T15:11:46+02:00",
+      "fecha": "2026-12-17T20:16:14+02:00",
       "enlace": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html"
     },
     {
-      "titular": "Ana Obregón se reencuentra con Alessandro Lequio tras pedir perdón a Antonia Dell'Atte",
+      "titular": "Sebastian Stan protagonizará el biopic de Zelenski",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T14:44:17+02:00",
-      "enlace": "https://www.lavanguardia.com/gente/20261217/11711048/ana-obregon-reencuentra-alessandro-lequio-pedir-perdon-antonia-dell-atte.html"
+      "fecha": "2026-12-17T20:09:38+02:00",
+      "enlace": "https://www.lavanguardia.com/cultura/20261217/11711324/sebastian-stan-protagonizara-biopic-zelenski.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2378311,
+        "antiguedad_min": 2378621,
         "descartados_por_gancho": 0
       },
       {
@@ -98,19 +98,19 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 144,
+        "items": 148,
         "error": null,
-        "antiguedad_min": 18,
-        "descartados_por_gancho": 8
+        "antiguedad_min": 15,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 132,
+        "items": 143,
         "error": null,
-        "antiguedad_min": 52,
-        "descartados_por_gancho": 13
+        "antiguedad_min": 37,
+        "descartados_por_gancho": 11
       },
       {
         "medio": "ABC",

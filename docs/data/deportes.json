@@ -2,25 +2,25 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "ultimas",
-  "generado": "2026-12-17T15:36:35+02:00",
+  "generado": "2026-12-17T20:47:03+02:00",
   "titulares": [
     {
-      "titular": "El jersey de Pokémon de Georgina Rodríguez que ha conquistado a Aitana",
+      "titular": "Joan Calderón, jardinero: \"Las plantas se comunican entre ellas por debajo de la tierra\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T15:10:47+02:00",
-      "enlace": "https://www.mundodeportivo.com/ocio/20261217/1004264237/jersey-pokemon-georgina-rodriguez-conquistado-aitana.html"
+      "fecha": "2026-12-17T20:20:26+02:00",
+      "enlace": "https://www.mundodeportivo.com/economia-hogar/20261217/1004264062/joan-calderon-jardinero-plantas-comunican-debajo-tierra-esta-enferma-plaga-suelta-sustancia-raices-avisa-resto-jardin-prepare-smd.html"
     },
     {
-      "titular": "El Gran Wyoming: \"Empecé a comprar pisos para alquilar y ahora los tengo todos ocupados\"",
+      "titular": "Project B reduce su formato inicial a cuatro equipos",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T15:05:48+02:00",
-      "enlace": "https://www.mundodeportivo.com/elotromundo/television/20261217/1004264235/gran-wyoming-sobre-propiedades-he-metido-dinero-negocios-he-perdido-100-ese-dinero-raiz-empece-comprar-pisos-alquilar-todos-ocupados-dct.html"
+      "fecha": "2026-12-17T20:19:42+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/20261217/1004264357/project-b-reduce-formato-inicial-cuatro-equipos.html"
     },
     {
       "titular": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/2026/12/10/ultimo-jaleo-chimy-avila-planton-peineta-justificacion.html"
     },
     {
-      "titular": "7 smartwatch por menos de 50 euros: el regalo perfecto de Navidad para los más deportistas",
+      "titular": "Comunicado del Castellón por el saludo nazi de un aficionado",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T15:03:52+02:00",
-      "enlace": "https://www.mundodeportivo.com/elrecomendador/tecnologia/20261217/1004263680/7-smartwatch-50-euros-regalo-perfecto-navidad-deportistas-mkt-alie.html"
+      "fecha": "2026-12-17T20:09:32+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/castellon/20261217/1004264352/comunicado-castellon-saludo-nazi-aficionado.html"
     },
     {
-      "titular": "Baja de peso en el Real Madrid a diez días del Clásico ante el Barça",
+      "titular": "Tebas confía en que LaLiga se vuelva a ver en China",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T14:59:48+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261217/1004264236/baja-ultima-hora-real-madrid-timothe-luwawu-cabarrot-no-jugara-valencia-basket.html"
+      "fecha": "2026-12-17T20:06:48+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264354/tebas-confia-laliga-vuelva-ver-china.html"
     },
     {
-      "titular": "Bittor Ariel, mecánico: \"En invierno no es conveniente dejar el vehículo en marcha hasta que el motor se caliente\"",
+      "titular": "Tebas y el Real Madrid: \"Me gustaría llevarme mejor, pero duermo igual\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T14:57:21+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261217/1004264231/bittor-ariel-mecanico-invierno-no-conveniente-dejar-vehiculo-marcha-motor-caliente-dct.html"
+      "fecha": "2026-12-17T20:01:24+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264351/tebas-real-madrid-me-gustaria-llevarme-mejor-duermo-igual.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 25,
+    "antiguedad_minima_min": 26,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 66,
         "error": null,
-        "antiguedad_min": 10063,
+        "antiguedad_min": 10373,
         "descartados_por_gancho": 10
       },
       {
@@ -99,17 +99,17 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 126,
+        "items": 127,
         "error": null,
-        "antiguedad_min": 25,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 26,
+        "descartados_por_gancho": 4
       },
       {
         "medio": "Sport",
         "url": "https://www.sport.es/es/rss/last-news/news.xml",
         "ok": false,
         "items": 0,
-        "error": "HTTP 406",
+        "error": "HTTP 403",
         "antiguedad_min": null
       },
       {
