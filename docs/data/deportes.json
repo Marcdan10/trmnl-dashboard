@@ -1,26 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-17T08:22:03+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-17T15:36:35+02:00",
   "titulares": [
     {
-      "titular": "El Barça, muy atento a Haaland",
+      "titular": "El jersey de Pokémon de Georgina Rodríguez que ha conquistado a Aitana",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T01:30:06+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004263987/barca-atento-haaland.html"
+      "fecha": "2026-12-17T15:10:47+02:00",
+      "enlace": "https://www.mundodeportivo.com/ocio/20261217/1004264237/jersey-pokemon-georgina-rodriguez-conquistado-aitana.html"
     },
     {
-      "titular": "78-72: El Barça se estrella en Vitoria y sigue en caída libre",
+      "titular": "El Gran Wyoming: \"Empecé a comprar pisos para alquilar y ahora los tengo todos ocupados\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-16T23:34:27+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261216/1004263973/barca-renace-vitoria.html"
+      "fecha": "2026-12-17T15:05:48+02:00",
+      "enlace": "https://www.mundodeportivo.com/elotromundo/television/20261217/1004264235/gran-wyoming-sobre-propiedades-he-metido-dinero-negocios-he-perdido-100-ese-dinero-raiz-empece-comprar-pisos-alquilar-todos-ocupados-dct.html"
     },
     {
       "titular": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/2026/12/10/ultimo-jaleo-chimy-avila-planton-peineta-justificacion.html"
     },
     {
-      "titular": "4-2: El Bayern y Bühl atropellan a un Barça de dos caras",
+      "titular": "7 smartwatch por menos de 50 euros: el regalo perfecto de Navidad para los más deportistas",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-16T23:57:56+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004264001/4-2-bayern-buehl-atropellan-barca-dos-caras.html"
+      "fecha": "2026-12-17T15:03:52+02:00",
+      "enlace": "https://www.mundodeportivo.com/elrecomendador/tecnologia/20261217/1004263680/7-smartwatch-50-euros-regalo-perfecto-navidad-deportistas-mkt-alie.html"
     },
     {
-      "titular": "Cubarsí: \"Haaland es top, encajaría en el Barça\"",
+      "titular": "Baja de peso en el Real Madrid a diez días del Clásico ante el Barça",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-16T20:15:05+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263914/cubarsi-haaland-top-encajaria-barca.html"
+      "fecha": "2026-12-17T14:59:48+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261217/1004264236/baja-ultima-hora-real-madrid-timothe-luwawu-cabarrot-no-jugara-valencia-basket.html"
     },
     {
-      "titular": "Imputan a Andrew Tate por mantener relaciones sexuales con una menor de 15 años",
+      "titular": "Bittor Ariel, mecánico: \"En invierno no es conveniente dejar el vehículo en marcha hasta que el motor se caliente\"",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T15:20:26+02:00",
-      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/10/imputan-nuevos-cargos-andrew-tate-mantener-relaciones-sexuales-menor-15-anos-2012.html"
+      "fecha": "2026-12-17T14:57:21+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261217/1004264231/bittor-ariel-mecanico-invierno-no-conveniente-dejar-vehiculo-marcha-motor-caliente-dct.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 411,
+    "antiguedad_minima_min": 25,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 66,
         "error": null,
-        "antiguedad_min": 9628,
+        "antiguedad_min": 10063,
         "descartados_por_gancho": 10
       },
       {
@@ -99,9 +99,9 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 131,
+        "items": 126,
         "error": null,
-        "antiguedad_min": 411,
+        "antiguedad_min": 25,
         "descartados_por_gancho": 6
       },
       {
