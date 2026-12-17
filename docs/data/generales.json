@@ -1,67 +1,9 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "ultimas",
-  "generado": "2026-12-16T20:11:13+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-17T02:27:09+02:00",
   "titulares": [
-    {
-      "titular": "La licitación para rehabilitar y explotar el Palacio de Congresos de Madrid queda desierta",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-16T19:59:34+02:00",
-      "enlace": "https://www.abc.es/espana/madrid/licitacion-rehabilitar-explotar-palacio-congresos-madrid-queda-20261216174653-nt.html"
-    },
-    {
-      "titular": "La compraventa de viviendas se hunde un 22,4% tras los 'decretos Maricarmen'",
-      "medios": [
-        "El País",
-        "La Vanguardia",
-        "ABC"
-      ],
-      "consenso": 3,
-      "fecha": "2026-12-16T19:57:12+02:00",
-      "enlace": "https://www.abc.es/economia/compraventa-viviendas-hunde-224-octubre-mayor-caida-20261216101228-nt.html"
-    },
-    {
-      "titular": "Rovi nombra consejera a la exvicepresidenta Soraya Saénz de Santamaría",
-      "medios": [
-        "El País",
-        "ABC"
-      ],
-      "consenso": 2,
-      "fecha": "2026-12-16T19:54:22+02:00",
-      "enlace": "https://www.abc.es/economia/rovi-nombra-consejera-exvicepresidenta-gobierno-soraya-saenz-20261216185114-nt.html"
-    },
-    {
-      "titular": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-16T19:51:28+02:00",
-      "enlace": "https://www.abc.es/internacional/ue-acuerda-prorrogar-enero-sanciones-delcy-rodriguez-20261216130812-nt.html"
-    },
-    {
-      "titular": "Al menos dos cascos azules muertos en un ataque «por error» de Israel a unas instalaciones de la ONU en Siria",
-      "medios": [
-        "La Vanguardia",
-        "ABC"
-      ],
-      "consenso": 2,
-      "fecha": "2026-12-16T19:02:00+02:00",
-      "enlace": "https://www.abc.es/internacional/dos-muertos-ataque-error-ejercito-israel-instalaciones-20261216163059-nt.html"
-    },
-    {
-      "titular": "Las cinco lecciones que deja la cumbre del G-20",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-16T18:36:40+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261216/11709940/cinco-lecciones-deja-cumbre-g-20.html"
-    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -70,6 +12,60 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
+    },
+    {
+      "titular": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-16T19:24:07+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
+    },
+    {
+      "titular": "Catalunya se vuelca en el último adiós a Pasqual Maragall",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-16T23:11:08+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html"
+    },
+    {
+      "titular": "¿Guardas Bitcoin en un Ledger? El fallo de seguridad que pone en peligro tus fondos",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-17T02:01:32+02:00",
+      "enlace": "https://www.abc.es/economia/cuentas-corrientes/guardas-bitcoin-ledger-fallo-seguridad-pone-peligro-20261217010008-nt.html"
+    },
+    {
+      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+      "medios": [
+        "RTVE"
+      ],
+      "consenso": 1,
+      "fecha": "2022-06-10T00:03:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
+    },
+    {
+      "titular": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-16T14:52:40+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html"
+    },
+    {
+      "titular": "José Hernández, el destino de su propia canción",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-17T02:01:24+02:00",
+      "enlace": "https://www.abc.es/espana/madrid/jose-hernandez-destino-propia-cancion-20261217010124-nt.html"
     }
   ],
   "salud": {
@@ -78,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 11,
+    "antiguedad_minima_min": 25,
     "detalle": [
       {
         "medio": "RTVE",
@@ -86,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2377146,
+        "antiguedad_min": 2377522,
         "descartados_por_gancho": 0
       },
       {
@@ -101,19 +97,19 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 149,
+        "items": 153,
         "error": null,
-        "antiguedad_min": 33,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 44,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 139,
+        "items": 142,
         "error": null,
-        "antiguedad_min": 94,
-        "descartados_por_gancho": 11
+        "antiguedad_min": 56,
+        "descartados_por_gancho": 12
       },
       {
         "medio": "ABC",
@@ -121,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 11,
+        "antiguedad_min": 25,
         "descartados_por_gancho": 0
       }
     ]

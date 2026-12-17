@@ -1,9 +1,45 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-16T20:11:24+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-17T02:27:22+02:00",
   "titulares": [
+    {
+      "titular": "Aguilar pide al próximo Gobierno reforzar el modelo de farmacia y su independencia",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-17T00:04:58+02:00",
+      "enlace": "https://diariofarma.com/2026/12/16/aguilar-pide-al-proximo-gobierno-reforzar-el-modelo-de-farmacia-y-su-independencia"
+    },
+    {
+      "titular": "La Farmacia reconoce la apuesta por las EERR en los PAM y muestra sus retos para la nueva legislatura: «Queremos ser parte de la solución»",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-17T01:26:00+02:00",
+      "enlace": "https://elglobalfarma.com/farmacia/farmacia-eerr-pam-retos-nueva-legislatura-queremos-parte-solucion/"
+    },
+    {
+      "titular": "La trampa del modelo funcionarial: seguridad laboral y malestar profesional",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-16T21:18:22+02:00",
+      "enlace": "https://www.redaccionmedica.com/opinion/20261216/la-trampa-del-modelo-funcionarial-seguridad-laboral-malestar-profesional/368630_12.html"
+    },
+    {
+      "titular": "Primera aprobación en EEUU de un análisis de sangre para múltiples tipos de cáncer",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-16T22:35:26+02:00",
+      "enlace": "https://diariofarma.com/2026/12/16/primera-aprobacion-en-eeuu-de-un-analisis-de-sangre-para-multiples-tipos-de-cancer"
+    },
     {
       "titular": "La CE aprueba Foundayo (Lilly), el primer oral GLP-1 no peptídico para el control del peso y la diabetes tipo 2 en adultos",
       "medios": [
@@ -12,15 +48,6 @@
       "consenso": 1,
       "fecha": "2026-12-16T19:21:24+02:00",
       "enlace": "https://elglobalfarma.com/industria/ce-aprueba-foundayo-lilly-glp-1-no-peptidico-control-peso-diabetes-tipo-2-adultos/"
-    },
-    {
-      "titular": "Los médicos sénior piden una Ley de Protección de las Personas Mayores para atajar el problema del edadismo",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-16T19:19:09+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/comunitat-valenciana/20261216/los-medicos-senior-piden-una-ley-de-proteccion-las-personas-mayores-para-atajar-el-problema-del-edadismo/368608_0.html"
     },
     {
       "titular": "El 'burnout' como enfermedad profesional en sanidad mira al nuevo Gobierno con la expectativa de la presión europea",
@@ -32,40 +59,13 @@
       "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261216/el-burnout-como-enfermedad-profesional-en-sanidad-mira-al-nuevo-gobierno-con-la-expectativa-de-presion-europea/368034_0.html"
     },
     {
-      "titular": "Sanidad y representantes políticos celebran la nominación de María Jesús Lamas para dirigir la EMA",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-16T18:16:31+02:00",
-      "enlace": "https://elglobalfarma.com/politica/reacciones-nominacion-maria-jesus-lamas-ema/"
-    },
-    {
-      "titular": "La farmacia hospitalaria analiza el nuevo marco de ETS y la evidencia en vida real",
+      "titular": "Las farmacias de Aragón reclaman medidas para sostener las boticas rurales",
       "medios": [
         "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-16T16:54:42+02:00",
-      "enlace": "https://diariofarma.com/2026/12/16/la-farmacia-hospitalaria-analiza-el-nuevo-marco-de-ets-y-la-evidencia-en-vida-real"
-    },
-    {
-      "titular": "María Jesús Lamas será la próxima directora de la Agencia Europea de Medicamentos",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-16T14:36:03+02:00",
-      "enlace": "https://diariofarma.com/2026/12/16/maria-jesus-lamas-nominada-para-dirigir-la-ema-tras-el-voto-de-su-consejo-extraordinario"
-    },
-    {
-      "titular": "Los cardiólogos piden integrar la vacuna antigripal como escudo frente a infartos e ictus",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-16T17:56:24+02:00",
-      "enlace": "https://www.redaccionmedica.com/innovacion/avances/20261216/los-cardiologos-piden-integrar-la-vacuna-antigripal-como-escudo-frente-infartos-ictus/368599_0.html"
+      "fecha": "2026-12-16T22:24:08+02:00",
+      "enlace": "https://diariofarma.com/2026/12/16/la-farmacias-de-aragon-reclaman-medidas-para-sostener-las-boticas-rurales"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 49,
+    "antiguedad_minima_min": 61,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 196,
+        "antiguedad_min": 142,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 49,
+        "antiguedad_min": 61,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 52,
+        "antiguedad_min": 226,
         "descartados_por_gancho": 1
       },
       {
