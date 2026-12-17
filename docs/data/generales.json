@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-17T02:27:09+02:00",
+  "generado": "2026-12-17T08:21:59+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,13 +14,13 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
+      "titular": "La Fiscalía Europea pone bajo lupa a los asistentes de Vox que paga la Eurocámara",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-16T19:24:07+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html"
+      "fecha": "2026-12-17T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-pone-bajo-lupa-a-los-asistentes-de-vox-que-paga-el-parlamento-europeo.html"
     },
     {
       "titular": "Catalunya se vuelca en el último adiós a Pasqual Maragall",
@@ -32,13 +32,13 @@
       "enlace": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html"
     },
     {
-      "titular": "¿Guardas Bitcoin en un Ledger? El fallo de seguridad que pone en peligro tus fondos",
+      "titular": "La felicitación navideña de Harry y Meghan: un 'christmas' desde Reino Unido con Archie y Lilibet en el foco",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T02:01:32+02:00",
-      "enlace": "https://www.abc.es/economia/cuentas-corrientes/guardas-bitcoin-ledger-fallo-seguridad-pone-peligro-20261217010008-nt.html"
+      "fecha": "2026-12-17T08:04:05+02:00",
+      "enlace": "https://www.abc.es/gente/felicitacion-navidena-harry-meghan-christmas-reino-unido-20261216135049-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+      "titular": "Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-16T14:52:40+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html"
+      "fecha": "2026-12-17T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html"
     },
     {
-      "titular": "José Hernández, el destino de su propia canción",
+      "titular": "Maragall y la sucesión de Sánchez",
       "medios": [
-        "ABC"
+        "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T02:01:24+02:00",
-      "enlace": "https://www.abc.es/espana/madrid/jose-hernandez-destino-propia-cancion-20261217010124-nt.html"
+      "fecha": "2026-12-17T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261217/11710257/maragall-sucesion-sanchez.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 25,
+    "antiguedad_minima_min": 17,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2377522,
+        "antiguedad_min": 2377876,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +97,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 153,
+        "items": 142,
         "error": null,
-        "antiguedad_min": 44,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 21,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 142,
+        "items": 140,
         "error": null,
-        "antiguedad_min": 56,
-        "descartados_por_gancho": 12
+        "antiguedad_min": 81,
+        "descartados_por_gancho": 11
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 25,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 17,
+        "descartados_por_gancho": 1
       }
     ]
   }
