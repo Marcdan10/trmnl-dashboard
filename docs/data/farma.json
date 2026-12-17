@@ -1,8 +1,8 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-17T20:47:08+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-18T00:38:06+02:00",
   "titulares": [
     {
       "titular": "El NCPE irlandés fija cinco criterios para usar IA en expedientes de evaluación sanitaria",
@@ -14,6 +14,15 @@
       "enlace": "https://diariofarma.com/2026/12/17/el-ncpe-irlandes-fija-cinco-criterios-para-usar-ia-en-expedientes-de-evaluacion-sanitaria"
     },
     {
+      "titular": "FIR 2027: ¿cuántos farmacéuticos compiten por cada plaza?",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-17T19:05:38+02:00",
+      "enlace": "https://elglobalfarma.com/farmacia/fir-2027-cuantos-farmaceuticos-compiten-plaza/"
+    },
+    {
       "titular": "Lamas, futura directora de la EMA: \"La interacción precoz con la industria es esencial para que el tiempo de evaluación sea más corto\"",
       "medios": [
         "Redacción Médica"
@@ -23,13 +32,14 @@
       "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261217/lamas-futura-directora-de-la-ema-la-interaccion-precoz-con-industria-es-esencial-para-que-el-tiempo-evaluacion-sea-mas-corto/368773_0.html"
     },
     {
-      "titular": "FIR 2027: ¿cuántos farmacéuticos compiten por cada plaza?",
+      "titular": "La Asamblea del CGCOF aprueba los presupuestos y fija su hoja de ruta para 2027",
       "medios": [
+        "Diariofarma",
         "El Global"
       ],
-      "consenso": 1,
-      "fecha": "2026-12-17T19:05:38+02:00",
-      "enlace": "https://elglobalfarma.com/farmacia/fir-2027-cuantos-farmaceuticos-compiten-plaza/"
+      "consenso": 2,
+      "fecha": "2026-12-17T15:07:40+02:00",
+      "enlace": "https://diariofarma.com/2026/12/17/la-asamblea-del-cgcof-aprueba-los-presupuestos-y-fija-su-hoja-de-ruta-para-2027"
     },
     {
       "titular": "PharmaMar pone un marcha un proyecto basado en IA para analizar datos clínicos de pacientes con once tipos de tumores",
@@ -41,6 +51,15 @@
       "enlace": "https://elglobalfarma.com/industria/pharmamar-proyecto-ia-analizar-datos-clinicos-pacientes-once-tipos-tumores/"
     },
     {
+      "titular": "\"España no puede incorporar médicos de fuera de Europa a costa de rebajar las garantías\"",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-17T14:10:09+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261217/espana-no-puede-incorporar-medicos-de-fuera-europa-costa-rebajar-las-garantias/368691_0.html"
+    },
+    {
       "titular": "La evaluación clínica conjunta europea se adapta a la revisión por fases de la EMA",
       "medios": [
         "Diariofarma"
@@ -48,24 +67,6 @@
       "consenso": 1,
       "fecha": "2026-12-17T18:42:40+02:00",
       "enlace": "https://diariofarma.com/2026/12/17/la-evaluacion-clinica-conjunta-europea-se-adapta-a-la-revision-por-fases-de-la-ema"
-    },
-    {
-      "titular": "Investigadores japoneses logran cultivar corazones derivados de células donantes en ratones",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-17T18:10:04+02:00",
-      "enlace": "https://www.redaccionmedica.com/innovacion/avances/20261217/investigadores-japoneses-logran-cultivar-corazones-derivados-de-celulas-donantes-en-ratones/368766_0.html"
-    },
-    {
-      "titular": "Casi el 40% de los españoles se realiza chequeos médicos anuales sin presentar síntomas",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-17T18:19:34+02:00",
-      "enlace": "https://elglobalfarma.com/farmacia/autocuidado/anefp-espanoles-chequeos-medicos-anuales-sintomas/"
     }
   ],
   "salud": {
@@ -77,7 +78,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 4,
+    "antiguedad_minima_min": 235,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +86,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 4,
+        "antiguedad_min": 235,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +95,7 @@
         "ok": true,
         "items": 9,
         "error": null,
-        "antiguedad_min": 101,
+        "antiguedad_min": 332,
         "descartados_por_gancho": 1
       },
       {
@@ -103,7 +104,7 @@
         "ok": true,
         "items": 28,
         "error": null,
-        "antiguedad_min": 78,
+        "antiguedad_min": 309,
         "descartados_por_gancho": 2
       },
       {
