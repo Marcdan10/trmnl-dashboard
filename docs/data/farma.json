@@ -2,25 +2,34 @@
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
   "modo": "ultimas",
-  "generado": "2026-12-18T16:36:55+02:00",
+  "generado": "2026-12-18T21:25:45+02:00",
   "titulares": [
     {
-      "titular": "Sonsoles Castro, nueva vicepresidenta segunda de la Organización Médica Colegial",
+      "titular": "La facultad con los mejores resultados MIR: \"No aspiramos a tener al número uno, sino al rendimiento del conjunto\"",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T15:58:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/medicina/20261218/sonsoles-castro-nueva-vicepresidenta-segunda-de-la-organizacion-medica-colegial/368867_0.html"
+      "fecha": "2026-12-18T19:01:16+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/mir/20261218/la-facultad-con-los-mejores-resultados-mir-no-aspiramos-tener-al-numero-uno-sino-rendimiento-del-conjunto/368722_0.html"
     },
     {
-      "titular": "Cataluña se dota del Observatori de la Salut Mental para tener \"una foto real de los riesgos\"",
+      "titular": "Aemps activa el despliegue para las presentaciones voluntarias de información electrónica (ePI)",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-18T18:45:26+02:00",
+      "enlace": "https://diariofarma.com/2026/12/18/la-aemps-activa-el-despliegue-de-las-presentaciones-voluntarias-de-la-informacion-electronica-de-producto-epi"
+    },
+    {
+      "titular": "La sanidad concertada catalana pacta una subida salarial del 11,4% hasta 2028",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T15:29:11+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261218/cataluna-se-dota-del-observatori-de-la-salut-mental-para-tener-una-foto-real-los-riesgos/368846_0.html"
+      "fecha": "2026-12-18T17:47:41+02:00",
+      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261218/la-sanidad-concertada-catalana-pacta-una-subida-salarial-del-hasta/368876_0.html"
     },
     {
       "titular": "Linovera, de B. Braun, certificado para el cuidado de la piel de pacientes pediátricos",
@@ -50,23 +59,13 @@
       "enlace": "https://diariofarma.com/2026/12/18/clinic-idibaps-inicia-un-ensayo-fase-i-con-car-t-academica-para-mama-her2"
     },
     {
-      "titular": "Rob Davis (MSD) presidirá la Ifpma y el BCR a partir de febrero de 2027",
-      "medios": [
-        "Diariofarma",
-        "El Global"
-      ],
-      "consenso": 2,
-      "fecha": "2026-12-18T13:51:01+02:00",
-      "enlace": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027"
-    },
-    {
-      "titular": "España, ante la oportunidad de liderar la nueva política europea de enfermedades raras",
+      "titular": "El nuevo convenio de farmacias supera su último escollo y encara la firma",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T15:10:45+02:00",
-      "enlace": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261218/espana-ante-la-oportunidad-de-liderar-nueva-politica-europea-enfermedades-raras/368853_0.html"
+      "fecha": "2026-12-18T17:32:17+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/farmacia/20261218/el-nuevo-convenio-de-farmacias-supera-su-ultimo-escollo-encara-la-firma/368844_0.html"
     }
   ],
   "salud": {
@@ -78,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 38,
+    "antiguedad_minima_min": 144,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -86,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 157,
+        "antiguedad_min": 160,
         "descartados_por_gancho": 0
       },
       {
@@ -95,7 +94,7 @@
         "ok": true,
         "items": 9,
         "error": null,
-        "antiguedad_min": 95,
+        "antiguedad_min": 384,
         "descartados_por_gancho": 1
       },
       {
@@ -104,7 +103,7 @@
         "ok": true,
         "items": 28,
         "error": null,
-        "antiguedad_min": 38,
+        "antiguedad_min": 144,
         "descartados_por_gancho": 2
       },
       {

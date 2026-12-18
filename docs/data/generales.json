@@ -2,61 +2,61 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-12-18T16:36:46+02:00",
+  "generado": "2026-12-18T21:25:32+02:00",
   "titulares": [
     {
-      "titular": "Obiang anuncia un acuerdo que podría liberar a los dos españoles presos desde hace un año",
+      "titular": "Muere Geneviève Bujold, actriz nominada al Oscar por ‘Ana de los mil días’, a los 84 años",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T16:31:20+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-18/obiang-anuncia-un-acuerdo-que-podria-liberar-a-los-dos-espanoles-presos-desde-hace-un-ano.html"
+      "fecha": "2026-12-18T21:12:01+02:00",
+      "enlace": "https://elpais.com/cultura/cine/2026-12-18/muere-genevieve-bujold-actriz-nominada-al-oscar-por-ana-de-los-mil-dias-a-los-84-anos.html"
     },
     {
-      "titular": "La esposa de Ranulph Fiennes pierde por orden judicial su poder notarial sobre el explorador",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T16:29:31+02:00",
-      "enlace": "https://elpais.com/gente/2026-12-18/la-esposa-de-ranulph-fiennes-pierde-por-orden-judicial-su-poder-notarial-sobre-el-explorador.html"
-    },
-    {
-      "titular": "La dos de Marlaska dice que le informó sobre la invasión de Ceuta pero que él se centró en los incendios",
+      "titular": "La número dos de Interior revela cómo minusvaloraron la invasión en Ceuta al creerla «gestionable»",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T16:14:15+02:00",
+      "fecha": "2026-12-18T21:06:12+02:00",
       "enlace": "https://www.abc.es/espana/numero-dos-marlaska-dice-informo-sobre-invasion-20261218132857-nt.html"
     },
     {
-      "titular": "La brecha de PIB entre Madrid y Cataluña se multiplica por seis tras el 'procès'",
+      "titular": "Japón acelera su rearme ante la amenaza de China, Rusia y Corea del Norte",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T16:14:09+02:00",
-      "enlace": "https://www.abc.es/economia/brecha-pib-entra-madrid-cataluna-multiplica-seis-20261218011621-nt.html"
+      "fecha": "2026-12-18T21:05:24+02:00",
+      "enlace": "https://www.abc.es/internacional/japon-prepara-mayor-rearme-fabricas-armas-estatales-20261218094059-nt.html"
     },
     {
-      "titular": "Illa recibe a Carles Puigdemont en el Palau de la Generalitat",
+      "titular": "Enrique de Inglaterra y Meghan Markle ya están en California para pasar una Navidad lejos de la familia real",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-18T20:23:10+02:00",
+      "enlace": "https://elpais.com/gente/2026-12-18/enrique-de-inglaterra-y-meghan-markle-ya-estan-en-california-para-pasar-una-navidad-lejos-de-la-familia-real.html"
+    },
+    {
+      "titular": "Dos partidos de sanción en la Copa para João Cancelo",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T15:36:00+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261218/11712060/illa-recibe-carles-puigdemont-palau-generalitat.html"
+      "fecha": "2026-12-18T20:05:30+02:00",
+      "enlace": "https://www.lavanguardia.com/deportes/fc-barcelona/20261218/11712354/dos-partidos-sancion-copa-joao-cancelo.html"
     },
     {
-      "titular": "Pedro Almodóvar y Claire Denis, protagonistas de la nueva temporada de la Filmoteca",
+      "titular": "El CCCB hará un remake del cine de Portabella y reflexionará sobre el dormir como arma de resistencia",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T15:29:57+02:00",
-      "enlace": "https://www.lavanguardia.com/cultura/20261218/11712070/pedro-almodovar-claire-denis-protagonistas-nueva-temporada-filmoteca.html"
+      "fecha": "2026-12-18T20:00:24+02:00",
+      "enlace": "https://www.lavanguardia.com/cultura/20261218/11712277/cccb-2027-hara-remake-cine-portabella-reflexionara-sobre-dormir-arma-resistencia.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 5,
+    "antiguedad_minima_min": 13,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2379811,
+        "antiguedad_min": 2380100,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +97,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 145,
+        "items": 147,
         "error": null,
-        "antiguedad_min": 5,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 13,
+        "descartados_por_gancho": 3
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 135,
+        "items": 139,
         "error": null,
-        "antiguedad_min": 60,
-        "descartados_por_gancho": 16
+        "antiguedad_min": 78,
+        "descartados_por_gancho": 14
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 22,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 19,
+        "descartados_por_gancho": 1
       }
     ]
   }
