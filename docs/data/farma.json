@@ -1,18 +1,9 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-18T21:25:45+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-19T00:57:36+02:00",
   "titulares": [
-    {
-      "titular": "La facultad con los mejores resultados MIR: \"No aspiramos a tener al número uno, sino al rendimiento del conjunto\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T19:01:16+02:00",
-      "enlace": "https://www.redaccionmedica.com/formacion/mir/20261218/la-facultad-con-los-mejores-resultados-mir-no-aspiramos-tener-al-numero-uno-sino-rendimiento-del-conjunto/368722_0.html"
-    },
     {
       "titular": "Aemps activa el despliegue para las presentaciones voluntarias de información electrónica (ePI)",
       "medios": [
@@ -23,15 +14,6 @@
       "enlace": "https://diariofarma.com/2026/12/18/la-aemps-activa-el-despliegue-de-las-presentaciones-voluntarias-de-la-informacion-electronica-de-producto-epi"
     },
     {
-      "titular": "La sanidad concertada catalana pacta una subida salarial del 11,4% hasta 2028",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T17:47:41+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261218/la-sanidad-concertada-catalana-pacta-una-subida-salarial-del-hasta/368876_0.html"
-    },
-    {
       "titular": "Linovera, de B. Braun, certificado para el cuidado de la piel de pacientes pediátricos",
       "medios": [
         "El Global"
@@ -39,6 +21,34 @@
       "consenso": 1,
       "fecha": "2026-12-18T15:01:15+02:00",
       "enlace": "https://elglobalfarma.com/industria/linovera-b-braun-cuidado-piel-pacientes-pediatricos/"
+    },
+    {
+      "titular": "La facultad con los mejores resultados MIR: \"No aspiramos a tener al número uno, sino al rendimiento del conjunto\"",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-18T19:01:16+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/mir/20261218/la-facultad-con-los-mejores-resultados-mir-no-aspiramos-tener-al-numero-uno-sino-rendimiento-del-conjunto/368722_0.html"
+    },
+    {
+      "titular": "Rob Davis (MSD) presidirá la Ifpma y el BCR a partir de febrero de 2027",
+      "medios": [
+        "Diariofarma",
+        "El Global"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-18T13:51:01+02:00",
+      "enlace": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027"
+    },
+    {
+      "titular": "La eficiencia de la sanidad pasa por un sistema \"emprendedor\" y un mutualismo integrado en la red pública",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-18T17:29:58+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261218/la-eficiencia-de-la-sanidad-pasa-por-un-sistema-emprendedor-mutualismo-integrado-en-red-publica/368802_0.html"
     },
     {
       "titular": "¿Cuánto tardan en estar disponibles los nuevos medicamentos en España frente a otros países?",
@@ -57,15 +67,6 @@
       "consenso": 1,
       "fecha": "2026-12-18T13:59:12+02:00",
       "enlace": "https://diariofarma.com/2026/12/18/clinic-idibaps-inicia-un-ensayo-fase-i-con-car-t-academica-para-mama-her2"
-    },
-    {
-      "titular": "El nuevo convenio de farmacias supera su último escollo y encara la firma",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T17:32:17+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/farmacia/20261218/el-nuevo-convenio-de-farmacias-supera-su-ultimo-escollo-encara-la-firma/368844_0.html"
     }
   ],
   "salud": {
@@ -77,7 +78,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 144,
+    "antiguedad_minima_min": 356,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +86,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 160,
+        "antiguedad_min": 372,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +95,7 @@
         "ok": true,
         "items": 9,
         "error": null,
-        "antiguedad_min": 384,
+        "antiguedad_min": 596,
         "descartados_por_gancho": 1
       },
       {
@@ -103,7 +104,7 @@
         "ok": true,
         "items": 28,
         "error": null,
-        "antiguedad_min": 144,
+        "antiguedad_min": 356,
         "descartados_por_gancho": 2
       },
       {

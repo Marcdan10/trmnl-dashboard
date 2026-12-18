@@ -1,31 +1,7 @@
 {
   "ciudad": "Barcelona",
-  "generado": "2026-12-18T19:25:45",
+  "generado": "2026-12-18T22:57:36",
   "horas": [
-    {
-      "hora": "20",
-      "temp": 12,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
-    },
-    {
-      "hora": "21",
-      "temp": 12,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
-    },
-    {
-      "hora": "22",
-      "temp": 11,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
-    },
     {
       "hora": "23",
       "temp": 11,
@@ -44,7 +20,7 @@
     },
     {
       "hora": "01",
-      "temp": 11,
+      "temp": 12,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -52,7 +28,7 @@
     },
     {
       "hora": "02",
-      "temp": 11,
+      "temp": 12,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -97,6 +73,30 @@
       "mm": 0,
       "mostrar_prob": false,
       "icono": "nube"
+    },
+    {
+      "hora": "08",
+      "temp": 12,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "09",
+      "temp": 12,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "10",
+      "temp": 13,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "sol"
     }
   ],
   "dias": [
@@ -104,15 +104,15 @@
       "etiqueta": "sáb 19",
       "max": 18,
       "min": 11,
-      "prob": 38,
-      "mm": 0.1,
+      "prob": 43,
+      "mm": 0,
       "mostrar_prob": true,
       "destacar": false,
       "icono": "nube"
     },
     {
       "etiqueta": "dom 20",
-      "max": 14,
+      "max": 15,
       "min": 10,
       "prob": 0,
       "mm": 0,
@@ -122,7 +122,7 @@
     },
     {
       "etiqueta": "lun 21",
-      "max": 13,
+      "max": 14,
       "min": 9,
       "prob": 0,
       "mm": 0,
@@ -132,9 +132,9 @@
     },
     {
       "etiqueta": "mar 22",
-      "max": 14,
-      "min": 10,
-      "prob": 13,
+      "max": 15,
+      "min": 9,
+      "prob": 10,
       "mm": 0,
       "mostrar_prob": true,
       "destacar": false,
@@ -142,13 +142,13 @@
     },
     {
       "etiqueta": "mié 23",
-      "max": 15,
+      "max": 13,
       "min": 4,
-      "prob": 3,
+      "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
       "destacar": false,
-      "icono": "sol"
+      "icono": "nube"
     },
     {
       "etiqueta": "jue 24",
