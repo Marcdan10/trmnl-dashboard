@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-18T03:53:32+02:00",
+  "generado": "2026-12-18T09:38:23+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,31 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+      "titular": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T10:44:51+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html"
+      "fecha": "2026-12-18T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html"
     },
     {
-      "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de contratos",
+      "titular": "La ola de cibertaques golpea a Hacienda, Booking y Milanuncios: a quién afecta y qué buscan",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T10:29:17+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html"
+      "fecha": "2026-12-18T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html"
     },
     {
-      "titular": "'Vivienda', palabra del año 2026 para la FundéuRAE: puedes farmear aura y seguir en casa de tus padres",
+      "titular": "Carlos Herrera ve las negociaciones entre PP y Vox para formar Gobierno y es contundente con su opinión",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T02:32:05+02:00",
-      "enlace": "https://www.abc.es/cultura/aura-migrante-guerra-hibrida-vivienda-palabra-ano-20261217111603-nt.html"
+      "fecha": "2026-12-18T09:30:46+02:00",
+      "enlace": "https://www.abc.es/recreo/carlos-herrera-negociaciones-pp-vox-formar-gobierno-20261218083045-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "La Policía ya requirió a la empresa que tramita los pagos de Vox documentación sobre los asesores del Parlamento Europeo",
+      "titular": "¿Puede el Parlamento Europeo frenar la investigación a Vox?",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T14:57:54+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-17/la-policia-requirio-a-la-empresa-que-tramita-los-pagos-de-vox-informacion-sobre-los-asesores-del-parlamento-europeo.html"
+      "fecha": "2026-12-18T06:45:01+02:00",
+      "enlace": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-18/puede-el-parlamento-europeo-frenar-la-investigacion-a-vox.html"
     },
     {
-      "titular": "Buxadé cree que la actuación de la Fiscalía intenta afectar las negociaciones con el PP",
+      "titular": "Le Pen, Farage, la Liga o Bayrou: otros investigados como Vox por presunto fraude con sus asesores",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T01:34:08+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261218/11711634/buxade-cree-actuacion-fiscalia-intenta-afectar-negociaciones-pp.html"
+      "fecha": "2026-12-18T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261218/11711349/udef-entra-sede-vox-presuntas-irregularidades-europa.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 81,
+    "antiguedad_minima_min": 7,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2379048,
+        "antiguedad_min": 2379393,
         "descartados_por_gancho": 0
       },
       {
@@ -90,26 +90,26 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 500",
+        "error": "HTTP 403",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 145,
+        "items": 142,
         "error": null,
-        "antiguedad_min": 178,
+        "antiguedad_min": 74,
         "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 144,
+        "items": 129,
         "error": null,
-        "antiguedad_min": 139,
-        "descartados_por_gancho": 10
+        "antiguedad_min": 36,
+        "descartados_por_gancho": 15
       },
       {
         "medio": "ABC",
@@ -117,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 81,
+        "antiguedad_min": 7,
         "descartados_por_gancho": 0
       }
     ]

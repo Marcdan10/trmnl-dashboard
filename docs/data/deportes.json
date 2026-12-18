@@ -2,7 +2,7 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "portadas",
-  "generado": "2026-12-18T03:53:38+02:00",
+  "generado": "2026-12-18T09:38:29+02:00",
   "titulares": [
     {
       "titular": "Todos los inventos tácticos de Flick",
@@ -14,58 +14,60 @@
       "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264347/soluciones-flick.html"
     },
     {
-      "titular": "González Fuertes desvela lo que no soportaba de los futbolistas: \"Dime lo que quieras pero bájame los brazos\"",
+      "titular": "El piloto Joey Mawson es condenado por agresión sexual a una enfermera que cuidaba a Schumacher",
       "medios": [
         "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T15:53:16+02:00",
-      "enlace": "https://www.marca.com/mundo-marca/2026/12/10/gonzalez-fuertes-desvela-soportaba-futbolistas-dime-quieras-bajame-brazos-video.html"
+      "fecha": "2026-12-18T09:13:16+02:00",
+      "enlace": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html"
     },
     {
-      "titular": "Estos son los 16 equipos clasificados para los octavos de final de la Copa del Rey",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-17T23:55:02+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261217/1004264355/son-16-equipos-clasificados-octavos-final-copa-rey.html"
-    },
-    {
-      "titular": "El último jaleo del Chimy Ávila: un plantón, una peineta y una justificación",
+      "titular": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
       "medios": [
         "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T15:43:33+02:00",
-      "enlace": "https://www.marca.com/futbol/2026/12/10/ultimo-jaleo-chimy-avila-planton-peineta-justificacion.html"
+      "fecha": "2026-12-18T08:43:18+02:00",
+      "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html"
     },
     {
-      "titular": "1-3: El Madrid pasa de ronda en Ávila con más sufrimiento del esperado",
+      "titular": "Ni Aday Mara: Aldama firma el mejor partido de un español y hace pasar un mal rato a LeBron James",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T00:00:36+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264396/real-avila-real-madrid.html"
+      "fecha": "2026-12-18T06:54:42+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/nba/20261218/1004264466/aday-mara-aldama-firma-mejor-partido-espanol-pasar-mal-rato-lebron-james.html"
     },
     {
-      "titular": "Imputan a Andrew Tate por mantener relaciones sexuales con una menor de 15 años",
+      "titular": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
       "medios": [
         "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-10T15:20:26+02:00",
-      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/10/imputan-nuevos-cargos-andrew-tate-mantener-relaciones-sexuales-menor-15-anos-2012.html"
+      "fecha": "2026-12-18T08:02:36+02:00",
+      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html"
     },
     {
-      "titular": "Endrick suelta la bomba: \"Quiero salir\"",
+      "titular": "Ducati confirma oficialmente el sustituto de Marc Márquez",
       "medios": [
+        "Marca",
         "Mundo Deportivo"
       ],
-      "consenso": 1,
-      "fecha": "2026-12-18T00:38:16+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261217/1004264448/endrick-suelta-bomba-quiero-salir.html"
+      "consenso": 2,
+      "fecha": "2026-12-17T17:51:31+02:00",
+      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261217/1004264293/concluye-protocolo-raul-fernandez-ducati-anuncia-fichaje-proximas-dos-temporadas-companero-acosta.html"
+    },
+    {
+      "titular": "Real Ávila 1-3 Real Madrid | Copa del Rey",
+      "medios": [
+        "Marca",
+        "Mundo Deportivo"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-18T01:07:46+02:00",
+      "enlace": "https://www.marca.com/futbol/copa-rey/2026/12/18/real-avila-1-3-real-madrid-copa-rey-video.html"
     }
   ],
   "salud": {
@@ -75,16 +77,16 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 143,
+    "antiguedad_minima_min": 11,
     "detalle": [
       {
         "medio": "Marca",
         "url": "https://e00-marca.uecdn.es/rss/portada.xml",
         "ok": true,
-        "items": 66,
+        "items": 63,
         "error": null,
-        "antiguedad_min": 10800,
-        "descartados_por_gancho": 10
+        "antiguedad_min": 25,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "AS",
@@ -101,8 +103,8 @@
         "ok": true,
         "items": 129,
         "error": null,
-        "antiguedad_min": 143,
-        "descartados_por_gancho": 4
+        "antiguedad_min": 11,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",
