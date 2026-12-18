@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-18T00:37:54+02:00",
+  "generado": "2026-12-18T03:53:32+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -23,13 +23,22 @@
       "enlace": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html"
     },
     {
-      "titular": "El Madrid recupera su autoridad",
+      "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de contratos",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-17T10:29:17+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html"
+    },
+    {
+      "titular": "'Vivienda', palabra del año 2026 para la FundéuRAE: puedes farmear aura y seguir en casa de tus padres",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T00:19:10+02:00",
-      "enlace": "https://www.abc.es/deportes/baloncesto/madrid-recupera-autoridad-20261217231121-nt.html"
+      "fecha": "2026-12-18T02:32:05+02:00",
+      "enlace": "https://www.abc.es/cultura/aura-migrante-guerra-hibrida-vivienda-palabra-ano-20261217111603-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +59,13 @@
       "enlace": "https://elpais.com/espana/2026-12-17/la-policia-requirio-a-la-empresa-que-tramita-los-pagos-de-vox-informacion-sobre-los-asesores-del-parlamento-europeo.html"
     },
     {
-      "titular": "Buxadé, la cabeza jurídica de Vox que puede ser ministro",
+      "titular": "Buxadé cree que la actuación de la Fiscalía intenta afectar las negociaciones con el PP",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-17T11:29:36+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261217/11710787/buxade-cabeza-juridica-vox-ministro.html"
-    },
-    {
-      "titular": "El Getafe se clasifica 'in extremis' con dos goles en cuatro minutos",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T00:18:23+02:00",
-      "enlace": "https://www.abc.es/deportes/futbol/getafe-ajax-conference-20261217222625-nt.html"
+      "fecha": "2026-12-18T01:34:08+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261218/11711634/buxade-cree-actuacion-fiscalia-intenta-afectar-negociaciones-pp.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 18,
+    "antiguedad_minima_min": 81,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2378852,
+        "antiguedad_min": 2379048,
         "descartados_por_gancho": 0
       },
       {
@@ -90,26 +90,26 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 429",
+        "error": "HTTP 500",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 143,
+        "items": 145,
         "error": null,
-        "antiguedad_min": 19,
+        "antiguedad_min": 178,
         "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 141,
+        "items": 144,
         "error": null,
-        "antiguedad_min": 117,
-        "descartados_por_gancho": 11
+        "antiguedad_min": 139,
+        "descartados_por_gancho": 10
       },
       {
         "medio": "ABC",
@@ -117,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 18,
+        "antiguedad_min": 81,
         "descartados_por_gancho": 0
       }
     ]
