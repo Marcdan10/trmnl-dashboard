@@ -2,7 +2,7 @@
   "pantalla": "economia",
   "titulo": "Economía",
   "modo": "portadas",
-  "generado": "2026-12-19T03:54:40+02:00",
+  "generado": "2026-12-19T09:19:00+02:00",
   "titulares": [
     {
       "titular": "La inversión hotelera enfila un año récord gracias al capital español",
@@ -78,7 +78,7 @@
       "INE",
       "Banco de España"
     ],
-    "antiguedad_minima_min": 63242,
+    "antiguedad_minima_min": 63567,
     "detalle": [
       {
         "medio": "Expansión",
@@ -86,7 +86,7 @@
         "ok": true,
         "items": 71,
         "error": null,
-        "antiguedad_min": 63242,
+        "antiguedad_min": 63567,
         "descartados_por_gancho": 1
       },
       {
@@ -110,7 +110,7 @@
         "url": "https://www.elespanol.com/invertia/rss/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 404",
+        "error": "HTTP 403",
         "antiguedad_min": null
       },
       {

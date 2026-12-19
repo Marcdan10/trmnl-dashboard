@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-19T03:54:36+02:00",
+  "generado": "2026-12-19T09:18:56+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -12,15 +12,6 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
-    },
-    {
-      "titular": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T20:08:39+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html"
     },
     {
       "titular": "El Gobierno fuerza la aprobación del impuesto a la banca con el sector en contra",
@@ -50,13 +41,13 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox",
+      "titular": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T21:36:20+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html"
+      "fecha": "2026-12-19T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html"
     },
     {
       "titular": "Nuria Roca dice lo que muchos piensan sobre el registro a Vox: «Entiendo que el PP tomará buena nota ahora que está en negociaciones»",
@@ -66,6 +57,15 @@
       "consenso": 1,
       "fecha": "2026-12-19T02:38:23+02:00",
       "enlace": "https://www.abc.es/play/television/noticias/nuria-roca-dice-espanoles-piensan-sobre-registro-20261218105318-nt.html"
+    },
+    {
+      "titular": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-19T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 75,
+    "antiguedad_minima_min": 43,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2380489,
+        "antiguedad_min": 2380813,
         "descartados_por_gancho": 0
       },
       {
@@ -97,19 +97,19 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 142,
+        "items": 139,
         "error": null,
-        "antiguedad_min": 141,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 78,
+        "descartados_por_gancho": 11
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 133,
+        "items": 121,
         "error": null,
-        "antiguedad_min": 97,
-        "descartados_por_gancho": 11
+        "antiguedad_min": 43,
+        "descartados_por_gancho": 12
       },
       {
         "medio": "ABC",
@@ -117,7 +117,7 @@
         "ok": true,
         "items": 23,
         "error": null,
-        "antiguedad_min": 75,
+        "antiguedad_min": 400,
         "descartados_por_gancho": 2
       }
     ]

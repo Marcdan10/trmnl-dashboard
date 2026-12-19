@@ -2,7 +2,7 @@
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
   "modo": "portadas",
-  "generado": "2026-12-19T03:54:50+02:00",
+  "generado": "2026-12-19T09:19:08+02:00",
   "titulares": [
     {
       "titular": "Aemps activa el despliegue para las presentaciones voluntarias de información electrónica (ePI)",
@@ -23,13 +23,13 @@
       "enlace": "https://elglobalfarma.com/industria/linovera-b-braun-cuidado-piel-pacientes-pediatricos/"
     },
     {
-      "titular": "La facultad con los mejores resultados MIR: \"No aspiramos a tener al número uno, sino al rendimiento del conjunto\"",
+      "titular": "El nuevo copago llega a las farmacias rurales: \"Hay gente que ahora ya no paga\"",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T19:01:16+02:00",
-      "enlace": "https://www.redaccionmedica.com/formacion/mir/20261218/la-facultad-con-los-mejores-resultados-mir-no-aspiramos-tener-al-numero-uno-sino-rendimiento-del-conjunto/368722_0.html"
+      "fecha": "2026-12-19T06:00:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/farmacia/20261219/el-nuevo-copago-llega-las-farmacias-rurales-hay-gente-que-ahora-ya-no-paga/367964_0.html"
     },
     {
       "titular": "Rob Davis (MSD) presidirá la Ifpma y el BCR a partir de febrero de 2027",
@@ -42,13 +42,13 @@
       "enlace": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027"
     },
     {
-      "titular": "La eficiencia de la sanidad pasa por un sistema \"emprendedor\" y un mutualismo integrado en la red pública",
+      "titular": "Externalizar la historia clínica, ante el desafío de blindar el dato sanitario: \"Los hackers son agresivos\"",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T17:29:58+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261218/la-eficiencia-de-la-sanidad-pasa-por-un-sistema-emprendedor-mutualismo-integrado-en-red-publica/368802_0.html"
+      "fecha": "2026-12-19T06:03:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/innovacion/sanidad-digital/20261219/externalizar-la-historia-clinica-ante-el-desafio-de-blindar-dato-sanitario-los-hackers-son-agresivos/368033_0.html"
     },
     {
       "titular": "¿Cuánto tardan en estar disponibles los nuevos medicamentos en España frente a otros países?",
@@ -78,7 +78,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 533,
+    "antiguedad_minima_min": 188,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -86,7 +86,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 549,
+        "antiguedad_min": 873,
         "descartados_por_gancho": 0
       },
       {
@@ -95,17 +95,17 @@
         "ok": true,
         "items": 9,
         "error": null,
-        "antiguedad_min": 773,
+        "antiguedad_min": 1097,
         "descartados_por_gancho": 1
       },
       {
         "medio": "Redacción Médica",
         "url": "https://www.redaccionmedica.com/rss/",
         "ok": true,
-        "items": 28,
+        "items": 29,
         "error": null,
-        "antiguedad_min": 533,
-        "descartados_por_gancho": 2
+        "antiguedad_min": 188,
+        "descartados_por_gancho": 1
       },
       {
         "medio": "PMFarma",

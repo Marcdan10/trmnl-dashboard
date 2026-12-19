@@ -2,16 +2,16 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "portadas",
-  "generado": "2026-12-19T03:54:42+02:00",
+  "generado": "2026-12-19T09:19:01+02:00",
   "titulares": [
     {
-      "titular": "97-106: Un Barça desbordado no escapa de su crisis",
+      "titular": "El probable once del Barça ante la Real Sociedad",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T23:54:48+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261218/1004264801/97-106-barca-desbordado-no-escapa-crisis.html"
+      "fecha": "2026-12-19T07:45:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264732/probable-once-barca-real-sociedad.html"
     },
     {
       "titular": "El piloto Joey Mawson es condenado por agresión sexual a una enfermera que cuidaba a Schumacher",
@@ -23,13 +23,13 @@
       "enlace": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html"
     },
     {
-      "titular": "A dos victorias del play-in: así queda la clasificación de la Euroliga tras la séptima derrota seguida del Barça",
+      "titular": "Horario y dónde ver por TV el Barça - Real Sociedad de LaLiga EA Sports",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T23:53:27+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261218/1004264808/dos-victorias-play-in-asi-queda-clasificacion-euroliga-septima-derrota-seguida-barca.html"
+      "fecha": "2026-12-19T01:44:47+02:00",
+      "enlace": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html"
     },
     {
       "titular": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
@@ -41,15 +41,6 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html"
     },
     {
-      "titular": "Así quedan los octavos de la Copa del Rey",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T14:34:57+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/copa-del-rey/20261218/1004264546/asi-quedan-octavos-final-copa-rey-europa-barca-albacete-real-madrid.html"
-    },
-    {
       "titular": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
       "medios": [
         "Marca"
@@ -59,13 +50,23 @@
       "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html"
     },
     {
-      "titular": "Mourinho podrá espiar al Europa en Valdebebas",
+      "titular": "Ducati confirma oficialmente el sustituto de Marc Márquez",
       "medios": [
+        "Marca",
         "Mundo Deportivo"
       ],
+      "consenso": 2,
+      "fecha": "2026-12-17T17:51:31+02:00",
+      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261217/1004264293/concluye-protocolo-raul-fernandez-ducati-anuncia-fichaje-proximas-dos-temporadas-companero-acosta.html"
+    },
+    {
+      "titular": "En 2010, la familia de Tamara ganó el Gordo de Navidad; 15 años después, sus inversiones no salieron bien",
+      "medios": [
+        "Marca"
+      ],
       "consenso": 1,
-      "fecha": "2026-12-18T14:43:43+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261218/1004264607/mourinho-podra-espiar-europa-valdebebas.html"
+      "fecha": "2026-12-18T08:02:33+02:00",
+      "enlace": "https://www.marca.com/loteria/loteria-navidad/2026/12/18/2010-familia-tamara-gano-gordo-navidad-15-anos-despues-inversiones-salieron-bien-gastamos-ano-mi-padre-tuvo-volver-obra.html"
     }
   ],
   "salud": {
@@ -75,7 +76,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 144,
+    "antiguedad_minima_min": 34,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +84,7 @@
         "ok": true,
         "items": 63,
         "error": null,
-        "antiguedad_min": 1121,
+        "antiguedad_min": 1445,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +100,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 134,
+        "items": 128,
         "error": null,
-        "antiguedad_min": 144,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 34,
+        "descartados_por_gancho": 9
       },
       {
         "medio": "Sport",
