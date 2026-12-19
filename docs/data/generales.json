@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-19T00:57:24+02:00",
+  "generado": "2026-12-19T03:54:36+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -23,13 +23,22 @@
       "enlace": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html"
     },
     {
-      "titular": "Trump amenaza con retirar sus tropas de Corea del Sur y afirma que se reunirá con Kim Yong-Un en 2027",
+      "titular": "El Gobierno fuerza la aprobación del impuesto a la banca con el sector en contra",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-18T18:14:22+02:00",
+      "enlace": "https://www.lavanguardia.com/economia/20261218/11712271/gobierno-fuerza-aprobacion-martes-impuesto-banca-sector.html"
+    },
+    {
+      "titular": "Gonzalo Bernardos: «Los inmigrantes gastan mucha menos sanidad y trabajan donde nosotros no queremos»",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T00:17:39+02:00",
-      "enlace": "https://www.abc.es/internacional/trump-amenaza-retirar-tropas-corea-sur-afirma-20261218231609-nt.html"
+      "fecha": "2026-12-19T02:38:40+02:00",
+      "enlace": "https://www.abc.es/play/television/noticias/gonzalo-bernardos-inmigrantes-aportan-espana-gastan-jovenes-20261218170418-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +59,13 @@
       "enlace": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html"
     },
     {
-      "titular": "Albert Batet deja su escaño en el Parlament",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T12:55:02+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261218/11711929/albert-batet-deja-escano-parlament.html"
-    },
-    {
-      "titular": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
+      "titular": "Nuria Roca dice lo que muchos piensan sobre el registro a Vox: «Entiendo que el PP tomará buena nota ahora que está en negociaciones»",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T00:05:46+02:00",
-      "enlace": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html"
+      "fecha": "2026-12-19T02:38:23+02:00",
+      "enlace": "https://www.abc.es/play/television/noticias/nuria-roca-dice-espanoles-piensan-sobre-registro-20261218105318-nt.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 27,
+    "antiguedad_minima_min": 75,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2380312,
+        "antiguedad_min": 2380489,
         "descartados_por_gancho": 0
       },
       {
@@ -99,26 +99,26 @@
         "ok": true,
         "items": 142,
         "error": null,
-        "antiguedad_min": 33,
+        "antiguedad_min": 141,
         "descartados_por_gancho": 3
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 142,
+        "items": 133,
         "error": null,
-        "antiguedad_min": 27,
-        "descartados_por_gancho": 13
+        "antiguedad_min": 97,
+        "descartados_por_gancho": 11
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 24,
+        "items": 23,
         "error": null,
-        "antiguedad_min": 39,
-        "descartados_por_gancho": 1
+        "antiguedad_min": 75,
+        "descartados_por_gancho": 2
       }
     ]
   }
