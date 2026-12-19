@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-19T22:47:43+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-20T01:41:02+02:00",
   "titulares": [
     {
-      "titular": "Flash Raphinha: el 1-0 a los 33 segundos y golazo de falta en el minuto 5",
+      "titular": "3-0: Exhibición con diez para cerrar el año de un Barça sin fisuras",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T22:24:41+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265082/flash-raphinha-1-0-33-segundos-golazo-falta-minuto-5.html"
-    },
-    {
-      "titular": "115-98: El festival de triples de Unicaja deja KO a la Penya",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-19T22:22:06+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261219/1004265056/unicaja-deja-tocado-penya.html"
+      "fecha": "2026-12-20T00:02:17+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265118/exhibicion-diez-cerrar-ano-barca-fisuras.html"
     },
     {
       "titular": "El piloto Joey Mawson es condenado por agresión sexual a una enfermera que cuidaba a Schumacher",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html"
     },
     {
+      "titular": "Márquez: \"Yo confío y digo que sí a la Champions del Barça este año\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-19T22:58:57+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265073/marquez-confio-digo-champions-barca-ano.html"
+    },
+    {
       "titular": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html"
     },
     {
-      "titular": "0-1: El Madrid supera por la mínima al Argual para pasar a cuartos",
+      "titular": "Eric Garcia: \"Creo que le tendré que dejar la máscara a Joan\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T22:15:23+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/femenino/copa-reina/20261219/1004265076/0-1-madrid-supera-minima-argual-pasar-cuartos.html"
+      "fecha": "2026-12-20T00:33:27+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265121/eric-garcia-creo-le-tendre-dejar-mascara-joan.html"
     },
     {
-      "titular": "Escalofriante lesión de Mario Gila que hace temer lo peor al Milan",
+      "titular": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T22:12:32+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/serie-a/20261219/1004265074/escalofriante-lesion.html"
+      "fecha": "2026-12-18T08:02:36+02:00",
+      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html"
     },
     {
-      "titular": "Noche de homenajes y emoción: Maragall, Márquez, Cubarsí y el retorno de Puigdemont",
+      "titular": "Fractura nasal de Joan Garcia, que acaba en el hospital y peligra el derbi",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T22:12:30+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265024/noche-homenajes-emocion-maragall-marquez-cubarsi-puigdemont.html"
+      "fecha": "2026-12-19T23:38:34+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265105/joan-garcia-lesionado-golpe-cara-entra-livakovic.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 23,
+    "antiguedad_minima_min": 17,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 63,
         "error": null,
-        "antiguedad_min": 2254,
+        "antiguedad_min": 2427,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 132,
+        "items": 134,
         "error": null,
-        "antiguedad_min": 23,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 17,
+        "descartados_por_gancho": 8
       },
       {
         "medio": "Sport",
