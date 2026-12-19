@@ -2,7 +2,7 @@
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
   "modo": "ultimas",
-  "generado": "2026-12-19T19:47:05+02:00",
+  "generado": "2026-12-19T22:48:08+02:00",
   "titulares": [
     {
       "titular": "El \"tiempo de las máquinas\" hace vulnerable a una sanidad pública a merced de los hackers: \"Tenemos que acelerar la contratación\"",
@@ -41,24 +41,6 @@
       "enlace": "https://diariofarma.com/2026/12/18/la-aemps-activa-el-despliegue-de-las-presentaciones-voluntarias-de-la-informacion-electronica-de-producto-epi"
     },
     {
-      "titular": "Linovera, de B. Braun, certificado para el cuidado de la piel de pacientes pediátricos",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T15:01:15+02:00",
-      "enlace": "https://elglobalfarma.com/industria/linovera-b-braun-cuidado-piel-pacientes-pediatricos/"
-    },
-    {
-      "titular": "¿Cuánto tardan en estar disponibles los nuevos medicamentos en España frente a otros países?",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T14:25:48+02:00",
-      "enlace": "https://elglobalfarma.com/politica/disponibles-medicamentos-espana-paises/"
-    },
-    {
       "titular": "Muface mira a su ‘último año’ de concierto con una prioridad para su sanidad: \"Tenemos que acabar con ello\"",
       "medios": [
         "Redacción Médica"
@@ -66,18 +48,37 @@
       "consenso": 1,
       "fecha": "2026-12-19T15:55:57+02:00",
       "enlace": "https://www.redaccionmedica.com/politica/muface/20261219/muface-mira-su-ultimo-ano-de-concierto-con-una-prioridad-para-sanidad-tenemos-que-acabar-ello/368292_0.html"
+    },
+    {
+      "titular": "Jesús Arzúa renueva como presidente de la Asociación MIR España",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-19T14:08:47+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/mir/20261219/jesus-arzua-renueva-como-presidente-de-la-asociacion-mir-espana/368366_0.html"
+    },
+    {
+      "titular": "Malos tiempos para los servicios públicos",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-19T13:46:40+02:00",
+      "enlace": "https://www.redaccionmedica.com/opinion/20261219/malos-tiempos-para-los-servicios-publicos/368808_12.html"
     }
   ],
   "salud": {
     "feeds_totales": 7,
-    "feeds_ok": 3,
+    "feeds_ok": 2,
     "feeds_caidos": [
+      "El Global",
       "PMFarma",
       "AEMPS",
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 39,
+    "antiguedad_minima_min": 220,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,17 +86,16 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 353,
+        "antiguedad_min": 533,
         "descartados_por_gancho": 0
       },
       {
         "medio": "El Global",
         "url": "https://elglobal.es/feed/",
-        "ok": true,
-        "items": 9,
-        "error": null,
-        "antiguedad_min": 1725,
-        "descartados_por_gancho": 1
+        "ok": false,
+        "items": 0,
+        "error": "URLError: <urlopen error timed out>",
+        "antiguedad_min": null
       },
       {
         "medio": "Redacción Médica",
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 39,
+        "antiguedad_min": 220,
         "descartados_por_gancho": 1
       },
       {
