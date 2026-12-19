@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-19T09:19:01+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-19T15:27:43+02:00",
   "titulares": [
     {
-      "titular": "El probable once del Barça ante la Real Sociedad",
+      "titular": "\"Después de firmar, fueron los dos o tres meses más duros de mi vida. Me sentía completamente vacío\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T07:45:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004264732/probable-once-barca-real-sociedad.html"
+      "fecha": "2026-12-19T14:51:30+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/nba/20261219/1004264925/nikola-jovic-renovar-62-millones-miami-heat-firmar-dos-tres-meses-duros-mi-vida-me-sentia-completamente-vacio.html"
+    },
+    {
+      "titular": "Esta es la convocatoria del Real Madrid para viajar a Riazor",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-19T14:47:52+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261219/1004264923/convocatoria-real-madrid-viajar-riazor.html"
     },
     {
       "titular": "El piloto Joey Mawson es condenado por agresión sexual a una enfermera que cuidaba a Schumacher",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html"
     },
     {
-      "titular": "Horario y dónde ver por TV el Barça - Real Sociedad de LaLiga EA Sports",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-19T01:44:47+02:00",
-      "enlace": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html"
-    },
-    {
       "titular": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
       "medios": [
         "Marca"
@@ -41,32 +41,31 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html"
     },
     {
-      "titular": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
+      "titular": "Andrea Vera, turronera de Xixona: \"Cada vez es más complicado incorporar trabajadores. Y eso supone un reto porque hay mucho trabajo\"",
       "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T08:02:36+02:00",
-      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html"
-    },
-    {
-      "titular": "Ducati confirma oficialmente el sustituto de Marc Márquez",
-      "medios": [
-        "Marca",
         "Mundo Deportivo"
       ],
-      "consenso": 2,
-      "fecha": "2026-12-17T17:51:31+02:00",
-      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261217/1004264293/concluye-protocolo-raul-fernandez-ducati-anuncia-fichaje-proximas-dos-temporadas-companero-acosta.html"
+      "consenso": 1,
+      "fecha": "2026-12-19T14:46:27+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261219/1004264883/andrea-vera-turronera-xixona-vez-esta-siendo-mas-complicado-incorporar-trabajadores-cubrir-necesidades-campana-supone-reto-detras-turron-hay-trabajo-dct.html"
     },
     {
-      "titular": "En 2010, la familia de Tamara ganó el Gordo de Navidad; 15 años después, sus inversiones no salieron bien",
+      "titular": "Llega el 24 de enero la aclamada continuación de 'El Tiempo entre Costuras', 'Sira'",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T08:02:33+02:00",
-      "enlace": "https://www.marca.com/loteria/loteria-navidad/2026/12/18/2010-familia-tamara-gano-gordo-navidad-15-anos-despues-inversiones-salieron-bien-gastamos-ano-mi-padre-tuvo-volver-obra.html"
+      "fecha": "2026-12-19T14:39:38+02:00",
+      "enlace": "https://www.mundodeportivo.com/elotromundo/television/20261219/1004264919/llega-24-enero-aclamada-continuacion-costuras-sira-top-1-espana-tcp-dct.html"
+    },
+    {
+      "titular": "Bordalás apremia al equipo por la Liga: \"Tenemos un déficit\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-19T14:39:09+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/getafe/20261219/1004264921/bordalas-apremia-equipo-liga-deficit.html"
     }
   ],
   "salud": {
@@ -76,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 34,
+    "antiguedad_minima_min": 36,
     "detalle": [
       {
         "medio": "Marca",
@@ -84,7 +83,7 @@
         "ok": true,
         "items": 63,
         "error": null,
-        "antiguedad_min": 1445,
+        "antiguedad_min": 1814,
         "descartados_por_gancho": 7
       },
       {
@@ -100,9 +99,9 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 128,
+        "items": 132,
         "error": null,
-        "antiguedad_min": 34,
+        "antiguedad_min": 36,
         "descartados_por_gancho": 9
       },
       {

@@ -1,9 +1,36 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "portadas",
-  "generado": "2026-12-19T09:19:08+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-19T15:27:48+02:00",
   "titulares": [
+    {
+      "titular": "Jesús Arzúa renueva como presidente de la Asociación MIR España",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-19T14:08:47+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/mir/20261219/jesus-arzua-renueva-como-presidente-de-la-asociacion-mir-espana/368366_0.html"
+    },
+    {
+      "titular": "Galicia prevé eliminar la facturación con el cupón precinto en un plazo de seis meses",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-19T13:53:53+02:00",
+      "enlace": "https://diariofarma.com/2026/12/19/galicia-preve-eliminar-la-facturacion-con-el-cupon-precinto-en-un-plazo-de-seis-meses"
+    },
+    {
+      "titular": "Malos tiempos para los servicios públicos",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-19T13:46:40+02:00",
+      "enlace": "https://www.redaccionmedica.com/opinion/20261219/malos-tiempos-para-los-servicios-publicos/368808_12.html"
+    },
     {
       "titular": "Aemps activa el despliegue para las presentaciones voluntarias de información electrónica (ePI)",
       "medios": [
@@ -23,34 +50,6 @@
       "enlace": "https://elglobalfarma.com/industria/linovera-b-braun-cuidado-piel-pacientes-pediatricos/"
     },
     {
-      "titular": "El nuevo copago llega a las farmacias rurales: \"Hay gente que ahora ya no paga\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-19T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/farmacia/20261219/el-nuevo-copago-llega-las-farmacias-rurales-hay-gente-que-ahora-ya-no-paga/367964_0.html"
-    },
-    {
-      "titular": "Rob Davis (MSD) presidirá la Ifpma y el BCR a partir de febrero de 2027",
-      "medios": [
-        "Diariofarma",
-        "El Global"
-      ],
-      "consenso": 2,
-      "fecha": "2026-12-18T13:51:01+02:00",
-      "enlace": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027"
-    },
-    {
-      "titular": "Externalizar la historia clínica, ante el desafío de blindar el dato sanitario: \"Los hackers son agresivos\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-19T06:03:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/innovacion/sanidad-digital/20261219/externalizar-la-historia-clinica-ante-el-desafio-de-blindar-dato-sanitario-los-hackers-son-agresivos/368033_0.html"
-    },
-    {
       "titular": "¿Cuánto tardan en estar disponibles los nuevos medicamentos en España frente a otros países?",
       "medios": [
         "El Global"
@@ -60,13 +59,13 @@
       "enlace": "https://elglobalfarma.com/politica/disponibles-medicamentos-espana-paises/"
     },
     {
-      "titular": "Clínic-Idibaps inicia un ensayo fase I con CAR-T académica para mama HER2+",
+      "titular": "Sanidad anuncia un desabastecimiento indefinido que afecta a un conocido tratamiento de la hipertensión",
       "medios": [
-        "Diariofarma"
+        "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T13:59:12+02:00",
-      "enlace": "https://diariofarma.com/2026/12/18/clinic-idibaps-inicia-un-ensayo-fase-i-con-car-t-academica-para-mama-her2"
+      "fecha": "2026-12-19T13:43:18+02:00",
+      "enlace": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261219/sanidad-anuncia-un-desabastecimiento-indefinido-que-afecta-conocido-tratamiento-de-la-hipertension/368826_0.html"
     }
   ],
   "salud": {
@@ -78,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 188,
+    "antiguedad_minima_min": 78,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -86,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 873,
+        "antiguedad_min": 93,
         "descartados_por_gancho": 0
       },
       {
@@ -95,7 +94,7 @@
         "ok": true,
         "items": 9,
         "error": null,
-        "antiguedad_min": 1097,
+        "antiguedad_min": 1466,
         "descartados_por_gancho": 1
       },
       {
@@ -104,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 188,
+        "antiguedad_min": 78,
         "descartados_por_gancho": 1
       },
       {
