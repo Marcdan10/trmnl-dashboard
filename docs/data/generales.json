@@ -2,36 +2,26 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-12-20T17:30:21+02:00",
+  "generado": "2026-12-20T21:30:24+02:00",
   "titulares": [
     {
-      "titular": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+      "titular": "Vance, posible sucesor de Trump en 2028, abucheado en un festival de seguidores de Charlie Kirk",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T21:13:17+02:00",
+      "enlace": "https://www.abc.es/internacional/vance-posible-sucesor-trump-2028-abucheado-festival-20261220195843-nt.html"
+    },
+    {
+      "titular": "El Arsenal deja al Manchester United como colista de la Premier",
       "medios": [
         "El País",
-        "La Vanguardia",
-        "ABC"
+        "La Vanguardia"
       ],
-      "consenso": 3,
-      "fecha": "2026-12-20T17:22:45+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html"
-    },
-    {
-      "titular": "Supersubmarina confiesan su «enorme tristeza» por las «críticas e insultos» ante su concierto",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T17:05:09+02:00",
-      "enlace": "https://www.abc.es/cultura/musica/supersubmarina-confiesan-enorme-tristeza-criticas-insultos-ante-20261220160410-nt.html"
-    },
-    {
-      "titular": "Una marcha vecinal exige que no se modifique la protección de la Casa de Campo de Madrid",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T16:59:05+02:00",
-      "enlace": "https://elpais.com/espana/madrid/2026-12-20/una-marcha-vecinal-exige-que-no-se-modifique-la-proteccion-de-la-casa-de-campo-de-madrid.html"
+      "consenso": 2,
+      "fecha": "2026-12-20T21:11:45+02:00",
+      "enlace": "https://elpais.com/deportes/futbol/2026-12-20/el-arsenal-deja-al-manchester-united-como-colista-de-la-premier.html"
     },
     {
       "titular": "Todas las novedades del Sorteo: cuánto dinero se reparte y cuáles son los premios",
@@ -39,26 +29,35 @@
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T16:42:11+02:00",
+      "fecha": "2026-12-20T20:51:31+02:00",
       "enlace": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-sorteo-horario-premios-dia-20261220085500-di.html"
     },
     {
-      "titular": "Los filtros de seguridad de El Prat se preparan para volver a la huelga durante la Navidad",
+      "titular": "El PSOE denuncia un ataque a su sede en Aguilar de Campoo",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T15:29:15+02:00",
-      "enlace": "https://www.lavanguardia.com/local/baix-llobregat/20261220/11713361/filtros-seguridad-aeropuerto-prat-preparan-volver-huelga-navidad.html"
+      "fecha": "2026-12-20T20:50:44+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261220/11713450/psoe-denuncia-ataque-sede-aguilar-campoo.html"
     },
     {
-      "titular": "Crece el prestigio de los smartwatches HUAWEI: el regalo 'tech' que muchos piden por delante de Garmin, Apple Watch y Samsung",
+      "titular": "Una marcha vecinal exige que no se modifique la protección de la Casa de Campo de Madrid",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T20:50:08+02:00",
+      "enlace": "https://elpais.com/espana/madrid/2026-12-20/una-marcha-vecinal-exige-que-no-se-modifique-la-proteccion-de-la-casa-de-campo-de-madrid.html"
+    },
+    {
+      "titular": "Pogacar se regala un récord por Navidad, pero se lleva una multa por exceso de velocidad",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T15:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/comprar/tecnologia/20261220/11711798/huawei-smartwatches-regalo-tech-garmin-apple-samsung-navidad-mkt-alie.html"
+      "fecha": "2026-12-20T20:46:52+02:00",
+      "enlace": "https://www.lavanguardia.com/deportes/ciclismo/20261220/11713451/pogacar-regala-record-navidad-lleva-multa-exceso-velocidad.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -76,7 +75,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 7,
+    "antiguedad_minima_min": 17,
     "detalle": [
       {
         "medio": "RTVE",
@@ -84,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2382745,
+        "antiguedad_min": 2382985,
         "descartados_por_gancho": 0
       },
       {
@@ -99,18 +98,18 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 139,
+        "items": 135,
         "error": null,
-        "antiguedad_min": 7,
+        "antiguedad_min": 18,
         "descartados_por_gancho": 6
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 129,
+        "items": 127,
         "error": null,
-        "antiguedad_min": 121,
+        "antiguedad_min": 39,
         "descartados_por_gancho": 22
       },
       {
@@ -119,7 +118,7 @@
         "ok": true,
         "items": 24,
         "error": null,
-        "antiguedad_min": 25,
+        "antiguedad_min": 17,
         "descartados_por_gancho": 1
       }
     ]

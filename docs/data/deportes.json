@@ -2,25 +2,25 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "ultimas",
-  "generado": "2026-12-20T17:30:27+02:00",
+  "generado": "2026-12-20T21:30:28+02:00",
   "titulares": [
     {
-      "titular": "Con Rodri no se notó la inferioridad numérica",
+      "titular": "2-0: Toni Martínez y Lucas Boyé son un regalo",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T17:03:58+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265274/rodri-no-nota-inferioridad-numerica.html"
+      "fecha": "2026-12-20T21:22:37+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/alaves/20261220/1004265374/toni-martinez-lucas-boye-son-regalo.html"
     },
     {
-      "titular": "Calamocha - Barça Atlètic, en directo",
+      "titular": "Europa exige a España que cambie las condiciones de empleo de todos estos trabajadores",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T17:02:26+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004264951/calamocha-barca-atletic-directo-segunda-federacion-futbol.html"
+      "fecha": "2026-12-20T21:12:10+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261220/1004265359/oficial-confirmado-europa-planta-partir-exige-espana-cambie-condiciones-empleo-todos-trabajadores-dct.html"
     },
     {
       "titular": "El piloto Joey Mawson es condenado por agresión sexual a una enfermera que cuidaba a Schumacher",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html"
     },
     {
-      "titular": "El Rayo remonta ante el Málaga en dos minutos y hunde aún más al colista",
+      "titular": "Así queda la clasificación de la Liga Endesa tras la dolorosa derrota ante el Surne Bilbao Basket",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T16:56:47+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004265273/rayo-remonta-malaga-dos-minutos-hunde-aun-colista.html"
+      "fecha": "2026-12-20T21:10:59+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261220/1004265368/barca-vuelve-tropezar-asi-queda-clasificacion-liga-endesa-dolorosa-derrota-surne-bilbao-basket.html"
     },
     {
-      "titular": "Tenerife - Real Oviedo, en directo",
+      "titular": "Así queda la clasificación de la Premier tras la victoria del Arsenal ante el Manchester United",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T16:45:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/liga-segunda-division/20261220/1004263626/tenerife-real-oviedo-directo-laliga-hypermotion-futbol-segunda-division.html"
+      "fecha": "2026-12-20T21:06:23+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261220/1004265362/asi-queda-clasificacion-premier-victoria-arsenal-manchester-united.html"
     },
     {
-      "titular": "Celta de Vigo - Atlético de Madrid, en directo",
+      "titular": "El 1x1 del Barça ante el Surne Bilbao",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T16:40:11+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004263614/celta-vigo-atletico-madrid-directo-laliga-ea-sports-ext-pau.html"
+      "fecha": "2026-12-20T20:52:24+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261220/1004265341/1x1-barca-surne-bilbao.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 26,
+    "antiguedad_minima_min": 7,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 63,
         "error": null,
-        "antiguedad_min": 3377,
+        "antiguedad_min": 3617,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 134,
+        "items": 135,
         "error": null,
-        "antiguedad_min": 26,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 7,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "Sport",
