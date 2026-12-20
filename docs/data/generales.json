@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-20T01:40:58+02:00",
+  "generado": "2026-12-20T05:13:33+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -32,15 +32,6 @@
       "enlace": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html"
     },
     {
-      "titular": "'La bola negra', mejor película en unos Forqué que premian las interpretaciones de 'El ser querido'",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T01:12:44+02:00",
-      "enlace": "https://www.abc.es/cultura/bola-negra-mejor-pelicula-forque-premian-interpretaciones-20261219234200-nt.html"
-    },
-    {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "medios": [
         "RTVE"
@@ -66,6 +57,15 @@
       "consenso": 1,
       "fecha": "2026-12-19T20:20:05+02:00",
       "enlace": "https://www.lavanguardia.com/internacional/20261219/11712902/jubilado-ruso-autor-material-atentado-oficiales-ucranianos-kyiv.html"
+    },
+    {
+      "titular": "«¿Cuánta gente en Cuba va a aceptar que la mejoría económica venga si matan a tu padre?»",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T04:06:55+02:00",
+      "enlace": "https://www.abc.es/internacional/gente-cuba-aceptar-mejoria-economica-venga-matan-20261220024728-nt.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 28,
+    "antiguedad_minima_min": 66,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2381795,
+        "antiguedad_min": 2382008,
         "descartados_por_gancho": 0
       },
       {
@@ -99,26 +99,26 @@
         "ok": true,
         "items": 139,
         "error": null,
-        "antiguedad_min": 53,
+        "antiguedad_min": 266,
         "descartados_por_gancho": 10
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 131,
+        "items": 130,
         "error": null,
-        "antiguedad_min": 35,
-        "descartados_por_gancho": 12
+        "antiguedad_min": 195,
+        "descartados_por_gancho": 16
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 24,
+        "items": 23,
         "error": null,
-        "antiguedad_min": 28,
-        "descartados_por_gancho": 1
+        "antiguedad_min": 66,
+        "descartados_por_gancho": 2
       }
     ]
   }
