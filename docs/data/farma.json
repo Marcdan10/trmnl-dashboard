@@ -1,44 +1,17 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-20T21:30:32+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-21T00:59:59+02:00",
   "titulares": [
     {
-      "titular": "Gimeno Feliu pide blindar la compra pública de valor en el futuro reglamento europeo",
+      "titular": "La Biotech Act cierra 2026 sin postura del Parlamento y con el Consejo dividido por el CCP",
       "medios": [
         "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T19:10:00+02:00",
-      "enlace": "https://diariofarma.com/2026/12/20/gimeno-feliu-propone-blindar-la-compra-publica-de-valor-en-el-futuro-reglamento-europeo"
-    },
-    {
-      "titular": "TrialBlazer: la FDA lanza su primera gran reforma regulatoria de ensayos en 40 años",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T19:07:13+02:00",
-      "enlace": "https://diariofarma.com/2026/12/20/trialblazer-la-fda-lanza-su-primera-gran-reforma-regulatoria-de-ensayos-en-40-anos"
-    },
-    {
-      "titular": "El reto de la salud comunitaria en España: pasar de la mera consulta pública a la decisión compartida",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T19:06:51+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261220/el-reto-de-la-salud-comunitaria-en-espana-pasar-mera-consulta-publica-decision-compartida/368755_0.html"
-    },
-    {
-      "titular": "La Ley Europea de Biotecnología 'enfrenta' a PSOE y PP por la protección de patentes y la llegada de biosimilares",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T17:47:14+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/internacional/20261220/la-ley-europea-de-biotecnologia-enfrenta-psoe-pp-por-la-proteccion-patentes-llegada-biosimilares/368550_0.html"
+      "fecha": "2026-12-20T23:01:08+02:00",
+      "enlace": "https://diariofarma.com/2026/12/20/la-biotech-act-cierra-2026-sin-postura-del-parlamento-y-con-el-consejo-dividido-por-el-ccp"
     },
     {
       "titular": "Linovera, de B. Braun, certificado para el cuidado de la piel de pacientes pediátricos",
@@ -50,6 +23,33 @@
       "enlace": "https://elglobalfarma.com/industria/linovera-b-braun-cuidado-piel-pacientes-pediatricos/"
     },
     {
+      "titular": "El reto de la salud comunitaria en España: pasar de la mera consulta pública a la decisión compartida",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T19:06:51+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261220/el-reto-de-la-salud-comunitaria-en-espana-pasar-mera-consulta-publica-decision-compartida/368755_0.html"
+    },
+    {
+      "titular": "Gimeno Feliu pide blindar la compra pública de valor en el futuro reglamento europeo",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T19:10:00+02:00",
+      "enlace": "https://diariofarma.com/2026/12/20/gimeno-feliu-propone-blindar-la-compra-publica-de-valor-en-el-futuro-reglamento-europeo"
+    },
+    {
+      "titular": "La Ley Europea de Biotecnología 'enfrenta' a PSOE y PP por la protección de patentes y la llegada de biosimilares",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T17:47:14+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/internacional/20261220/la-ley-europea-de-biotecnologia-enfrenta-psoe-pp-por-la-proteccion-patentes-llegada-biosimilares/368550_0.html"
+    },
+    {
       "titular": "¿Cuánto tardan en estar disponibles los nuevos medicamentos en España frente a otros países?",
       "medios": [
         "El Global"
@@ -59,13 +59,13 @@
       "enlace": "https://elglobalfarma.com/politica/disponibles-medicamentos-espana-paises/"
     },
     {
-      "titular": "La Efpia pide evitar solapamientos regulatorios en DiversifyEU y proteger la innovación",
+      "titular": "TrialBlazer: la FDA lanza su primera gran reforma regulatoria de ensayos en 40 años",
       "medios": [
         "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T18:53:34+02:00",
-      "enlace": "https://diariofarma.com/2026/12/20/la-efpia-pide-evitar-solapamientos-regulatorios-en-diversifyeu-y-proteger-la-innovacion"
+      "fecha": "2026-12-20T19:07:13+02:00",
+      "enlace": "https://diariofarma.com/2026/12/20/trialblazer-la-fda-lanza-su-primera-gran-reforma-regulatoria-de-ensayos-en-40-anos"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 140,
+    "antiguedad_minima_min": 118,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 140,
+        "antiguedad_min": 118,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 9,
         "error": null,
-        "antiguedad_min": 3269,
+        "antiguedad_min": 3478,
         "descartados_por_gancho": 1
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 143,
+        "antiguedad_min": 353,
         "descartados_por_gancho": 1
       },
       {
