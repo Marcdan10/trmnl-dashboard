@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-20T05:13:33+02:00",
+  "generado": "2026-12-20T11:37:49+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,22 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "Luis Argüello, presidente de los obispos: “¿Remigración? ¿Cómo se le va a decir a alguien que se vaya? A veces ni siquiera se sabe de dónde han llegado”",
+      "titular": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T18:36:27+02:00",
-      "enlace": "https://elpais.com/sociedad/2026-12-19/luis-arguello-presidente-de-los-obispos-remigracion-como-se-le-va-a-decir-a-alguien-que-se-vaya-a-veces-ni-siquiera-se-sabe-de-donde-han-llegado.html"
+      "fecha": "2026-12-20T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
     },
     {
-      "titular": "Rumanía acusa a Rusia de un ataque con drones a tres buques en aguas de un país de la OTAN",
+      "titular": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T18:33:37+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html"
+      "fecha": "2026-12-20T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
+    },
+    {
+      "titular": "Manuela García, una española en la élite del Hyrox: «No es solo un deporte para locos del gimnasio»",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T10:50:50+02:00",
+      "enlace": "https://www.abc.es/deportes/manuela-garcia-espanola-elite-hyrox-solo-deporte-20261220023957-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -41,31 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Netanyahu promete manifestaciones hasta tumbar el Gobierno de Eisenkot: “Nuestra existencia está en peligro”",
+      "titular": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T23:13:03+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-19/netanyahu-promete-manifestaciones-hasta-tumbar-el-gobierno-de-eisenkot-nuestra-existencia-esta-en-peligro.html"
+      "fecha": "2026-12-20T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html"
     },
     {
-      "titular": "Un jubilado ruso fue el autor material del atentado contra oficiales ucranianos en Kyiv",
+      "titular": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-19T20:20:05+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261219/11712902/jubilado-ruso-autor-material-atentado-oficiales-ucranianos-kyiv.html"
-    },
-    {
-      "titular": "«¿Cuánta gente en Cuba va a aceptar que la mejoría económica venga si matan a tu padre?»",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T04:06:55+02:00",
-      "enlace": "https://www.abc.es/internacional/gente-cuba-aceptar-mejoria-economica-venga-matan-20261220024728-nt.html"
+      "fecha": "2026-12-20T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 66,
+    "antiguedad_minima_min": 35,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2382008,
+        "antiguedad_min": 2382392,
         "descartados_por_gancho": 0
       },
       {
@@ -90,35 +90,35 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 500",
+        "error": "HTTP 403",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 139,
+        "items": 134,
         "error": null,
-        "antiguedad_min": 266,
-        "descartados_por_gancho": 10
+        "antiguedad_min": 217,
+        "descartados_por_gancho": 11
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 130,
+        "items": 128,
         "error": null,
-        "antiguedad_min": 195,
-        "descartados_por_gancho": 16
+        "antiguedad_min": 35,
+        "descartados_por_gancho": 22
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 23,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 66,
-        "descartados_por_gancho": 2
+        "antiguedad_min": 46,
+        "descartados_por_gancho": 1
       }
     ]
   }
