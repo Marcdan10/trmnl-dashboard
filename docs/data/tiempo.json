@@ -1,55 +1,7 @@
 {
   "ciudad": "Barcelona",
-  "generado": "2026-12-20T09:37:59",
+  "generado": "2026-12-20T15:30:51",
   "horas": [
-    {
-      "hora": "10",
-      "temp": 12,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "11",
-      "temp": 13,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "12",
-      "temp": 14,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "13",
-      "temp": 14,
-      "prob": 3,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "14",
-      "temp": 15,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "15",
-      "temp": 15,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
     {
       "hora": "16",
       "temp": 15,
@@ -60,7 +12,7 @@
     },
     {
       "hora": "17",
-      "temp": 14,
+      "temp": 15,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -97,12 +49,60 @@
       "mm": 0,
       "mostrar_prob": false,
       "icono": "nube"
+    },
+    {
+      "hora": "22",
+      "temp": 12,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "23",
+      "temp": 11,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "00",
+      "temp": 11,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "01",
+      "temp": 10,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "02",
+      "temp": 10,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "03",
+      "temp": 10,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
     }
   ],
   "dias": [
     {
       "etiqueta": "lun 21",
-      "max": 14,
+      "max": 15,
       "min": 10,
       "prob": 0,
       "mm": 0,
@@ -112,10 +112,10 @@
     },
     {
       "etiqueta": "mar 22",
-      "max": 12,
-      "min": 8,
-      "prob": 43,
-      "mm": 1.1,
+      "max": 13,
+      "min": 9,
+      "prob": 35,
+      "mm": 3.2,
       "mostrar_prob": true,
       "destacar": false,
       "icono": "lluvia"
@@ -123,8 +123,8 @@
     {
       "etiqueta": "mié 23",
       "max": 14,
-      "min": 7,
-      "prob": 1,
+      "min": 8,
+      "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
       "destacar": false,
@@ -132,7 +132,7 @@
     },
     {
       "etiqueta": "jue 24",
-      "max": 17,
+      "max": 16,
       "min": 9,
       "prob": 0,
       "mm": 0,
@@ -143,7 +143,7 @@
     {
       "etiqueta": "vie 25",
       "max": 20,
-      "min": 8,
+      "min": 9,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -164,7 +164,7 @@
       "etiqueta": "dom 27",
       "max": 15,
       "min": 5,
-      "prob": 17,
+      "prob": 19,
       "mm": 0,
       "mostrar_prob": true,
       "destacar": false,

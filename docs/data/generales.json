@@ -1,9 +1,65 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "portadas",
-  "generado": "2026-12-20T11:37:49+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-20T17:30:21+02:00",
   "titulares": [
+    {
+      "titular": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+      "medios": [
+        "El País",
+        "La Vanguardia",
+        "ABC"
+      ],
+      "consenso": 3,
+      "fecha": "2026-12-20T17:22:45+02:00",
+      "enlace": "https://elpais.com/internacional/2026-12-20/ucrania-ataca-el-puente-de-crimea-con-mas-de-200-drones-y-misiles.html"
+    },
+    {
+      "titular": "Supersubmarina confiesan su «enorme tristeza» por las «críticas e insultos» ante su concierto",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T17:05:09+02:00",
+      "enlace": "https://www.abc.es/cultura/musica/supersubmarina-confiesan-enorme-tristeza-criticas-insultos-ante-20261220160410-nt.html"
+    },
+    {
+      "titular": "Una marcha vecinal exige que no se modifique la protección de la Casa de Campo de Madrid",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T16:59:05+02:00",
+      "enlace": "https://elpais.com/espana/madrid/2026-12-20/una-marcha-vecinal-exige-que-no-se-modifique-la-proteccion-de-la-casa-de-campo-de-madrid.html"
+    },
+    {
+      "titular": "Todas las novedades del Sorteo: cuánto dinero se reparte y cuáles son los premios",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T16:42:11+02:00",
+      "enlace": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-sorteo-horario-premios-dia-20261220085500-di.html"
+    },
+    {
+      "titular": "Los filtros de seguridad de El Prat se preparan para volver a la huelga durante la Navidad",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T15:29:15+02:00",
+      "enlace": "https://www.lavanguardia.com/local/baix-llobregat/20261220/11713361/filtros-seguridad-aeropuerto-prat-preparan-volver-huelga-navidad.html"
+    },
+    {
+      "titular": "Crece el prestigio de los smartwatches HUAWEI: el regalo 'tech' que muchos piden por delante de Garmin, Apple Watch y Samsung",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T15:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/comprar/tecnologia/20261220/11711798/huawei-smartwatches-regalo-tech-garmin-apple-samsung-navidad-mkt-alie.html"
+    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -12,60 +68,6 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
-    },
-    {
-      "titular": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T06:30:01+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html"
-    },
-    {
-      "titular": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T07:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html"
-    },
-    {
-      "titular": "Manuela García, una española en la élite del Hyrox: «No es solo un deporte para locos del gimnasio»",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T10:50:50+02:00",
-      "enlace": "https://www.abc.es/deportes/manuela-garcia-espanola-elite-hyrox-solo-deporte-20261220023957-nt.html"
-    },
-    {
-      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
-      "medios": [
-        "RTVE"
-      ],
-      "consenso": 1,
-      "fecha": "2022-06-10T00:03:00+02:00",
-      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
-    },
-    {
-      "titular": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T06:30:01+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html"
-    },
-    {
-      "titular": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T07:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html"
     }
   ],
   "salud": {
@@ -74,7 +76,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 35,
+    "antiguedad_minima_min": 7,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +84,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2382392,
+        "antiguedad_min": 2382745,
         "descartados_por_gancho": 0
       },
       {
@@ -90,25 +92,25 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 403",
+        "error": "HTTP 500",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 134,
+        "items": 139,
         "error": null,
-        "antiguedad_min": 217,
-        "descartados_por_gancho": 11
+        "antiguedad_min": 7,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 128,
+        "items": 129,
         "error": null,
-        "antiguedad_min": 35,
+        "antiguedad_min": 121,
         "descartados_por_gancho": 22
       },
       {
@@ -117,7 +119,7 @@
         "ok": true,
         "items": 24,
         "error": null,
-        "antiguedad_min": 46,
+        "antiguedad_min": 25,
         "descartados_por_gancho": 1
       }
     ]

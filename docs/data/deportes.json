@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-20T11:37:54+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-20T17:30:27+02:00",
   "titulares": [
     {
-      "titular": "El gesto de Gerard Martín con Flick tras ser expulsado",
+      "titular": "Con Rodri no se notó la inferioridad numérica",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T01:51:15+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265155/gesto-gerard-martin-flick-expulsado.html"
+      "fecha": "2026-12-20T17:03:58+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265274/rodri-no-nota-inferioridad-numerica.html"
+    },
+    {
+      "titular": "Calamocha - Barça Atlètic, en directo",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T17:02:26+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004264951/calamocha-barca-atletic-directo-segunda-federacion-futbol.html"
     },
     {
       "titular": "El piloto Joey Mawson es condenado por agresión sexual a una enfermera que cuidaba a Schumacher",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html"
     },
     {
-      "titular": "3-0: Exhibición con diez para cerrar el año de un Barça sin fisuras",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T00:02:17+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265118/exhibicion-diez-cerrar-ano-barca-fisuras.html"
-    },
-    {
       "titular": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html"
     },
     {
-      "titular": "El 2026 del Barça de Flick ya es leyenda goleadora",
+      "titular": "El Rayo remonta ante el Málaga en dos minutos y hunde aún más al colista",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T10:40:58+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265179/2026-barca-flick-leyenda-goleadora.html"
+      "fecha": "2026-12-20T16:56:47+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004265273/rayo-remonta-malaga-dos-minutos-hunde-aun-colista.html"
     },
     {
-      "titular": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T08:02:36+02:00",
-      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html"
-    },
-    {
-      "titular": "Lamine Yamal se va de vacaciones a Dubai con un fisio del Barça",
+      "titular": "Tenerife - Real Oviedo, en directo",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T00:06:33+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261219/1004265097/lamine-yamal.html"
+      "fecha": "2026-12-20T16:45:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/liga-segunda-division/20261220/1004263626/tenerife-real-oviedo-directo-laliga-hypermotion-futbol-segunda-division.html"
+    },
+    {
+      "titular": "Celta de Vigo - Atlético de Madrid, en directo",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T16:40:11+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/laliga/20261220/1004263614/celta-vigo-atletico-madrid-directo-laliga-ea-sports-ext-pau.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 12,
+    "antiguedad_minima_min": 26,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 63,
         "error": null,
-        "antiguedad_min": 3024,
+        "antiguedad_min": 3377,
         "descartados_por_gancho": 7
       },
       {
@@ -99,9 +99,9 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 137,
+        "items": 134,
         "error": null,
-        "antiguedad_min": 12,
+        "antiguedad_min": 26,
         "descartados_por_gancho": 6
       },
       {
