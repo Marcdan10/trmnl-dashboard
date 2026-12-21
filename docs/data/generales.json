@@ -2,18 +2,18 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-21T03:56:09+02:00",
+  "generado": "2026-12-21T10:21:28+02:00",
   "titulares": [
     {
-      "titular": "Sánchez indultará a García Ortiz en el Consejo de Ministros de este lunes",
+      "titular": "Caixabank compra el negocio portugués de consumo de BNP Paribas por 620 millones",
       "medios": [
         "El País",
         "La Vanguardia",
         "ABC"
       ],
       "consenso": 3,
-      "fecha": "2026-12-21T03:38:51+02:00",
-      "enlace": "https://www.abc.es/espana/sanchez-indultara-garcia-ortiz-ultimo-consejo-ministros-20261221222702-nt.html"
+      "fecha": "2026-12-21T09:50:37+02:00",
+      "enlace": "https://www.abc.es/economia/caixabank-compra-cetelem-portugal-620-millones-20261221080837-nt.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -25,6 +25,24 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
+      "titular": "El Gobierno concederá por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T09:59:32+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html"
+    },
+    {
+      "titular": "El Consejo de Ministros indulta hoy al ex fiscal general del Estado",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-20T23:30:22+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html"
+    },
+    {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "medios": [
         "RTVE"
@@ -34,40 +52,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra el indulto al ex fiscal general",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T19:05:59+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html"
-    },
-    {
-      "titular": "El PP califica de “vergonzoso” el indulto al ex fiscal general del Estado Álvaro García Ortiz",
+      "titular": "PP y Vox apuran el plazo de negociación para un acuerdo en la Mesa del Congreso",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T00:34:43+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261220/11713505/pp-califica-vergonzoso-indulto-ex-fiscal-general-alvaro-garcia-ortiz.html"
+      "fecha": "2026-12-21T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261221/11713431/pp-vox-apuran-plazo-negociacion-mayoria-mesa-congreso.html"
     },
     {
-      "titular": "La Sareb empuja a casi cien familias de Huelva al desahucio tras vender las hipotecas a un fondo de inversión",
+      "titular": "Muere a los 92 años Frankie Valli, la inconfundible voz de los Four Seasons",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T03:34:25+02:00",
-      "enlace": "https://www.abc.es/espana/falsa-sareb-20261220022934-nt.html"
-    },
-    {
-      "titular": "El Gobierno niega falta de transparencia tras las críticas de PP y Vox",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T19:18:11+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261220/11713420/pp-vox-denuncian-falta-transparencia-gobierno-98-9-paginas-entregado-esta-internet.html"
+      "fecha": "2026-12-21T09:47:40+02:00",
+      "enlace": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html"
     }
   ],
   "salud": {
@@ -76,7 +76,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 17,
+    "antiguedad_minima_min": 6,
     "detalle": [
       {
         "medio": "RTVE",
@@ -84,7 +84,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2383371,
+        "antiguedad_min": 2383756,
         "descartados_por_gancho": 0
       },
       {
@@ -99,28 +99,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 135,
+        "items": 140,
         "error": null,
-        "antiguedad_min": 218,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 6,
+        "descartados_por_gancho": 9
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 130,
+        "items": 118,
         "error": null,
-        "antiguedad_min": 146,
-        "descartados_por_gancho": 19
+        "antiguedad_min": 44,
+        "descartados_por_gancho": 18
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 24,
+        "items": 25,
         "error": null,
-        "antiguedad_min": 17,
-        "descartados_por_gancho": 1
+        "antiguedad_min": 30,
+        "descartados_por_gancho": 0
       }
     ]
   }
