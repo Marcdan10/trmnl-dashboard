@@ -2,16 +2,16 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "portadas",
-  "generado": "2026-12-21T00:59:53+02:00",
+  "generado": "2026-12-21T03:56:15+02:00",
   "titulares": [
     {
-      "titular": "0-3: El Real Madrid acaba 2026 ganando en Riazor",
+      "titular": "Mourinho denuncia una \"mano negra\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T23:58:37+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265437/real-madrid-acaba-2026-ganando-riazor.html"
+      "fecha": "2026-12-21T00:33:18+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265446/mourinho-denuncia-mano-negra.html"
     },
     {
       "titular": "El piloto Joey Mawson es condenado por agresión sexual a una enfermera que cuidaba a Schumacher",
@@ -23,13 +23,13 @@
       "enlace": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html"
     },
     {
-      "titular": "Así queda la clasificación tras el triunfo del Real Madrid",
+      "titular": "El 1X1 del Real Madrid ante el Deportivo",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T00:12:57+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265440/asi-queda-clasificacion-triunfo-real-madrid-riazor.html"
+      "fecha": "2026-12-21T00:27:14+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265364/1x1-real-madrid-deportivo.html"
     },
     {
       "titular": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
@@ -41,13 +41,13 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html"
     },
     {
-      "titular": "El 1X1 del Real Madrid ante el Deportivo",
+      "titular": "Contracrónica: Regalos de cumpleaños",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T00:27:14+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265364/1x1-real-madrid-deportivo.html"
+      "fecha": "2026-12-20T23:53:58+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265434/regalos-cumpleanos.html"
     },
     {
       "titular": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
@@ -59,13 +59,13 @@
       "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html"
     },
     {
-      "titular": "92-91: Ni Punter rescata al Barça de la crisis",
+      "titular": "0-3: El Real Madrid acaba 2026 ganando en Riazor",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-20T20:36:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261220/1004265343/92-91-punter-rescata-barca-crisis.html"
+      "fecha": "2026-12-20T23:58:37+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261220/1004265437/real-madrid-acaba-2026-ganando-riazor.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 32,
+    "antiguedad_minima_min": 159,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 63,
         "error": null,
-        "antiguedad_min": 3826,
+        "antiguedad_min": 4002,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 139,
+        "items": 140,
         "error": null,
-        "antiguedad_min": 32,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 159,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "Sport",
