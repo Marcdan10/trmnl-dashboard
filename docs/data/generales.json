@@ -1,19 +1,62 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "portadas",
-  "generado": "2026-12-21T10:21:28+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-21T20:03:03+02:00",
   "titulares": [
     {
-      "titular": "Caixabank compra el negocio portugués de consumo de BNP Paribas por 620 millones",
+      "titular": "Dos bebés mueren por hipotermia en Gaza, y ya son cinco en el último mes",
       "medios": [
-        "El País",
-        "La Vanguardia",
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T19:47:23+02:00",
+      "enlace": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html"
+    },
+    {
+      "titular": "Horario y dónde ver gratis en televisión y online el sorteo",
+      "medios": [
         "ABC"
       ],
-      "consenso": 3,
-      "fecha": "2026-12-21T09:50:37+02:00",
-      "enlace": "https://www.abc.es/economia/caixabank-compra-cetelem-portugal-620-millones-20261221080837-nt.html"
+      "consenso": 1,
+      "fecha": "2026-12-21T19:45:07+02:00",
+      "enlace": "https://www.abc.es/loteria-de-navidad/hora-empieza-sorteo-gordo-loteria-navidad-donde-ver-gratis-television-online-20261221152553-nt.html"
+    },
+    {
+      "titular": "Sanidad encarga a una empresa de juguetes eróticos un taller de salud sexual para familias",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T19:44:26+02:00",
+      "enlace": "https://www.abc.es/sociedad/sanidad-encarga-empresa-juguetes-eroticos-taller-salud-20261221182612-nt.html"
+    },
+    {
+      "titular": "Maragall, el alcalde que inventó Collserola",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T19:28:18+02:00",
+      "enlace": "https://www.lavanguardia.com/cultura/20261221/11714257/maragall-alcalde-invento-collserola.html"
+    },
+    {
+      "titular": "La deuda pública española en manos internacionales marca máximo histórico al alcanzar un 51%",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T19:27:37+02:00",
+      "enlace": "https://www.lavanguardia.com/economia/20261221/11714263/deuda-publica-espanola-manos-internacionales-marca-maximo-historico-alcanzar-51.html"
+    },
+    {
+      "titular": "La ONU busca una salida a su crisis con la guyanesa Catherine Pollard como líder interina durante dos meses",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T19:09:02+02:00",
+      "enlace": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -23,51 +66,6 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
-    },
-    {
-      "titular": "El Gobierno concederá por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T09:59:32+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html"
-    },
-    {
-      "titular": "El Consejo de Ministros indulta hoy al ex fiscal general del Estado",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-20T23:30:22+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261220/11713494/consejo-ministros-preve-indultar-ex-fiscal-general.html"
-    },
-    {
-      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
-      "medios": [
-        "RTVE"
-      ],
-      "consenso": 1,
-      "fecha": "2022-06-10T00:03:00+02:00",
-      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
-    },
-    {
-      "titular": "PP y Vox apuran el plazo de negociación para un acuerdo en la Mesa del Congreso",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T07:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261221/11713431/pp-vox-apuran-plazo-negociacion-mayoria-mesa-congreso.html"
-    },
-    {
-      "titular": "Muere a los 92 años Frankie Valli, la inconfundible voz de los Four Seasons",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T09:47:40+02:00",
-      "enlace": "https://www.abc.es/cultura/musica/muere-anos-frankie-valli-inconfundible-voz-four-20261221065248-nt.html"
     }
   ],
   "salud": {
@@ -76,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 6,
+    "antiguedad_minima_min": 15,
     "detalle": [
       {
         "medio": "RTVE",
@@ -84,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2383756,
+        "antiguedad_min": 2384338,
         "descartados_por_gancho": 0
       },
       {
@@ -92,26 +90,26 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 500",
+        "error": "HTTP 429",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 140,
+        "items": 148,
         "error": null,
-        "antiguedad_min": 6,
-        "descartados_por_gancho": 9
+        "antiguedad_min": 15,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 118,
+        "items": 129,
         "error": null,
-        "antiguedad_min": 44,
-        "descartados_por_gancho": 18
+        "antiguedad_min": 34,
+        "descartados_por_gancho": 17
       },
       {
         "medio": "ABC",
@@ -119,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 30,
+        "antiguedad_min": 17,
         "descartados_por_gancho": 0
       }
     ]
