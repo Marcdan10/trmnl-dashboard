@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-22T02:55:02+02:00",
+  "generado": "2026-12-22T09:14:15+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,31 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+      "titular": "Sorteo de Lotería de Navidad 2026, en directo | El Teatro Real abre sus puertas para los asistentes al sorteo",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T17:13:55+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html"
+      "fecha": "2026-12-22T09:00:01+02:00",
+      "enlace": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html"
     },
     {
-      "titular": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
+      "titular": "Lotería de Navidad: todo a punto para un sorteo del Gordo que repartirá 2.870 millones",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T14:38:50+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html"
+      "fecha": "2026-12-22T09:06:29+02:00",
+      "enlace": "https://www.lavanguardia.com/loterias/20261222/11713763/loteria-de-navidad-2026-sorteo-el-gordo-comprobar-decimos-numeros-ultima-hora-en-directo.html"
     },
     {
-      "titular": "Chema Madoz, gran retratista de ideas, saca a la luz su 'Manual de un distraído'",
+      "titular": "Todo listo en el Teatro Real: la Lotería estrena bolas por primera vez en 21 años",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-22T02:36:11+02:00",
-      "enlace": "https://www.abc.es/cultura/arte/chema-madoz-gran-retratista-ideas-saca-luz-20261222161226-nt.html"
+      "fecha": "2026-12-22T08:57:28+02:00",
+      "enlace": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-sorteo-horario-premios-dia-20261220085500-di.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
+      "titular": "¿Y si te toca el Gordo? Lo que hacen los premiados, según los datos",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T21:06:08+02:00",
-      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html"
+      "fecha": "2026-12-22T06:45:01+02:00",
+      "enlace": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/y-si-te-toca-el-gordo-lo-que-hacen-los-premiados-segun-los-datos.html"
     },
     {
-      "titular": "El Gobierno asume que el PP “genera ruido” con el traspaso para tapar sus negociaciones con Vox",
+      "titular": "A qué hora empieza el sorteo de la Lotería de Navidad 2026, cuánto dura y dónde verlo",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T15:15:42+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261221/11714072/gobierno-asume-pp-genera-ruido-traspaso-tapar-negociaciones-vox.html"
+      "fecha": "2026-12-22T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/loterias/20261222/11709234/que-hora-empieza-sorteo-loteria-navidad-2026-dura-donde-verlo.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 18,
+    "antiguedad_minima_min": 7,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2384750,
+        "antiguedad_min": 2385129,
         "descartados_por_gancho": 0
       },
       {
@@ -90,35 +90,35 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 500",
+        "error": "HTTP 429",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 151,
+        "items": 137,
         "error": null,
-        "antiguedad_min": 79,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 14,
+        "descartados_por_gancho": 8
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 129,
+        "items": 131,
         "error": null,
-        "antiguedad_min": 85,
+        "antiguedad_min": 7,
         "descartados_por_gancho": 12
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 24,
+        "items": 22,
         "error": null,
-        "antiguedad_min": 18,
-        "descartados_por_gancho": 1
+        "antiguedad_min": 16,
+        "descartados_por_gancho": 3
       }
     ]
   }
