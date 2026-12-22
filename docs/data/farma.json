@@ -1,26 +1,17 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-21T20:03:12+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-22T02:55:13+02:00",
   "titulares": [
     {
-      "titular": "El último paso hacia una pastilla que inhibe el crecimiento de un cáncer de pulmón",
+      "titular": "Emer Cooke se despide de la EMA tras seis años: “El éxito nos pertenece a todos”",
       "medios": [
-        "Redacción Médica"
+        "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T19:33:05+02:00",
-      "enlace": "https://www.redaccionmedica.com/innovacion/avances/20261221/el-ultimo-paso-hacia-una-pastilla-que-inhibe-el-crecimiento-de-un-cancer-pulmon/368964_0.html"
-    },
-    {
-      "titular": "El Sergas se reestructura para dar más peso a Primaria y Enfermería y eliminar un mando intermedio",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T19:27:01+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/galicia/20261221/el-sergas-se-reestructura-para-dar-mas-peso-primaria-enfermeria-eliminar-un-mando-intermedio/368978_0.html"
+      "fecha": "2026-12-21T18:32:07+02:00",
+      "enlace": "https://diariofarma.com/2026/12/21/emer-cooke-se-despide-de-la-ema-el-exito-nos-pertenece-a-todos-tras-seis-anos"
     },
     {
       "titular": "La Fundación Lilly aborda la relación entre ciencia y arte en un nuevo número de Revista de Occidente",
@@ -32,22 +23,13 @@
       "enlace": "https://elglobalfarma.com/industria/fundacion-lilly-ciencia-arte-revista-occidente/"
     },
     {
-      "titular": "Emer Cooke se despide de la EMA tras seis años: “El éxito nos pertenece a todos”",
+      "titular": "España afronta el cribado cardiovascular desde los 35 años sin programa común, personal suficiente ni historia clínica única",
       "medios": [
-        "Diariofarma"
+        "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T18:32:07+02:00",
-      "enlace": "https://diariofarma.com/2026/12/21/emer-cooke-se-despide-de-la-ema-el-exito-nos-pertenece-a-todos-tras-seis-anos"
-    },
-    {
-      "titular": "La AEMPS registra un 13% más de incidentes graves relacionados con productos sanitarios",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T18:16:58+02:00",
-      "enlace": "https://elglobalfarma.com/politica/aemps-incidentes-graves-productos-sanitarios/"
+      "fecha": "2026-12-21T19:04:04+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261221/espana-afronta-el-cribado-cardiovascular-desde-los-anos-sin-programa-comun-personal-suficiente-ni-historia-clinica-unica/368519_0.html"
     },
     {
       "titular": "La FDA propone usar métodos bayesianos para agilizar ensayos clínicos pediátricos",
@@ -59,13 +41,31 @@
       "enlace": "https://diariofarma.com/2026/12/21/la-fda-propone-usar-metodos-bayesianos-para-agilizar-ensayos-clinicos-pediatricos"
     },
     {
-      "titular": "Cataluña da un paso más para regular por ley la sanidad concertada",
+      "titular": "La AEMPS registra un 13% más de incidentes graves relacionados con productos sanitarios",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T18:16:58+02:00",
+      "enlace": "https://elglobalfarma.com/politica/aemps-incidentes-graves-productos-sanitarios/"
+    },
+    {
+      "titular": "Los 8 motivos por los que han 'desaparecido' medio millón de pacientes de las listas de espera",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-21T19:19:58+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261221/cataluna-da-un-paso-mas-para-regular-por-ley-la-sanidad-concertada/368986_0.html"
+      "fecha": "2026-12-21T06:00:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261221/los-motivos-por-los-que-han-desaparecido-medio-millon-de-pacientes-las-listas-espera/368250_0.html"
+    },
+    {
+      "titular": "Financiación, biotecnología y datos de salud, retos sanitarios de Europa para 2027",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T17:48:18+02:00",
+      "enlace": "https://diariofarma.com/2026/12/21/financiacion-biotecnologia-y-datos-de-salud-retos-sanitarios-de-europa-para-2027"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 30,
+    "antiguedad_minima_min": 442,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 91,
+        "antiguedad_min": 503,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 74,
+        "antiguedad_min": 486,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 30,
+        "antiguedad_min": 442,
         "descartados_por_gancho": 0
       },
       {

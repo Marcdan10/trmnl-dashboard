@@ -1,63 +1,9 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "ultimas",
-  "generado": "2026-12-21T20:03:03+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-22T02:55:02+02:00",
   "titulares": [
-    {
-      "titular": "Dos bebés mueren por hipotermia en Gaza, y ya son cinco en el último mes",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T19:47:23+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html"
-    },
-    {
-      "titular": "Horario y dónde ver gratis en televisión y online el sorteo",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T19:45:07+02:00",
-      "enlace": "https://www.abc.es/loteria-de-navidad/hora-empieza-sorteo-gordo-loteria-navidad-donde-ver-gratis-television-online-20261221152553-nt.html"
-    },
-    {
-      "titular": "Sanidad encarga a una empresa de juguetes eróticos un taller de salud sexual para familias",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T19:44:26+02:00",
-      "enlace": "https://www.abc.es/sociedad/sanidad-encarga-empresa-juguetes-eroticos-taller-salud-20261221182612-nt.html"
-    },
-    {
-      "titular": "Maragall, el alcalde que inventó Collserola",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T19:28:18+02:00",
-      "enlace": "https://www.lavanguardia.com/cultura/20261221/11714257/maragall-alcalde-invento-collserola.html"
-    },
-    {
-      "titular": "La deuda pública española en manos internacionales marca máximo histórico al alcanzar un 51%",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T19:27:37+02:00",
-      "enlace": "https://www.lavanguardia.com/economia/20261221/11714263/deuda-publica-espanola-manos-internacionales-marca-maximo-historico-alcanzar-51.html"
-    },
-    {
-      "titular": "La ONU busca una salida a su crisis con la guyanesa Catherine Pollard como líder interina durante dos meses",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-21T19:09:02+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html"
-    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -66,6 +12,60 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
+    },
+    {
+      "titular": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T17:13:55+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html"
+    },
+    {
+      "titular": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T14:38:50+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html"
+    },
+    {
+      "titular": "Chema Madoz, gran retratista de ideas, saca a la luz su 'Manual de un distraído'",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-22T02:36:11+02:00",
+      "enlace": "https://www.abc.es/cultura/arte/chema-madoz-gran-retratista-ideas-saca-luz-20261222161226-nt.html"
+    },
+    {
+      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+      "medios": [
+        "RTVE"
+      ],
+      "consenso": 1,
+      "fecha": "2022-06-10T00:03:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
+    },
+    {
+      "titular": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T21:06:08+02:00",
+      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html"
+    },
+    {
+      "titular": "El Gobierno asume que el PP “genera ruido” con el traspaso para tapar sus negociaciones con Vox",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-21T15:15:42+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261221/11714072/gobierno-asume-pp-genera-ruido-traspaso-tapar-negociaciones-vox.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 15,
+    "antiguedad_minima_min": 18,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2384338,
+        "antiguedad_min": 2384750,
         "descartados_por_gancho": 0
       },
       {
@@ -90,16 +90,16 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 429",
+        "error": "HTTP 500",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 148,
+        "items": 151,
         "error": null,
-        "antiguedad_min": 15,
+        "antiguedad_min": 79,
         "descartados_por_gancho": 5
       },
       {
@@ -108,17 +108,17 @@
         "ok": true,
         "items": 129,
         "error": null,
-        "antiguedad_min": 34,
-        "descartados_por_gancho": 17
+        "antiguedad_min": 85,
+        "descartados_por_gancho": 12
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 17,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 18,
+        "descartados_por_gancho": 1
       }
     ]
   }
