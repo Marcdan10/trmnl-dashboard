@@ -1,9 +1,64 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "portadas",
-  "generado": "2026-12-22T09:14:15+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-22T17:11:49+02:00",
   "titulares": [
+    {
+      "titular": "La ciencia según la IA: la máquina hace las preguntas y ofrece 100 millones para que científicos humanos las respondan",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-22T17:02:00+02:00",
+      "enlace": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html"
+    },
+    {
+      "titular": "Daniel Radcliffe descarta volver a interpretar a Harry Potter: “Simplemente, no tengo ganas”",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-22T16:58:18+02:00",
+      "enlace": "https://elpais.com/gente/2026-12-22/daniel-radcliffe-descarta-volver-a-interpretar-a-harry-potter-simplemente-no-tengo-ganas.html"
+    },
+    {
+      "titular": "Benavente vibra con el tercer premio: «Lo compré anoche»",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-22T16:55:01+02:00",
+      "enlace": "https://www.abc.es/espana/castilla-leon/compre-anoche-ventanilla-pedi-decimos-sueltos-20261222134430-nt.html"
+    },
+    {
+      "titular": "El 11076, el Gordo de la Lotería de Navidad, deja 800 millones de euros en Aranda de Duero",
+      "medios": [
+        "La Vanguardia",
+        "ABC"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-22T16:38:05+02:00",
+      "enlace": "https://www.lavanguardia.com/loterias/20261222/11714688/loteria-navidad-2026-el-gordo-comprobar-numeros-en-directo.html"
+    },
+    {
+      "titular": "Roger Español recurre la absolución de los policías acusados de lesionarlo el 1-O y pide repetir el juicio",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-22T16:36:47+02:00",
+      "enlace": "https://www.abc.es/espana/cataluna/roger-espanol-recurre-absolucion-policias-acusados-lesionarlo-20261222132331-nt.html"
+    },
+    {
+      "titular": "Las mejores máquinas de coser Singer de 2027: comparativa y guía para elegir modelo",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-22T16:31:43+02:00",
+      "enlace": "https://www.lavanguardia.com/comprar/hogar-cocina/20230228/8789183/mejores-maquinas-coser-singer-comparativa-guia-compra-mkt-nrt.html"
+    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -12,60 +67,6 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
-    },
-    {
-      "titular": "Sorteo de Lotería de Navidad 2026, en directo | El Teatro Real abre sus puertas para los asistentes al sorteo",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-22T09:00:01+02:00",
-      "enlace": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html"
-    },
-    {
-      "titular": "Lotería de Navidad: todo a punto para un sorteo del Gordo que repartirá 2.870 millones",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-22T09:06:29+02:00",
-      "enlace": "https://www.lavanguardia.com/loterias/20261222/11713763/loteria-de-navidad-2026-sorteo-el-gordo-comprobar-decimos-numeros-ultima-hora-en-directo.html"
-    },
-    {
-      "titular": "Todo listo en el Teatro Real: la Lotería estrena bolas por primera vez en 21 años",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-22T08:57:28+02:00",
-      "enlace": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-sorteo-horario-premios-dia-20261220085500-di.html"
-    },
-    {
-      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
-      "medios": [
-        "RTVE"
-      ],
-      "consenso": 1,
-      "fecha": "2022-06-10T00:03:00+02:00",
-      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
-    },
-    {
-      "titular": "¿Y si te toca el Gordo? Lo que hacen los premiados, según los datos",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-22T06:45:01+02:00",
-      "enlace": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/y-si-te-toca-el-gordo-lo-que-hacen-los-premiados-segun-los-datos.html"
-    },
-    {
-      "titular": "A qué hora empieza el sorteo de la Lotería de Navidad 2026, cuánto dura y dónde verlo",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-22T07:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/loterias/20261222/11709234/que-hora-empieza-sorteo-loteria-navidad-2026-dura-donde-verlo.html"
     }
   ],
   "salud": {
@@ -74,7 +75,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 7,
+    "antiguedad_minima_min": 9,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2385129,
+        "antiguedad_min": 2385606,
         "descartados_por_gancho": 0
       },
       {
@@ -90,35 +91,35 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 429",
+        "error": "HTTP 500",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 137,
+        "items": 148,
         "error": null,
-        "antiguedad_min": 14,
-        "descartados_por_gancho": 8
+        "antiguedad_min": 9,
+        "descartados_por_gancho": 3
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 131,
+        "items": 138,
         "error": null,
-        "antiguedad_min": 7,
+        "antiguedad_min": 33,
         "descartados_por_gancho": 12
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 22,
+        "items": 25,
         "error": null,
         "antiguedad_min": 16,
-        "descartados_por_gancho": 3
+        "descartados_por_gancho": 0
       }
     ]
   }

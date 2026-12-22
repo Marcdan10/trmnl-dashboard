@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-22T09:14:18+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-22T17:11:54+02:00",
   "titulares": [
     {
-      "titular": "Patri: \"El Barça es el club de mi vida\"",
+      "titular": "Cómo quitarle el frío a casa por 90 €: del calefactor al panel con wifi",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-22T08:00:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265774/patri-barca-club-mi-vida.html"
+      "fecha": "2026-12-22T16:52:42+02:00",
+      "enlace": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261222/1004265502/quitarle-frio-cuarto-llegas-noche-gastar-90-euros-calefactor-compacto-panel-wifi-mkt-alie.html"
+    },
+    {
+      "titular": "Clàudia Sabata, de campeona del mundo de carreras de montaña a dirigir una empresa familiar de 140 años",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-22T16:51:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/running/20261222/1004266025/claudia-sabata-campeona-mundo-carreras-montana-dirigir-empresa-familiar-140-anos-suerte-viva.html"
     },
     {
       "titular": "El piloto Joey Mawson es condenado por agresión sexual a una enfermera que cuidaba a Schumacher",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/motor/formula1/2026/12/18/piloto-joey-mawson-condenado-agresion-sexual-enfermera-cuidaba-michael-schumacher.html"
     },
     {
-      "titular": "El sorteo de la Lotería de Navidad 2026, en directo",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-22T06:35:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261222/1004264595/loteria-navidad-2026-directo-sorteo-gordo-hoy-premios-numeros-loteria-nacional.html"
-    },
-    {
       "titular": "Henry presume de físico con 49 años y revela sus entrenamientos: \"Una vez que superas el dolor...\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/18/thierry-henry-presume-fisico-49-anos-revela-entrenamientos-vez-superas-dolor.html"
     },
     {
-      "titular": "Un barco que se creía perdido desde 1880 apareció 150 años después intacto en el Lago Superior",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-18T08:02:36+02:00",
-      "enlace": "https://www.marca.com/tiramillas/sociedad/2026/12/18/barco-creia-perdido-1880-aparecio-150-anos-despues-intacto-lago-superior-grande-agua-dulce-mundo.html"
-    },
-    {
-      "titular": "Los regalos navideños de Flick, Raphinha y Fermín al staff",
+      "titular": "Polémica en Barcelona sobre la legalidad del tranvía de la Diagonal: el Ayuntamiento, 'obligado' a pronunciarse",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-22T06:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265845/regalos-navidenos-flick-raphinha-fermin-staff.html"
+      "fecha": "2026-12-22T16:17:38+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261222/1004266009/polemica-barcelona-sobre-legalidad-tranvia-diagonal-ayuntamiento-obligado-pronunciarse-lcl-dct.html"
     },
     {
-      "titular": "En 2010, la familia de Tamara ganó el Gordo de Navidad; 15 años después, sus inversiones no salieron bien",
+      "titular": "Un parón para recuperar efectivos, así está la enfermería del Atlético",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-18T08:02:33+02:00",
-      "enlace": "https://www.marca.com/loteria/loteria-navidad/2026/12/18/2010-familia-tamara-gano-gordo-navidad-15-anos-despues-inversiones-salieron-bien-gastamos-ano-mi-padre-tuvo-volver-obra.html"
+      "fecha": "2026-12-22T16:14:26+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261222/1004266017/paron-recuperar-efectivos-asi-enfermeria-atletico.html"
+    },
+    {
+      "titular": "El Betis, cuarto mejor equipo de LaLiga en 2026 por promedio de puntos",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-22T16:12:40+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/betis/20261222/1004266015/betis-cuarto-mejor-equipo-laliga-2026-promedio-puntos.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 48,
+    "antiguedad_minima_min": 19,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 63,
         "error": null,
-        "antiguedad_min": 5761,
+        "antiguedad_min": 6238,
         "descartados_por_gancho": 7
       },
       {
@@ -99,9 +99,9 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 128,
+        "items": 136,
         "error": null,
-        "antiguedad_min": 48,
+        "antiguedad_min": 19,
         "descartados_por_gancho": 4
       },
       {
