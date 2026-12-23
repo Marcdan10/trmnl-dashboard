@@ -2,17 +2,8 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-12-23T16:41:32+02:00",
+  "generado": "2026-12-23T22:22:32+02:00",
   "titulares": [
-    {
-      "titular": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo anuncia tras ser elegida presidenta del Congreso una “ambiciosa” reforma del reglamento de la Cámara",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T16:33:48+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html"
-    },
     {
       "titular": "Comprobar Lotería de Navidad 2026: consulta la lista con los números premiados",
       "medios": [
@@ -20,44 +11,53 @@
         "La Vanguardia"
       ],
       "consenso": 2,
-      "fecha": "2026-12-23T16:27:54+02:00",
+      "fecha": "2026-12-23T22:17:11+02:00",
       "enlace": "https://elpais.com/loteria-de-navidad/2026-12-22/comprobar-loteria-de-navidad-consulta-la-lista-de-numeros-premiados.html"
     },
     {
-      "titular": "Metro afronta un año revolucionario con la primera línea sin conductores y récord de viajeros",
+      "titular": "La Asamblea General de la ONU aprueba el nombramiento de Catherine Pollard como secretaria general interina",
       "medios": [
-        "ABC"
+        "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T16:21:21+02:00",
-      "enlace": "https://www.abc.es/espana/madrid/metro-afronta-ano-revolucionario-primera-linea-conductores-20261223151757-nt.html"
+      "fecha": "2026-12-23T22:16:02+02:00",
+      "enlace": "https://elpais.com/us/2026-12-23/la-asamblea-general-de-la-onu-aprueba-el-nombramiento-de-catherine-pollard-como-secretaria-general-interina.html"
     },
     {
-      "titular": "El juez Calama defenderá seguir al frente del caso Plus Ultra tras pedir Anticorrupción que se aparte",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T16:18:15+02:00",
-      "enlace": "https://www.abc.es/espana/juez-calama-defendera-seguir-frente-plus-ultra-20261223143051-nt.html"
-    },
-    {
-      "titular": "Rescatan a una persona tras un alud en la zona de Truchas de la estación de esquí de Astún",
+      "titular": "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T16:12:56+02:00",
-      "enlace": "https://www.lavanguardia.com/sucesos/20261223/11715842/rescatan-persona-alud-zona-truchas-estacion-esqui-astun.html"
+      "fecha": "2026-12-23T21:21:38+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html"
     },
     {
-      "titular": "Kanye West y Bianca Censori reúnen a su entorno en Beverly Hills para celebrar su boda tras cuatro años juntos",
+      "titular": "Un detenido y un herido por arma blanca a raíz de una pelea por un robo en el Port de Barcelona",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T16:04:59+02:00",
-      "enlace": "https://www.lavanguardia.com/gente/20261223/11715820/kanye-west-bianca-censori-reunen-entorno-beverly-hills-celebrar-boda-cuatro-anos.html"
+      "fecha": "2026-12-23T21:18:34+02:00",
+      "enlace": "https://www.lavanguardia.com/local/barcelona/20261223/11716054/detenido-herido-arma-blanca-raiz-pelea-robo-port-barcelona.html"
+    },
+    {
+      "titular": "La IA de Anthropic era la más segura, una auditoría demuestra que es más mentirosa y tramposa de lo que se creía",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-23T21:15:22+02:00",
+      "enlace": "https://www.abc.es/tecnologia/ia-anthropic-era-segura-estudio-demuestra-mentirosa-20261223134946-nt.html"
+    },
+    {
+      "titular": "Cómo planificar las comidas navideñas",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-23T21:12:37+02:00",
+      "enlace": "https://www.abc.es/recetasderechupete/menus-de-navidad-como-planificarse/23314/"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -75,7 +75,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 7,
+    "antiguedad_minima_min": 5,
     "detalle": [
       {
         "medio": "RTVE",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2387016,
+        "antiguedad_min": 2387357,
         "descartados_por_gancho": 0
       },
       {
@@ -98,28 +98,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 151,
+        "items": 152,
         "error": null,
-        "antiguedad_min": 7,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 5,
+        "descartados_por_gancho": 3
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 131,
+        "items": 136,
         "error": null,
-        "antiguedad_min": 28,
-        "descartados_por_gancho": 12
+        "antiguedad_min": 60,
+        "descartados_por_gancho": 14
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 20,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 67,
+        "descartados_por_gancho": 1
       }
     ]
   }
