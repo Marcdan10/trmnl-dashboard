@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-23T02:59:34+02:00",
+  "generado": "2026-12-23T08:58:23+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,32 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+      "titular": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
       "medios": [
-        "El País",
-        "La Vanguardia"
+        "El País"
       ],
-      "consenso": 2,
-      "fecha": "2026-12-22T17:46:01+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html"
+      "consenso": 1,
+      "fecha": "2026-12-23T06:40:00+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-23/espana-en-350-escanos-cuanto-se-parece-el-nuevo-congreso-al-pais-que-representa.html"
     },
     {
-      "titular": "Aranda del Duero reparte 802 millones del Gordo de Navidad",
+      "titular": "PP y Vox toman el control del poder legislativo con la constitución del Congreso y el Senado",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-22T21:48:06+02:00",
-      "enlace": "https://www.lavanguardia.com/local/castilla-leon/20261222/11715254/aranda-duero-reparte-802-millones-gordo-navidad.html"
+      "fecha": "2026-12-23T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261223/11715255/pp-vox-toman-control-legislativo-constitucion-congreso-senado.html"
     },
     {
-      "titular": "Trump recibe a Eisenkot y asegura que no hay «planes inmediatos» de atacar a Irán",
+      "titular": "Trucos para mantener la línea en Navidad sin decir que no a los turrones ni a los banquetes familiares",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T02:49:09+02:00",
-      "enlace": "https://www.abc.es/internacional/eisenkot-reune-trump-20261222205650-nt.html"
+      "fecha": "2026-12-23T08:31:36+02:00",
+      "enlace": "https://www.abc.es/bienestar/alimentacion/importa-haces-enero-diciembre-comes-dos-semanas-20261223012013-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,22 +50,24 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
+      "titular": "Muere la leyenda del cine Clint Eastwood a los 96 años",
       "medios": [
-        "El País"
+        "El País",
+        "La Vanguardia",
+        "ABC"
       ],
-      "consenso": 1,
-      "fecha": "2026-12-22T15:06:05+02:00",
-      "enlace": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html"
+      "consenso": 3,
+      "fecha": "2026-12-23T08:22:07+02:00",
+      "enlace": "https://www.abc.es/cultura/cine/muere-leyenda-cine-clint-eastwood-anos-20261223025748-nt.html"
     },
     {
-      "titular": "Pedro Barrios, el hombre que llevó el Gordo de Navidad a Aranda de Duero, es el padre de la futbolista internacional Claudia Barrios",
+      "titular": "La Aemet avisa de fuertes lluvias, nieblas y heladas frías en Nochebuena y Navidad",
       "medios": [
-        "La Vanguardia"
+        "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-22T14:16:54+02:00",
-      "enlace": "https://www.lavanguardia.com/loterias/20261222/11714918/pedro-barrios-hombre-llevo-gordo-navidad-aranda-duero-padre-futbolista-internacional-claudia-barrios.html"
+      "fecha": "2026-12-23T08:27:18+02:00",
+      "enlace": "https://www.abc.es/sociedad/aemet-avisa-cambio-tiempo-llega-espana-nochebuena-20261222053000-nt.html"
     }
   ],
   "salud": {
@@ -75,7 +76,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 10,
+    "antiguedad_minima_min": 19,
     "detalle": [
       {
         "medio": "RTVE",
@@ -83,7 +84,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2386194,
+        "antiguedad_min": 2386553,
         "descartados_por_gancho": 0
       },
       {
@@ -98,19 +99,19 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 151,
+        "items": 134,
         "error": null,
-        "antiguedad_min": 43,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 56,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 139,
+        "items": 125,
         "error": null,
-        "antiguedad_min": 60,
-        "descartados_por_gancho": 8
+        "antiguedad_min": 19,
+        "descartados_por_gancho": 10
       },
       {
         "medio": "ABC",
@@ -118,7 +119,7 @@
         "ok": true,
         "items": 24,
         "error": null,
-        "antiguedad_min": 10,
+        "antiguedad_min": 26,
         "descartados_por_gancho": 1
       }
     ]

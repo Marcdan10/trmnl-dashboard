@@ -2,7 +2,7 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "portadas",
-  "generado": "2026-12-23T02:59:40+02:00",
+  "generado": "2026-12-23T08:58:27+02:00",
   "titulares": [
     {
       "titular": "Los deseos de Laporta para 2027: \"Que esto siga con otra Liga y la Champions\"",
@@ -50,23 +50,23 @@
       "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261222/1004266162/asi-queda-clasificacion-euroliga-importante-victoria-barca-asvel.html"
     },
     {
-      "titular": "Oficial: El Barça cierra la renovación de Patri hasta 2029",
+      "titular": "Un descomunal Aday Mara vuelve por sus fueros pero con un desliz",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-22T19:39:33+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004266012/oficial-barca-cierra-renovacion-patri-2029.html"
+      "fecha": "2026-12-23T07:00:27+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/nba/20261223/1004266193/descomunal-aday-mara-vuelve-fueros-desliz.html"
     },
     {
-      "titular": "El gran temor de Monchi: \"Si se va el 30 de enero, será traumático... no, lo siguiente\"",
+      "titular": "Ya hay veredicto en el juicio por la muerte de Maradona",
       "medios": [
         "Marca",
         "Mundo Deportivo"
       ],
       "consenso": 2,
-      "fecha": "2026-12-22T15:14:43+02:00",
-      "enlace": "https://www.marca.com/futbol/espanyol/2026/12/22/gran-temor-monchi-30-enero-sera-traumatica-siguiente.html"
+      "fecha": "2026-12-22T17:37:06+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/20261222/1004266005/hay-veredicto-juicio-muerte-maradona.html"
     }
   ],
   "salud": {
@@ -76,7 +76,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 89,
+    "antiguedad_minima_min": 33,
     "detalle": [
       {
         "medio": "Marca",
@@ -84,7 +84,7 @@
         "ok": true,
         "items": 77,
         "error": null,
-        "antiguedad_min": 578,
+        "antiguedad_min": 936,
         "descartados_por_gancho": 5
       },
       {
@@ -100,10 +100,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 142,
+        "items": 133,
         "error": null,
-        "antiguedad_min": 89,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 33,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "Sport",
