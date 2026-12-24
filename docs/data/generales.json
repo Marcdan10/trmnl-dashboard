@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-24T02:36:15+02:00",
+  "generado": "2026-12-24T08:57:34+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,22 +14,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
+      "titular": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T16:58:43+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html"
+      "fecha": "2026-12-24T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html"
     },
     {
-      "titular": "Álvarez de Toledo reivindica el uso del español y promete reformar el reglamento del Congreso",
+      "titular": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T14:54:12+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261223/11715763/cayetana-alvarez-toledo-promete-regeneracion-reforma-reglamento-congreso.html"
+      "fecha": "2026-12-24T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261224/11716025/negociaciones-pp-vox-novedades-reyes-posible-investidura-semana-11-enero.html"
     },
     {
       "titular": "La silla vacía de Clint Eastwood",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Defender el plurilingüismo, defender España",
+      "titular": "El 75% de los países del mundo permite que se hable más de una lengua oficial en el Parlamento",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T22:54:45+02:00",
-      "enlace": "https://elpais.com/opinion/2026-12-23/defender-el-plurilinguismo-defender-espana.html"
+      "fecha": "2026-12-24T06:30:01+02:00",
+      "enlace": "https://elpais.com/internacional/2026-12-24/el-75-de-los-paises-en-mundo-permite-que-se-hable-mas-de-una-lengua-oficial-en-el-parlamento.html"
     },
     {
-      "titular": "Álvarez de Toledo se ciñe al TC y los diputados toman posesión en sus lenguas y con proclamas",
+      "titular": "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T16:02:21+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261223/11715834/alvarez-toledo-cine-tc-diputados-toman-posesion-lenguas-proclamas.html"
+      "fecha": "2026-12-23T21:21:38+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 19,
+    "antiguedad_minima_min": 10,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2387611,
+        "antiguedad_min": 2387992,
         "descartados_por_gancho": 0
       },
       {
@@ -90,26 +90,26 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 429",
+        "error": "HTTP 500",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 153,
+        "items": 137,
         "error": null,
-        "antiguedad_min": 133,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 10,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 137,
+        "items": 120,
         "error": null,
-        "antiguedad_min": 66,
-        "descartados_por_gancho": 12
+        "antiguedad_min": 57,
+        "descartados_por_gancho": 10
       },
       {
         "medio": "ABC",
@@ -117,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 19,
+        "antiguedad_min": 400,
         "descartados_por_gancho": 0
       }
     ]
