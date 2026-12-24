@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-24T08:57:37+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-24T16:40:10+02:00",
   "titulares": [
     {
-      "titular": "El Barça de Flick enamora: las claves del éxito",
+      "titular": "Respuesta de la ASOBAL tras el comunicado del CSD: \"Es especialmente preocupante\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T07:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266494/barca-flick-enamora-claves-exito.html"
+      "fecha": "2026-12-24T16:00:47+02:00",
+      "enlace": "https://www.mundodeportivo.com/balonmano/20261224/1004266652/respuesta-asobal-comunicado-csd-especialmente-preocupante.html"
+    },
+    {
+      "titular": "La selección femenina celebra la Navidad con la mirada puesta en el Mundial de Brasil",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T15:53:50+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/femenino/seleccion-espanola/20261224/1004266647/seleccion-femenina-celebra-navidad-mirada-puesta-mundial-brasil.html"
     },
     {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
     },
     {
-      "titular": "El Barça de Flick, con cifras de récords históricos",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T01:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266390/barca-flick-cifras-records-historicos.html"
-    },
-    {
       "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T12:38:34+02:00",
-      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
-    },
-    {
-      "titular": "Xavi Espart: la Navidad, la familia y el Barça desde antes de la cuna",
+      "titular": "Pesadilla antes de Navidad para el Espanyol: Roberto, acechado por la Premier League",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T08:00:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266292/xavi-espart-navidad-familia-barca-cuna.html"
+      "fecha": "2026-12-24T15:51:46+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261224/1004266642/pesadilla-navidad-espanyol-roberto-fernandez-acechado-premier-league.html"
     },
     {
-      "titular": "Nacho Palencia: \"Simeone es lo más grande que le ha pasado al Atlético de Madrid\"",
+      "titular": "HONOR rebaja los Magic 8 Lite, 600 Lite y 400: cambian en batería y más",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T12:26:48+02:00",
-      "enlace": "https://www.marca.com/radio/2026/12/23/nacho-palencia-simeone-grande-le-pasado-atletico-madr-video.html"
+      "fecha": "2026-12-24T15:50:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261224/1004266033/moviles-honor-oferta-llegan-7-500-mah-modelo-tambien-presta-bateria-otros-aparatos-mkt-alie.html"
+    },
+    {
+      "titular": "Marruecos hace oficial la salida de Jorge Vilda al frente del femenino",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T15:48:23+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/femenino/20261224/1004266644/marruecos-oficial-salida-jorge-vilda-frente-femenino.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 35,
+    "antiguedad_minima_min": 39,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 1188,
+        "antiguedad_min": 1651,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 135,
+        "items": 138,
         "error": null,
-        "antiguedad_min": 35,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 39,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",
