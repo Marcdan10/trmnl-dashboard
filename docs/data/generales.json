@@ -2,61 +2,61 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-12-24T16:40:07+02:00",
+  "generado": "2026-12-24T22:25:30+02:00",
   "titulares": [
     {
-      "titular": "Raphael, ‘Telepasión’... ¿Qué ver esta Nochebuena en televisión?",
+      "titular": "El mensaje de Navidad del Rey, en directo: Felipe VI insta a no olvidar “la dignidad de los inmigrantes y la protección de sus derechos” en un clima de convivencia que “nunca debe quebrarse”",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T16:30:34+02:00",
-      "enlace": "https://elpais.com/television/2026-12-24/que-ver-esta-nochebuena-en-television.html"
+      "fecha": "2026-12-24T22:17:43+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-24/el-mensaje-de-navidad-del-rey-felipe-vi.html"
     },
     {
-      "titular": "La Navidad alrededor del mundo, en imágenes",
+      "titular": "La España real en el mensaje de Navidad",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T22:12:43+02:00",
+      "enlace": "https://www.abc.es/opinion/editorial-espana-real-mensaje-navidad-20261224211243-nt.html"
+    },
+    {
+      "titular": "Cinco abrazos, cinco fotos: los funerales por los fallecidos en Adamuz y Urda marcan el final del mensaje",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T22:12:29+02:00",
+      "enlace": "https://www.abc.es/espana/casa-real/cinco-abrazos-cinco-fotos-zarzuela-funerales-fallecidos-20261224211229-nt.html"
+    },
+    {
+      "titular": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T16:26:38+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-24/la-navidad-alrededor-del-mundo-en-imagenes.html"
+      "fecha": "2026-12-24T22:10:19+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
     },
     {
-      "titular": "Retiran más de 70 productos por la presencia de semillas venenosas",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T15:11:44+02:00",
-      "enlace": "https://www.abc.es/sociedad/retiran-productos-presencia-semillas-venenosas-alimentos-afectados-20261224131100-nt.html"
-    },
-    {
-      "titular": "Comparativa de placas de inducción 2026: modelos para cocinas pequeñas, familias y ollas grandes",
+      "titular": "La Guardia Civil rescata a tres senderistas de Alicante en Canfranc",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T15:07:38+02:00",
-      "enlace": "https://www.lavanguardia.com/comprar/mas-valorados/20260520/11542054/mejores-placas-induccion-comparativa-mkt-eo.html"
+      "fecha": "2026-12-24T20:28:35+02:00",
+      "enlace": "https://www.lavanguardia.com/local/aragon/20261224/11716755/guardia-civil-rescata-tres-senderistas-alicante-canfranc.html"
     },
     {
-      "titular": "Comprueba el documento con todos los premios",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T14:42:39+02:00",
-      "enlace": "https://www.abc.es/loteria-de-navidad/comprobar-loteria-navidad-2026-consulta-numeros-premiados-20261224050000-nt.html"
-    },
-    {
-      "titular": "La emotiva despedida de Alison Eastwood a su padre, Clint Eastwood, horas después de su muerte: “Te querré siempre, papá”",
+      "titular": "Rosalía cede sus zapatillas de ballet de la gira 'Lux' a una subasta benéfica",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T14:17:25+02:00",
-      "enlace": "https://www.lavanguardia.com/gente/20261224/11716579/emotiva-despedida-alison-eastwood-padre-clint-eastwood-horas-muerte-te-querre-siempre-papa.html"
+      "fecha": "2026-12-24T18:48:35+02:00",
+      "enlace": "https://www.lavanguardia.com/gente/20261224/11716741/rosalia-cede-zapatillas-ballet-gira-lux-subasta-benefica.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 9,
+    "antiguedad_minima_min": 7,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2388455,
+        "antiguedad_min": 2388800,
         "descartados_por_gancho": 0
       },
       {
@@ -97,18 +97,18 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 141,
+        "items": 140,
         "error": null,
-        "antiguedad_min": 9,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 7,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 124,
+        "items": 122,
         "error": null,
-        "antiguedad_min": 92,
+        "antiguedad_min": 116,
         "descartados_por_gancho": 14
       },
       {
@@ -117,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 88,
+        "antiguedad_min": 12,
         "descartados_por_gancho": 0
       }
     ]
