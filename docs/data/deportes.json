@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-23T22:22:37+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-24T02:36:20+02:00",
   "titulares": [
     {
-      "titular": "España prohíbe a las empresas despedir a sus trabajadores por motivos económicos hasta el 31 de enero",
+      "titular": "El Barça de Flick, con cifras de récords históricos",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T21:44:23+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261223/1004266460/vigor-espana-cambia-normas-partir-23-diciembre-2026-prohibe-empresas-despedir-trabajadores-motivos-economicos-31-enero-2027-dct.html"
-    },
-    {
-      "titular": "La charla entre Patri y Rodri, los dos cerebros del Barça",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T21:02:36+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266405/charla-dos-cerebros-barca-patri-rodri.html"
+      "fecha": "2026-12-24T01:30:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266390/barca-flick-cifras-records-historicos.html"
     },
     {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
     },
     {
+      "titular": "Hay caso Mastantuono: el Real Madrid podría romper su cesión a la Fiorentina",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-23T23:53:13+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fichajes/20261223/1004266481/mastantuono.html"
+    },
+    {
       "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "106-98: El Asisa Joventut cae ante el colista en un duelo intranscendente",
+      "titular": "El 'recado' de Luis Enrique a Mourinho por las críticas arbitrales",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T20:57:46+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/basketball-champions-league/20261223/1004266455/106-98-asisa-joventut-cae-colista-duelo-intranscendente.html"
+      "fecha": "2026-12-23T15:32:44+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261223/1004266363/recado-luis-enrique-mourinho-criticas-arbitrales.html"
     },
     {
-      "titular": "Estrella Roja - Baskonia, en directo",
+      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T20:51:23+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261223/1004266136/estrella-roja-baskonia-directo-euroliga-baloncesto.html"
+      "fecha": "2026-12-23T12:38:34+02:00",
+      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
     },
     {
-      "titular": "Uno de los dúos españoles más famosos de los 90 y 2000, en guerra: se anuncian medidas legales",
+      "titular": "Luis Enrique elogia al Barça de Flick pero 'se pide' al Madrid: \"Me gustaría jugar contra Mourinho\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T20:48:05+02:00",
-      "enlace": "https://www.mundodeportivo.com/elotromundo/gente/20261223/1004266452/duos-espanoles-mas-famosos-90-2000-guerra-anuncian-medidas-legales-dct.html"
+      "fecha": "2026-12-23T14:34:44+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261223/1004266336/luis-enrique-me-gustaria-enfrentarme-madrid-mourinho.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 38,
+    "antiguedad_minima_min": 66,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 553,
+        "antiguedad_min": 807,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 136,
+        "items": 135,
         "error": null,
-        "antiguedad_min": 38,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 66,
+        "descartados_por_gancho": 4
       },
       {
         "medio": "Sport",

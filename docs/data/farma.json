@@ -1,27 +1,9 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-23T22:23:02+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-24T02:36:27+02:00",
   "titulares": [
-    {
-      "titular": "Comité de crisis y delegado de protección de datos frente a los ciberataques en sanidad: \"Nadie contaba con este ritmo de hackeo\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T20:07:51+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/derecho-sanitario/20261223/comite-de-crisis-delegado-proteccion-datos-frente-los-ciberataques-en-sanidad-nadie-contaba-con-este-ritmo-hackeo/369165_0.html"
-    },
-    {
-      "titular": "Las comunidades afrontan la Navidad con un aumento de la incidencia de gripe y entre recomendaciones de mascarilla",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T19:21:30+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/20261223/las-comunidades-afrontan-la-navidad-con-un-aumento-de-incidencia-gripe-entre-recomendaciones-mascarilla/369220_0.html"
-    },
     {
       "titular": "Las claves de la primera gran reforma de la regulación de ensayos clínicos de la FDA en casi 40 años",
       "medios": [
@@ -33,6 +15,24 @@
       "enlace": "https://elglobalfarma.com/industria/claves-gran-reforma-regulacion-ensayos-clinicos-fda-40-anos/"
     },
     {
+      "titular": "Una luz verde encendida en Nochebuena: las farmacias cuidan de todos el 24 de diciembre",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-23T19:09:09+02:00",
+      "enlace": "https://diariofarma.com/2026/12/23/una-luz-verde-encendida-en-nochebuena-las-farmacias-cuidan-de-todos-el-24-de-diciembre"
+    },
+    {
+      "titular": "Comité de crisis y delegado de protección de datos frente a los ciberataques en sanidad: \"Nadie contaba con este ritmo de hackeo\"",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-23T20:07:51+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/derecho-sanitario/20261223/comite-de-crisis-delegado-proteccion-datos-frente-los-ciberataques-en-sanidad-nadie-contaba-con-este-ritmo-hackeo/369165_0.html"
+    },
+    {
       "titular": "La AESGP pide simplificar la normativa europea de productos sanitarios en las negociaciones para reformar el MDR",
       "medios": [
         "El Global"
@@ -42,13 +42,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-simplificar-normativa-europea-productos-sanitarios-negociaciones-mdr/"
     },
     {
-      "titular": "Una luz verde encendida en Nochebuena: las farmacias cuidan de todos el 24 de diciembre",
+      "titular": "La obligación de la XVI legislatura es reformar un sistema sanitario de otra época",
       "medios": [
-        "Diariofarma"
+        "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T19:09:09+02:00",
-      "enlace": "https://diariofarma.com/2026/12/23/una-luz-verde-encendida-en-nochebuena-las-farmacias-cuidan-de-todos-el-24-de-diciembre"
+      "fecha": "2026-12-23T06:03:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/opinion/20261223/la-obligacion-de-la-xvi-legislatura-es-reformar-un-sistema-sanitario-otra-epoca/369084_14.html"
     },
     {
       "titular": "Convenio de farmacia: la hoja de ruta tras la firma",
@@ -60,13 +60,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-hoja-ruta-firma/"
     },
     {
-      "titular": "El 58% de los 'desaparecidos' de la lista de espera quirúrgica catalana renuncia a operarse o acepta un aplazamiento",
+      "titular": "Los primeros datos del ‘Gripometro’ sitúan la vacunación frente a la gripe lejos del objetivo OMS",
       "medios": [
-        "Redacción Médica"
+        "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T18:58:57+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261223/el-de-los-desaparecidos-la-lista-espera-quirurgica-catalana-renuncia-operarse-acepta-un-aplazamiento/369182_0.html"
+      "fecha": "2026-12-23T18:43:55+02:00",
+      "enlace": "https://diariofarma.com/2026/12/23/los-primeros-datos-del-gripometro-situan-la-vacunacion-frente-a-la-gripe-lejos-del-objetivo-oms"
     }
   ],
   "salud": {
@@ -78,7 +78,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 134,
+    "antiguedad_minima_min": 388,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -86,7 +86,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 193,
+        "antiguedad_min": 447,
         "descartados_por_gancho": 0
       },
       {
@@ -95,7 +95,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 181,
+        "antiguedad_min": 435,
         "descartados_por_gancho": 0
       },
       {
@@ -104,7 +104,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 134,
+        "antiguedad_min": 388,
         "descartados_por_gancho": 0
       },
       {
