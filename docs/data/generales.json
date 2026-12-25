@@ -1,9 +1,63 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "portadas",
-  "generado": "2026-12-25T08:49:31+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-25T16:28:01+02:00",
   "titulares": [
+    {
+      "titular": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T15:45:59+02:00",
+      "enlace": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html"
+    },
+    {
+      "titular": "León XIV alerta en la Urbi et Orbi: «La humanidad ha perdido el rumbo»",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T15:32:25+02:00",
+      "enlace": "https://www.abc.es/sociedad/leon-xiv-alerta-urbi-orbi-humanidad-perdido-20261225123107-nt.html"
+    },
+    {
+      "titular": "Muere un piragüista de 56 años en aguas de Mutriku",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T15:32:03+02:00",
+      "enlace": "https://www.lavanguardia.com/sucesos/20261225/11717006/muere-piragueista-56-anos-aguas-mutriku.html"
+    },
+    {
+      "titular": "Carne de caza española, manjar en Europa, pero desconocida en el país",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T15:28:02+02:00",
+      "enlace": "https://www.abc.es/espana/extremadura/carne-caza-espanola-manjar-europa-desconocida-pais-20261225014003-nt.html"
+    },
+    {
+      "titular": "Navidad en Sandringham: la comitiva más corta en un año muy largo para la familia real británica",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T15:10:24+02:00",
+      "enlace": "https://elpais.com/gente/2026-12-25/navidad-en-sandringham-la-comitiva-mas-corta-en-un-ano-muy-largo-para-la-familia-real-britanica.html"
+    },
+    {
+      "titular": "De Laura Escanes a Elsa Pataky, así han celebrado los famosos su Navidad más íntima",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T15:03:57+02:00",
+      "enlace": "https://www.lavanguardia.com/gente/20261225/11717000/laura-escanes-elsa-pataky-asi-han-celebrado-famosos-navidad-mas-intima.html"
+    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -12,61 +66,6 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
-    },
-    {
-      "titular": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T22:10:19+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
-    },
-    {
-      "titular": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T22:10:15+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html"
-    },
-    {
-      "titular": "Cinco abrazos, cinco fotos: los funerales por Adamuz y Urda marcan el final del mensaje",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T08:28:23+02:00",
-      "enlace": "https://www.abc.es/espana/casa-real/cinco-abrazos-cinco-fotos-zarzuela-funerales-fallecidos-20261224211229-nt.html"
-    },
-    {
-      "titular": "Lea aquí el discurso íntegro de Navidad de Felipe VI",
-      "medios": [
-        "El País",
-        "La Vanguardia"
-      ],
-      "consenso": 2,
-      "fecha": "2026-12-24T22:15:30+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html"
-    },
-    {
-      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
-      "medios": [
-        "RTVE"
-      ],
-      "consenso": 1,
-      "fecha": "2022-06-10T00:03:00+02:00",
-      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
-    },
-    {
-      "titular": "Los Reyes, junto a los españoles en un año de tragedias y crisis",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T22:11:16+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261224/11716743/reyes-espanoles-ano-tragedias-crisis.html"
     }
   ],
   "salud": {
@@ -75,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 21,
+    "antiguedad_minima_min": 42,
     "detalle": [
       {
         "medio": "RTVE",
@@ -83,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2389424,
+        "antiguedad_min": 2389882,
         "descartados_por_gancho": 0
       },
       {
@@ -100,26 +99,26 @@
         "ok": true,
         "items": 126,
         "error": null,
-        "antiguedad_min": 29,
+        "antiguedad_min": 42,
         "descartados_por_gancho": 9
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 115,
+        "items": 116,
         "error": null,
-        "antiguedad_min": 109,
-        "descartados_por_gancho": 15
+        "antiguedad_min": 55,
+        "descartados_por_gancho": 13
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 22,
         "error": null,
-        "antiguedad_min": 21,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 55,
+        "descartados_por_gancho": 3
       }
     ]
   }

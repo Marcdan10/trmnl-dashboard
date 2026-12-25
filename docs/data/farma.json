@@ -1,18 +1,35 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "portadas",
-  "generado": "2026-12-25T08:49:58+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-25T16:28:31+02:00",
   "titulares": [
     {
-      "titular": "Las claves de la primera gran reforma de la regulación de ensayos clínicos de la FDA en casi 40 años",
+      "titular": "De la revolución antiobesidad al futuro del modelo Muface: el viaje de las empresas sanitarias en 2026",
       "medios": [
-        "Diariofarma",
-        "El Global"
+        "Redacción Médica"
       ],
-      "consenso": 2,
-      "fecha": "2026-12-23T19:21:06+02:00",
-      "enlace": "https://elglobalfarma.com/industria/claves-gran-reforma-regulacion-ensayos-clinicos-fda-40-anos/"
+      "consenso": 1,
+      "fecha": "2026-12-25T15:04:55+02:00",
+      "enlace": "https://www.redaccionmedica.com/empresas/20261225/de-la-revolucion-antiobesidad-al-futuro-del-modelo-muface-el-viaje-de-las-empresas-sanitarias-en/368907_0.html"
+    },
+    {
+      "titular": "La OMS pide encarecidamente a los países que compartan los datos del coronavirus MERS tras notificar China tres casos",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T14:55:12+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/internacional/20261225/la-oms-pide-encarecidamente-los-paises-que-compartan-datos-del-coronavirus-mers-tras-notificar-china-tres-casos/369244_0.html"
+    },
+    {
+      "titular": "Baleares conecta atención primaria y farmacias comunitarias para vigilar la medicación",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T13:28:00+02:00",
+      "enlace": "https://diariofarma.com/2026/12/25/baleares-conecta-atencion-primaria-y-farmacias-comunitarias-para-vigilar-la-medicacion"
     },
     {
       "titular": "Andalucía y el Algarve presentan el balance de Numaplus en farmacias comunitarias",
@@ -24,15 +41,6 @@
       "enlace": "https://diariofarma.com/2026/12/24/andalucia-y-el-algarve-presentan-el-balance-de-numaplus-en-farmacias-comunitarias"
     },
     {
-      "titular": "El último empujón al MIR en Navidad: una \"inversión\" de tiempo donde pesa más lo psicológico que lo académico",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/formacion/mir/20261225/el-ultimo-empujon-al-mir-en-navidad-una-inversion-de-tiempo-donde-pesa-mas-lo-psicologico-que-academico/368602_0.html"
-    },
-    {
       "titular": "La AESGP pide simplificar la normativa europea de productos sanitarios en las negociaciones para reformar el MDR",
       "medios": [
         "El Global"
@@ -40,15 +48,6 @@
       "consenso": 1,
       "fecha": "2026-12-23T19:12:53+02:00",
       "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-simplificar-normativa-europea-productos-sanitarios-negociaciones-mdr/"
-    },
-    {
-      "titular": "De la \"dosificación\" a la importancia de la rutina: manual de adaptación para pacientes con migraña en Navidad",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261225/de-la-dosificacion-importancia-de-rutina-manual-adaptacion-para-pacientes-con-migrana-en-navidad/369060_0.html"
     },
     {
       "titular": "Convenio de farmacia: la hoja de ruta tras la firma",
@@ -60,13 +59,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-hoja-ruta-firma/"
     },
     {
-      "titular": "Una luz verde encendida en Nochebuena: las farmacias cuidan de todos el 24 de diciembre",
+      "titular": "La compra de mascotas en países endémicos y la vacunación 'flexible' abren la puerta a la rabia en España",
       "medios": [
-        "Diariofarma"
+        "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T19:09:09+02:00",
-      "enlace": "https://diariofarma.com/2026/12/23/una-luz-verde-encendida-en-nochebuena-las-farmacias-cuidan-de-todos-el-24-de-diciembre"
+      "fecha": "2026-12-25T13:50:56+02:00",
+      "enlace": "https://www.redaccionmedica.com/salud-animal/20261225/la-compra-de-mascotas-en-paises-endemicos-la-vacunacion-flexible-abren-puerta-rabia-espana/369134_0.html"
     }
   ],
   "salud": {
@@ -78,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 161,
+    "antiguedad_minima_min": 83,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -86,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 1247,
+        "antiguedad_min": 180,
         "descartados_por_gancho": 0
       },
       {
@@ -95,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 2248,
+        "antiguedad_min": 2707,
         "descartados_por_gancho": 0
       },
       {
@@ -104,7 +103,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 161,
+        "antiguedad_min": 83,
         "descartados_por_gancho": 0
       },
       {
@@ -120,7 +119,7 @@
         "url": "https://www.aemps.gob.es/rss/notas-informativas.xml",
         "ok": false,
         "items": 0,
-        "error": "TimeoutError: The read operation timed out",
+        "error": "HTTP 404",
         "antiguedad_min": null
       },
       {

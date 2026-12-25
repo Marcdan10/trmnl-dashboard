@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-25T08:49:34+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-25T16:28:12+02:00",
   "titulares": [
     {
-      "titular": "Raphinha: \"Yo también sueño con la Champions y con ganarlo todo\"",
+      "titular": "7.000 mAh con 144 Hz, zoom Leica 5x o plegable: qué Xiaomi elegir",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T20:23:09+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266653/raphinha-sueno-champions.html"
+      "fecha": "2026-12-25T14:50:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261225/1004266029/moviles-xiaomi-camara-leica-van-552-641-euros-diferencia-zoom-bateria-bolsillo-mkt-alie.html"
+    },
+    {
+      "titular": "Barcelona, lista para la llegada de las lluvias a partir de esta fecha",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T14:41:22+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261225/1004266775/meteorologos-coinciden-barcelona-preparada-llegada-lluvias-partir-fecha-dct.html"
     },
     {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
     },
     {
-      "titular": "Hansi Flick cierra un gran 2026 nominado a mejor entrenador del mes",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T15:22:48+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266626/hansi-flick-cierra-gran-2026-nominado-mejor-entrenador-mes.html"
-    },
-    {
       "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "Entrañable mensaje navideño de Hansi Flick a todos los barcelonistas",
+      "titular": "Morbo máximo: el Superordenador de Opta augura un Clásico en la final de Champions",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T12:39:24+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266574/entranable-mensaje-navideno-hansi-flick-todos-barcelonistas.html"
+      "fecha": "2026-12-25T14:40:42+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266779/morbo-maximo-superordenador-opta-augura-clasico-final-champions.html"
     },
     {
-      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T12:38:34+02:00",
-      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
-    },
-    {
-      "titular": "Raphinha felicita la Navidad a los lectores de Mundo Deportivo",
+      "titular": "Laura Rodríguez y Guillem Pujol se vuelven a coronar en la Copa Nadal 2027",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-25T01:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266549/raphinha-felicita-fiestas-navidad-lectores-mundo-deportivo.html"
+      "fecha": "2026-12-25T14:31:28+02:00",
+      "enlace": "https://www.mundodeportivo.com/natacion/20261225/1004266777/laura-rodriguez-guillem-pujol-vuelven-coronar-copa-nadal-2027.html"
+    },
+    {
+      "titular": "Sergio Ruiz, sargento de artillería: \"Siempre va a haber gente joven que entra con ganas y con espíritu\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T14:25:53+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261225/1004266776/sergio-ruiz-sargento-artilleria-siempre-haber-gente-joven-entra-ganas-espiritu-expt-dml-dct.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 49,
+    "antiguedad_minima_min": 98,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 2620,
+        "antiguedad_min": 3079,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 133,
+        "items": 132,
         "error": null,
-        "antiguedad_min": 49,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 98,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "Sport",
