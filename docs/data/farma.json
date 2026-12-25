@@ -2,25 +2,25 @@
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
   "modo": "ultimas",
-  "generado": "2026-12-25T16:28:31+02:00",
+  "generado": "2026-12-25T22:01:10+02:00",
   "titulares": [
     {
-      "titular": "De la revolución antiobesidad al futuro del modelo Muface: el viaje de las empresas sanitarias en 2026",
+      "titular": "El futuro de las residencias de mayores ante el reto demográfico: de atajar la precariedad a un modelo abierto y especializado",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-25T15:04:55+02:00",
-      "enlace": "https://www.redaccionmedica.com/empresas/20261225/de-la-revolucion-antiobesidad-al-futuro-del-modelo-muface-el-viaje-de-las-empresas-sanitarias-en/368907_0.html"
+      "fecha": "2026-12-25T19:06:23+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261225/el-futuro-de-las-residencias-mayores-ante-el-reto-demografico-atajar-la-precariedad-un-modelo-abierto-especializado/369027_0.html"
     },
     {
-      "titular": "La OMS pide encarecidamente a los países que compartan los datos del coronavirus MERS tras notificar China tres casos",
+      "titular": "Sanidad amplía la alerta por pimienta contaminada a otra marca de aceite picante",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-25T14:55:12+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/internacional/20261225/la-oms-pide-encarecidamente-los-paises-que-compartan-datos-del-coronavirus-mers-tras-notificar-china-tres-casos/369244_0.html"
+      "fecha": "2026-12-25T18:02:22+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261225/sanidad-amplia-la-alerta-por-pimienta-contaminada-otra-marca-de-aceite-picante/369245_0.html"
     },
     {
       "titular": "Baleares conecta atención primaria y farmacias comunitarias para vigilar la medicación",
@@ -41,43 +41,44 @@
       "enlace": "https://diariofarma.com/2026/12/24/andalucia-y-el-algarve-presentan-el-balance-de-numaplus-en-farmacias-comunitarias"
     },
     {
-      "titular": "La AESGP pide simplificar la normativa europea de productos sanitarios en las negociaciones para reformar el MDR",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T19:12:53+02:00",
-      "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-simplificar-normativa-europea-productos-sanitarios-negociaciones-mdr/"
-    },
-    {
-      "titular": "Convenio de farmacia: la hoja de ruta tras la firma",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T17:53:11+02:00",
-      "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-hoja-ruta-firma/"
-    },
-    {
-      "titular": "La compra de mascotas en países endémicos y la vacunación 'flexible' abren la puerta a la rabia en España",
+      "titular": "¿Vas a hacer el examen MIR 2027? Estas son las especialidades que más cobran en la sanidad pública y privada",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-25T13:50:56+02:00",
-      "enlace": "https://www.redaccionmedica.com/salud-animal/20261225/la-compra-de-mascotas-en-paises-endemicos-la-vacunacion-flexible-abren-puerta-rabia-espana/369134_0.html"
+      "fecha": "2026-12-25T17:00:19+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/medicina/20261225/vas-hacer-el-examen-mir-estas-son-las-especialidades-que-mas-cobran-en-la-sanidad-publica-privada/368841_0.html"
+    },
+    {
+      "titular": "De la revolución antiobesidad al futuro del modelo Muface: el viaje de las empresas sanitarias en 2026",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T15:04:55+02:00",
+      "enlace": "https://www.redaccionmedica.com/empresas/20261225/de-la-revolucion-antiobesidad-al-futuro-del-modelo-muface-el-viaje-de-las-empresas-sanitarias-en/368907_0.html"
+    },
+    {
+      "titular": "La OMS pide encarecidamente a los países que compartan los datos del coronavirus MERS tras notificar China tres casos",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-25T14:55:12+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/internacional/20261225/la-oms-pide-encarecidamente-los-paises-que-compartan-datos-del-coronavirus-mers-tras-notificar-china-tres-casos/369244_0.html"
     }
   ],
   "salud": {
     "feeds_totales": 7,
-    "feeds_ok": 3,
+    "feeds_ok": 2,
     "feeds_caidos": [
+      "El Global",
       "PMFarma",
       "AEMPS",
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 83,
+    "antiguedad_minima_min": 174,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,17 +86,16 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 180,
+        "antiguedad_min": 512,
         "descartados_por_gancho": 0
       },
       {
         "medio": "El Global",
         "url": "https://elglobal.es/feed/",
-        "ok": true,
-        "items": 10,
-        "error": null,
-        "antiguedad_min": 2707,
-        "descartados_por_gancho": 0
+        "ok": false,
+        "items": 0,
+        "error": "URLError: <urlopen error timed out>",
+        "antiguedad_min": null
       },
       {
         "medio": "Redacción Médica",
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 83,
+        "antiguedad_min": 174,
         "descartados_por_gancho": 0
       },
       {
