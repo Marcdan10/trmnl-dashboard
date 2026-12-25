@@ -2,7 +2,7 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "portadas",
-  "generado": "2026-12-25T02:29:41+02:00",
+  "generado": "2026-12-25T08:49:34+02:00",
   "titulares": [
     {
       "titular": "Raphinha: \"Yo también sueño con la Champions y con ganarlo todo\"",
@@ -59,13 +59,13 @@
       "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
     },
     {
-      "titular": "El Barça de Flick enamora: las claves del éxito",
+      "titular": "Raphinha felicita la Navidad a los lectores de Mundo Deportivo",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T07:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266494/barca-flick-enamora-claves-exito.html"
+      "fecha": "2026-12-25T01:30:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266549/raphinha-felicita-fiestas-navidad-lectores-mundo-deportivo.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 366,
+    "antiguedad_minima_min": 49,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 2241,
+        "antiguedad_min": 2620,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 137,
+        "items": 133,
         "error": null,
-        "antiguedad_min": 366,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 49,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",

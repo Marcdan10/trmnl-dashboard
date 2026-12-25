@@ -2,7 +2,7 @@
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
   "modo": "portadas",
-  "generado": "2026-12-25T02:29:47+02:00",
+  "generado": "2026-12-25T08:49:58+02:00",
   "titulares": [
     {
       "titular": "Las claves de la primera gran reforma de la regulación de ensayos clínicos de la FDA en casi 40 años",
@@ -24,13 +24,13 @@
       "enlace": "https://diariofarma.com/2026/12/24/andalucia-y-el-algarve-presentan-el-balance-de-numaplus-en-farmacias-comunitarias"
     },
     {
-      "titular": "Felipe VI pone en valor el trabajo de los sanitarios ante las crisis de 2026: \"Hemos comprobado de nuevo su entrega\"",
+      "titular": "El último empujón al MIR en Navidad: una \"inversión\" de tiempo donde pesa más lo psicológico que lo académico",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T22:10:58+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261224/felipe-vi-pone-en-valor-el-trabajo-de-los-sanitarios-ante-las-crisis-hemos-comprobado-nuevo-su-entrega/369241_0.html"
+      "fecha": "2026-12-25T06:00:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/mir/20261225/el-ultimo-empujon-al-mir-en-navidad-una-inversion-de-tiempo-donde-pesa-mas-lo-psicologico-que-academico/368602_0.html"
     },
     {
       "titular": "La AESGP pide simplificar la normativa europea de productos sanitarios en las negociaciones para reformar el MDR",
@@ -42,13 +42,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-simplificar-normativa-europea-productos-sanitarios-negociaciones-mdr/"
     },
     {
-      "titular": "Los colegios de médicos: garantía de excelencia e independencia profesional",
+      "titular": "De la \"dosificación\" a la importancia de la rutina: manual de adaptación para pacientes con migraña en Navidad",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T06:05:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/opinion/20261224/los-colegios-de-medicos-garantia-excelencia-independencia-profesional/369015_12.html"
+      "fecha": "2026-12-25T06:00:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261225/de-la-dosificacion-importancia-de-rutina-manual-adaptacion-para-pacientes-con-migrana-en-navidad/369060_0.html"
     },
     {
       "titular": "Convenio de farmacia: la hoja de ruta tras la firma",
@@ -78,7 +78,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 258,
+    "antiguedad_minima_min": 161,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -86,7 +86,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 867,
+        "antiguedad_min": 1247,
         "descartados_por_gancho": 0
       },
       {
@@ -95,7 +95,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 1868,
+        "antiguedad_min": 2248,
         "descartados_por_gancho": 0
       },
       {
@@ -104,7 +104,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 258,
+        "antiguedad_min": 161,
         "descartados_por_gancho": 0
       },
       {
@@ -120,7 +120,7 @@
         "url": "https://www.aemps.gob.es/rss/notas-informativas.xml",
         "ok": false,
         "items": 0,
-        "error": "HTTP 404",
+        "error": "TimeoutError: The read operation timed out",
         "antiguedad_min": null
       },
       {

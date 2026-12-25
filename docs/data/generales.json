@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-25T02:29:37+02:00",
+  "generado": "2026-12-25T08:49:31+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -32,13 +32,23 @@
       "enlace": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html"
     },
     {
-      "titular": "León XIV pide que celebrar la Navidad lleve a reconocer la dignidad de cada persona",
+      "titular": "Cinco abrazos, cinco fotos: los funerales por Adamuz y Urda marcan el final del mensaje",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-25T00:29:55+02:00",
-      "enlace": "https://www.abc.es/sociedad/leon-xiv-pide-celebrar-navidad-lleve-reconocer-20261224225846-nt.html"
+      "fecha": "2026-12-25T08:28:23+02:00",
+      "enlace": "https://www.abc.es/espana/casa-real/cinco-abrazos-cinco-fotos-zarzuela-funerales-fallecidos-20261224211229-nt.html"
+    },
+    {
+      "titular": "Lea aquí el discurso íntegro de Navidad de Felipe VI",
+      "medios": [
+        "El País",
+        "La Vanguardia"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-24T22:15:30+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -48,15 +58,6 @@
       "consenso": 1,
       "fecha": "2022-06-10T00:03:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
-    },
-    {
-      "titular": "De pie, en movimiento y en una sala cargada de historia: la apuesta de La Zarzuela para renovarse",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T22:10:56+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-24/de-pie-en-movimiento-y-en-una-sala-cargada-de-historia-la-apuesta-de-la-zarzuela-para-renovarse.html"
     },
     {
       "titular": "Los Reyes, junto a los españoles en un año de tragedias y crisis",
@@ -74,7 +75,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 59,
+    "antiguedad_minima_min": 21,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2389044,
+        "antiguedad_min": 2389424,
         "descartados_por_gancho": 0
       },
       {
@@ -97,19 +98,19 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 140,
+        "items": 126,
         "error": null,
-        "antiguedad_min": 254,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 29,
+        "descartados_por_gancho": 9
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 120,
+        "items": 115,
         "error": null,
-        "antiguedad_min": 59,
-        "descartados_por_gancho": 14
+        "antiguedad_min": 109,
+        "descartados_por_gancho": 15
       },
       {
         "medio": "ABC",
@@ -117,7 +118,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 119,
+        "antiguedad_min": 21,
         "descartados_por_gancho": 0
       }
     ]
