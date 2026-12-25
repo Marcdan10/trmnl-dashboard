@@ -1,36 +1,9 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-24T22:25:45+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-25T02:29:47+02:00",
   "titulares": [
-    {
-      "titular": "Felipe VI pone en valor el trabajo de los sanitarios ante las crisis de 2026: \"Hemos comprobado de nuevo su entrega\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T22:10:58+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261224/felipe-vi-pone-en-valor-el-trabajo-de-los-sanitarios-ante-las-crisis-hemos-comprobado-nuevo-su-entrega/369241_0.html"
-    },
-    {
-      "titular": "España y Europa reconfiguran las reglas de médicos, enfermeras y farmacéuticos tras un año de reformas",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T19:31:54+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/20261224/espana-europa-reconfiguran-las-reglas-de-medicos-enfermeras-farmaceuticos-tras-un-ano-reformas/368677_0.html"
-    },
-    {
-      "titular": "Andalucía y el Algarve presentan el balance de Numaplus en farmacias comunitarias",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T12:02:20+02:00",
-      "enlace": "https://diariofarma.com/2026/12/24/andalucia-y-el-algarve-presentan-el-balance-de-numaplus-en-farmacias-comunitarias"
-    },
     {
       "titular": "Las claves de la primera gran reforma de la regulación de ensayos clínicos de la FDA en casi 40 años",
       "medios": [
@@ -42,6 +15,24 @@
       "enlace": "https://elglobalfarma.com/industria/claves-gran-reforma-regulacion-ensayos-clinicos-fda-40-anos/"
     },
     {
+      "titular": "Andalucía y el Algarve presentan el balance de Numaplus en farmacias comunitarias",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T12:02:20+02:00",
+      "enlace": "https://diariofarma.com/2026/12/24/andalucia-y-el-algarve-presentan-el-balance-de-numaplus-en-farmacias-comunitarias"
+    },
+    {
+      "titular": "Felipe VI pone en valor el trabajo de los sanitarios ante las crisis de 2026: \"Hemos comprobado de nuevo su entrega\"",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T22:10:58+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261224/felipe-vi-pone-en-valor-el-trabajo-de-los-sanitarios-ante-las-crisis-hemos-comprobado-nuevo-su-entrega/369241_0.html"
+    },
+    {
       "titular": "La AESGP pide simplificar la normativa europea de productos sanitarios en las negociaciones para reformar el MDR",
       "medios": [
         "El Global"
@@ -49,6 +40,15 @@
       "consenso": 1,
       "fecha": "2026-12-23T19:12:53+02:00",
       "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-simplificar-normativa-europea-productos-sanitarios-negociaciones-mdr/"
+    },
+    {
+      "titular": "Los colegios de médicos: garantía de excelencia e independencia profesional",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T06:05:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/opinion/20261224/los-colegios-de-medicos-garantia-excelencia-independencia-profesional/369015_12.html"
     },
     {
       "titular": "Convenio de farmacia: la hoja de ruta tras la firma",
@@ -60,13 +60,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-hoja-ruta-firma/"
     },
     {
-      "titular": "Reacción enfermera a la subida de Mercadona que iguala su sueldo: \"La sanidad debe cobrar lo que se merece\"",
+      "titular": "Una luz verde encendida en Nochebuena: las farmacias cuidan de todos el 24 de diciembre",
       "medios": [
-        "Redacción Médica"
+        "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T18:19:02+02:00",
-      "enlace": "https://www.redaccionmedica.com/virico/20261224/reaccion-enfermera-la-subida-de-mercadona-que-iguala-su-sueldo-la-sanidad-debe-cobrar-lo-se-merece/369217_0.html"
+      "fecha": "2026-12-23T19:09:09+02:00",
+      "enlace": "https://diariofarma.com/2026/12/23/una-luz-verde-encendida-en-nochebuena-las-farmacias-cuidan-de-todos-el-24-de-diciembre"
     }
   ],
   "salud": {
@@ -78,7 +78,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 14,
+    "antiguedad_minima_min": 258,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -86,7 +86,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 623,
+        "antiguedad_min": 867,
         "descartados_por_gancho": 0
       },
       {
@@ -95,7 +95,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 1624,
+        "antiguedad_min": 1868,
         "descartados_por_gancho": 0
       },
       {
@@ -104,7 +104,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 14,
+        "antiguedad_min": 258,
         "descartados_por_gancho": 0
       },
       {

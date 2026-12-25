@@ -1,8 +1,8 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-24T22:25:34+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-25T02:29:41+02:00",
   "titulares": [
     {
       "titular": "Raphinha: \"Yo también sueño con la Champions y con ganarlo todo\"",
@@ -14,15 +14,6 @@
       "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266653/raphinha-sueno-champions.html"
     },
     {
-      "titular": "Kiko Rivera: \"En T5 he ganado más de 4 millones de euros seguros, pero llegué a gastarme 8 millones en fiestas en un año\"",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T19:44:57+02:00",
-      "enlace": "https://www.mundodeportivo.com/elotromundo/television/20261224/1004266719/kiko-rivera-42-anos-telecinco-he-ganado-mas-4-millones-euros-seguros-llegue-gastarme-8-millones-fiestas-ano-dct.html"
-    },
-    {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
       "medios": [
         "Marca"
@@ -30,6 +21,15 @@
       "consenso": 1,
       "fecha": "2026-12-23T13:08:41+02:00",
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
+    },
+    {
+      "titular": "Hansi Flick cierra un gran 2026 nominado a mejor entrenador del mes",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T15:22:48+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266626/hansi-flick-cierra-gran-2026-nominado-mejor-entrenador-mes.html"
     },
     {
       "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "España pagará a los que reciclen ropa usada en unos contenedores inteligentes de la UE",
+      "titular": "Entrañable mensaje navideño de Hansi Flick a todos los barcelonistas",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T19:36:13+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261224/1004266717/espana-cambia-normas-partir-2027-pagara-consumidores-reciclen-ropa-usada-nuevos-contenedores-inteligentes-ue-dct.html"
+      "fecha": "2026-12-24T12:39:24+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266574/entranable-mensaje-navideno-hansi-flick-todos-barcelonistas.html"
     },
     {
-      "titular": "Oblak, candidato a uno de los galardones del mes de diciembre en LaLiga",
+      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T19:31:10+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261224/1004266718/oblak-candidato-galardones-mes-diciembre-laliga.html"
+      "fecha": "2026-12-23T12:38:34+02:00",
+      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
     },
     {
-      "titular": "\"La moto y el equipo son fortísimos y Pedro Acosta también lo es, pero hay algo que no sé explicar\"",
+      "titular": "El Barça de Flick enamora: las claves del éxito",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T19:22:32+02:00",
-      "enlace": "https://www.mundodeportivo.com/motor/motogp/20261224/1004266716/cal-crutchlow-sobre-pedro-acosta-excelente-relacion-dall-igna-hablo-telefono-diez-veces-ano-sobre-cosa-tardozzi-hablo-constantemente-no-se-llegar-ese-equipo-ese-entorno-sera-fantastico-contrario-poco-mas-complicado-motogp.html"
+      "fecha": "2026-12-24T07:30:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266494/barca-flick-enamora-claves-exito.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 122,
+    "antiguedad_minima_min": 366,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 1996,
+        "antiguedad_min": 2241,
         "descartados_por_gancho": 7
       },
       {
@@ -101,7 +101,7 @@
         "ok": true,
         "items": 137,
         "error": null,
-        "antiguedad_min": 122,
+        "antiguedad_min": 366,
         "descartados_por_gancho": 7
       },
       {

@@ -1,35 +1,17 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "ultimas",
-  "generado": "2026-12-24T22:25:30+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-25T02:29:37+02:00",
   "titulares": [
     {
-      "titular": "El mensaje de Navidad del Rey, en directo: Felipe VI insta a no olvidar “la dignidad de los inmigrantes y la protección de sus derechos” en un clima de convivencia que “nunca debe quebrarse”",
+      "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
-        "El País"
+        "RTVE"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T22:17:43+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-24/el-mensaje-de-navidad-del-rey-felipe-vi.html"
-    },
-    {
-      "titular": "La España real en el mensaje de Navidad",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T22:12:43+02:00",
-      "enlace": "https://www.abc.es/opinion/editorial-espana-real-mensaje-navidad-20261224211243-nt.html"
-    },
-    {
-      "titular": "Cinco abrazos, cinco fotos: los funerales por los fallecidos en Adamuz y Urda marcan el final del mensaje",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-24T22:12:29+02:00",
-      "enlace": "https://www.abc.es/espana/casa-real/cinco-abrazos-cinco-fotos-zarzuela-funerales-fallecidos-20261224211229-nt.html"
+      "fecha": "2022-06-10T01:05:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
       "titular": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
@@ -41,31 +23,49 @@
       "enlace": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
     },
     {
-      "titular": "La Guardia Civil rescata a tres senderistas de Alicante en Canfranc",
+      "titular": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T20:28:35+02:00",
-      "enlace": "https://www.lavanguardia.com/local/aragon/20261224/11716755/guardia-civil-rescata-tres-senderistas-alicante-canfranc.html"
+      "fecha": "2026-12-24T22:10:15+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html"
     },
     {
-      "titular": "Rosalía cede sus zapatillas de ballet de la gira 'Lux' a una subasta benéfica",
+      "titular": "León XIV pide que celebrar la Navidad lleve a reconocer la dignidad de cada persona",
       "medios": [
-        "La Vanguardia"
+        "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T18:48:35+02:00",
-      "enlace": "https://www.lavanguardia.com/gente/20261224/11716741/rosalia-cede-zapatillas-ballet-gira-lux-subasta-benefica.html"
+      "fecha": "2026-12-25T00:29:55+02:00",
+      "enlace": "https://www.abc.es/sociedad/leon-xiv-pide-celebrar-navidad-lleve-reconocer-20261224225846-nt.html"
     },
     {
-      "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
+      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "medios": [
         "RTVE"
       ],
       "consenso": 1,
-      "fecha": "2022-06-10T01:05:00+02:00",
-      "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
+      "fecha": "2022-06-10T00:03:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
+    },
+    {
+      "titular": "De pie, en movimiento y en una sala cargada de historia: la apuesta de La Zarzuela para renovarse",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T22:10:56+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-24/de-pie-en-movimiento-y-en-una-sala-cargada-de-historia-la-apuesta-de-la-zarzuela-para-renovarse.html"
+    },
+    {
+      "titular": "Los Reyes, junto a los españoles en un año de tragedias y crisis",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-24T22:11:16+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261224/11716743/reyes-espanoles-ano-tragedias-crisis.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 7,
+    "antiguedad_minima_min": 59,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2388800,
+        "antiguedad_min": 2389044,
         "descartados_por_gancho": 0
       },
       {
@@ -99,16 +99,16 @@
         "ok": true,
         "items": 140,
         "error": null,
-        "antiguedad_min": 7,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 254,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 122,
+        "items": 120,
         "error": null,
-        "antiguedad_min": 116,
+        "antiguedad_min": 59,
         "descartados_por_gancho": 14
       },
       {
@@ -117,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 12,
+        "antiguedad_min": 119,
         "descartados_por_gancho": 0
       }
     ]
