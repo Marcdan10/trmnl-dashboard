@@ -1,63 +1,9 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "ultimas",
-  "generado": "2026-12-25T22:00:40+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-26T02:21:36+02:00",
   "titulares": [
-    {
-      "titular": "Cómo hacer un capón relleno al horno",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T21:41:01+02:00",
-      "enlace": "https://www.abc.es/recetasderechupete/capon-relleno-de-navidad/23193/"
-    },
-    {
-      "titular": "Besugo al horno con patatas, paso a paso",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T21:40:49+02:00",
-      "enlace": "https://www.abc.es/gastronomia/falsa-rechupete-20240712032340-nt.html"
-    },
-    {
-      "titular": "Tregua de Navidad en Ucrania: “Es la primera vez que veo un árbol iluminado”",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T21:16:10+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html"
-    },
-    {
-      "titular": "Alicante vive su Navidad más cálida desde que hay registros, con 24,6 grados",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T20:09:33+02:00",
-      "enlace": "https://www.lavanguardia.com/local/valencia/20261225/11717025/alicante-vive-navidad-mas-calida-hay-registros-24-6-grados.html"
-    },
-    {
-      "titular": "Mantienen en prisión al catarí Rakan Al-Thani, hijo del máximo accionista del Málaga",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T19:47:43+02:00",
-      "enlace": "https://www.lavanguardia.com/deportes/futbol/20261225/11717022/mantienen-prision-catari-rakan-thani-hijo-maximo-accionista-malaga.html"
-    },
-    {
-      "titular": "Pérez Llorca asegura que pedirá a Feijóo lo mismo que a Sánchez para mejorar la financiación autonómica valenciana",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T18:10:03+02:00",
-      "enlace": "https://elpais.com/espana/comunidad-valenciana/2026-12-25/perez-llorca-asegura-que-pedira-a-feijoo-lo-mismo-que-a-sanchez-para-mejorar-la-financiacion-autonomica-valenciana.html"
-    },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
@@ -66,6 +12,62 @@
       "consenso": 1,
       "fecha": "2022-06-10T01:05:00+02:00",
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
+    },
+    {
+      "titular": "El PP y el PSOE cierran filas con el discurso del Rey",
+      "medios": [
+        "El País",
+        "La Vanguardia"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-25T16:37:56+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html"
+    },
+    {
+      "titular": "El euro cumple 25 años: así ha cambiado la economía española con la moneda única",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-26T01:05:00+02:00",
+      "enlace": "https://www.lavanguardia.com/economia/20261226/11716717/euro-cumple-25-anos-asi-cambiado-economia-espanola-moneda-unica.html"
+    },
+    {
+      "titular": "La NASA realizará al menos dos caminatas espaciales para solucionar la incidencia en la Estación Espacial Internacional",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-26T02:15:47+02:00",
+      "enlace": "https://www.abc.es/ciencia/nasa-realizara-dos-caminatas-espaciales-solucionar-incidencia-20261223124037-nt.html"
+    },
+    {
+      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+      "medios": [
+        "RTVE"
+      ],
+      "consenso": 1,
+      "fecha": "2022-06-10T00:03:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
+    },
+    {
+      "titular": "Iberia e Ikea se suman a la oleada de ciberataques de este diciembre",
+      "medios": [
+        "El País",
+        "La Vanguardia"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-25T17:39:31+02:00",
+      "enlace": "https://www.lavanguardia.com/vida/20261225/11717011/iberia-e-ikea-suman-oleda-ciberataques-espana.html"
+    },
+    {
+      "titular": "Entre el redondeo y la euforia: cómo llegó el euro hace 25 años",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-26T01:05:00+02:00",
+      "enlace": "https://www.lavanguardia.com/economia/20261226/11716718/redondeo-euforia-asi-llego-euro-25-anos.html"
     }
   ],
   "salud": {
@@ -74,7 +76,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 19,
+    "antiguedad_minima_min": 5,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +84,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2390215,
+        "antiguedad_min": 2390476,
         "descartados_por_gancho": 0
       },
       {
@@ -90,35 +92,35 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 500",
+        "error": "HTTP 429",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 126,
+        "items": 127,
         "error": null,
-        "antiguedad_min": 44,
+        "antiguedad_min": 165,
         "descartados_por_gancho": 9
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 112,
+        "items": 115,
         "error": null,
-        "antiguedad_min": 111,
+        "antiguedad_min": 76,
         "descartados_por_gancho": 13
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 19,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 5,
+        "descartados_por_gancho": 1
       }
     ]
   }
