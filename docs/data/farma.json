@@ -1,26 +1,18 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-26T20:35:35+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-27T00:34:53+02:00",
   "titulares": [
     {
-      "titular": "Así viven las listas de espera los pacientes: de la demora \"eterna\" a quienes ven una \"rápida\" sanidad pública",
+      "titular": "Las claves de la primera gran reforma de la regulación de ensayos clínicos de la FDA en casi 40 años",
       "medios": [
-        "Redacción Médica"
+        "Diariofarma",
+        "El Global"
       ],
-      "consenso": 1,
-      "fecha": "2026-12-26T19:15:27+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261226/asi-viven-las-listas-de-espera-los-pacientes-la-demora-eterna-quienes-ven-una-rapida-sanidad-publica/368141_0.html"
-    },
-    {
-      "titular": "Un PET experimental cartografía por primera vez la senescencia tumoral",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-26T18:41:41+02:00",
-      "enlace": "https://www.redaccionmedica.com/longevidad/20261226/un-pet-experimental-cartografia-por-primera-vez-la-senescencia-tumoral/369209_0.html"
+      "consenso": 2,
+      "fecha": "2026-12-23T19:21:06+02:00",
+      "enlace": "https://elglobalfarma.com/industria/claves-gran-reforma-regulacion-ensayos-clinicos-fda-40-anos/"
     },
     {
       "titular": "Confidencialidad de precios: el TS antepone la Ley de Garantías a la de Transparencia",
@@ -32,13 +24,13 @@
       "enlace": "https://diariofarma.com/2026/12/26/confidencialidad-de-precios-el-ts-antepone-la-ley-de-garantias-a-la-de-transparencia"
     },
     {
-      "titular": "Baleares conecta atención primaria y farmacias comunitarias para vigilar la medicación",
+      "titular": "Así viven las listas de espera los pacientes: de la demora \"eterna\" a quienes ven una \"rápida\" sanidad pública",
       "medios": [
-        "Diariofarma"
+        "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-25T13:28:00+02:00",
-      "enlace": "https://diariofarma.com/2026/12/25/baleares-conecta-atencion-primaria-y-farmacias-comunitarias-para-vigilar-la-medicacion"
+      "fecha": "2026-12-26T19:15:27+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261226/asi-viven-las-listas-de-espera-los-pacientes-la-demora-eterna-quienes-ven-una-rapida-sanidad-publica/368141_0.html"
     },
     {
       "titular": "La AESGP pide simplificar la normativa europea de productos sanitarios en las negociaciones para reformar el MDR",
@@ -50,6 +42,15 @@
       "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-simplificar-normativa-europea-productos-sanitarios-negociaciones-mdr/"
     },
     {
+      "titular": "La Veterinaria alcanza la 'excelencia' formativa en un 2026 marcado por la lucha por la libertad de prescripción",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-26T17:30:26+02:00",
+      "enlace": "https://www.redaccionmedica.com/salud-animal/20261226/la-veterinaria-alcanza-la-excelencia-formativa-en-un-marcado-por-lucha-libertad-de-prescripcion/369051_0.html"
+    },
+    {
       "titular": "Convenio de farmacia: la hoja de ruta tras la firma",
       "medios": [
         "El Global"
@@ -59,13 +60,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/convenio-farmacia-hoja-ruta-firma/"
     },
     {
-      "titular": "La Veterinaria alcanza la 'excelencia' formativa en un 2026 marcado por la lucha por la libertad de prescripción",
+      "titular": "Baleares conecta atención primaria y farmacias comunitarias para vigilar la medicación",
       "medios": [
-        "Redacción Médica"
+        "Diariofarma"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T17:30:26+02:00",
-      "enlace": "https://www.redaccionmedica.com/salud-animal/20261226/la-veterinaria-alcanza-la-excelencia-formativa-en-un-marcado-por-lucha-libertad-de-prescripcion/369051_0.html"
+      "fecha": "2026-12-25T13:28:00+02:00",
+      "enlace": "https://diariofarma.com/2026/12/25/baleares-conecta-atencion-primaria-y-farmacias-comunitarias-para-vigilar-la-medicacion"
     }
   ],
   "salud": {
@@ -77,7 +78,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 80,
+    "antiguedad_minima_min": 319,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +86,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 448,
+        "antiguedad_min": 687,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +95,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 4394,
+        "antiguedad_min": 4633,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +104,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 80,
+        "antiguedad_min": 319,
         "descartados_por_gancho": 0
       },
       {

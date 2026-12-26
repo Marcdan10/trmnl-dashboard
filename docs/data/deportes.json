@@ -1,8 +1,8 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-26T20:35:28+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-27T00:34:39+02:00",
   "titulares": [
     {
       "titular": "Flick frena la salida de Balde en enero",
@@ -14,15 +14,6 @@
       "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004267023/flick-frena-salida-balde-enero.html"
     },
     {
-      "titular": "0-1: Hull City - Liverpool, en directo",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-26T20:19:23+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004265834/hull-city-liverpool-directo-partido-futbol-boxing-day-premier-league.html"
-    },
-    {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
       "medios": [
         "Marca"
@@ -30,6 +21,15 @@
       "consenso": 1,
       "fecha": "2026-12-23T13:08:41+02:00",
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
+    },
+    {
+      "titular": "Mendes ofrece a Balde al Liverpool",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-26T18:23:34+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266983/mendes-ofrece-balde-liverpool.html"
     },
     {
       "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "Increíble: La esquiadora Lindsey Vonn no descarta regresar a la competición",
+      "titular": "1-2: El City se sobrepone al regalo de Donnarumma y mete presión al Arsenal",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T20:15:22+02:00",
-      "enlace": "https://www.mundodeportivo.com/deportes-invierno/20261226/1004267020/increible-esquiadora-lindsey-vonn-no-descarta-regresar-competicion-sufrir-nueve-operaciones-pierna-luchar-cancer-piel.html"
+      "fecha": "2026-12-27T00:01:30+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004267069/manchester-city-sobrepone-regalo-donnarumma-mete-presion-arsenal.html"
     },
     {
-      "titular": "El uso de mascarillas será obligatorio en centros sanitarios con nivel epidémico alto",
+      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T20:06:14+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261226/1004266979/mascarillas-sera-obligatorio-centros-sanitarios-nivel-epidemico-alto-dct.html"
+      "fecha": "2026-12-23T12:38:34+02:00",
+      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
     },
     {
-      "titular": "Confirmación de Unai Emery sobre Garnacho",
+      "titular": "1-1: El Liverpool pone fin a su idilio con el Boxing Day",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T20:05:43+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fichajes/20261226/1004267016/confirmacion-unai-emery-sobre-garnacho.html"
+      "fecha": "2026-12-26T21:41:27+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004267031/liverpool.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 12,
+    "antiguedad_minima_min": 33,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 4766,
+        "antiguedad_min": 5005,
         "descartados_por_gancho": 7
       },
       {
@@ -101,7 +101,7 @@
         "ok": true,
         "items": 135,
         "error": null,
-        "antiguedad_min": 12,
+        "antiguedad_min": 33,
         "descartados_por_gancho": 4
       },
       {
