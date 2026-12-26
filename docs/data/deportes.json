@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-26T08:23:25+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-26T15:33:46+02:00",
   "titulares": [
     {
-      "titular": "Rudy Gobert atiza a Aday Mara, que revive su trauma con Pau Gasol",
+      "titular": "Este es el gol más rocambolesco del año y llega en el Boxing Day",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T07:48:50+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/nba/20261226/1004266872/rudy-gobert-atiza-aday-mara-hurga-trauma-pau-gasol.html"
+      "fecha": "2026-12-26T15:24:44+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004266957/gol-comico-apertura-boxing.html"
+    },
+    {
+      "titular": "Oficial: Gio van Bronckhorst ya tiene sucesor en el Feyenoord",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-26T15:03:47+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261226/1004266947/oficial-gio-bronckhorst-sucesor-feyenoord.html"
     },
     {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
     },
     {
-      "titular": "Raphinha desvela el jugador que más le ha sorprendido y reparte elogios para otros",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-25T08:00:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266681/raphinha-desvela-jugador-le-sorprendido-reparte-elogios-otros.html"
-    },
-    {
       "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "Raphinha: \"Yo también sueño con la Champions y con ganarlo todo\"",
+      "titular": "Aviso a Mourinho: \"Juego menos en el Real Madrid de lo que me gustaría\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-24T20:23:09+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266653/raphinha-sueno-champions.html"
+      "fecha": "2026-12-26T15:00:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261226/1004266944/aviso-dumfries-mourinho-juego-real-madrid-me-gustaria.html"
     },
     {
-      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T12:38:34+02:00",
-      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
-    },
-    {
-      "titular": "Raphinha, camino de batir varios récords históricos con su ritmo goleador",
+      "titular": "Marotta reitera los contactos culés por Lautaro: \"El Barça fue respetuoso\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-25T07:10:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261225/1004266620/raphinha-camino-batir-records-historicos-ritmo-goleador.html"
+      "fecha": "2026-12-26T14:58:27+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266949/marotta-reitera-contactos-cules-lautaro-barca-respetuoso.html"
+    },
+    {
+      "titular": "Barcelona, preparada para la llegada de las lluvias a partir de esta fecha",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-26T14:57:55+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261226/1004266940/meteorologos-coinciden-barcelona-preparada-llegada-lluvias-partir-fecha-dct.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 34,
+    "antiguedad_minima_min": 9,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 4034,
+        "antiguedad_min": 4465,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 136,
+        "items": 134,
         "error": null,
-        "antiguedad_min": 34,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 9,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",
