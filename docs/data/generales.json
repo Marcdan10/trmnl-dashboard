@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-26T02:21:36+02:00",
+  "generado": "2026-12-26T08:23:21+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,14 +14,13 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "El PP y el PSOE cierran filas con el discurso del Rey",
+      "titular": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
       "medios": [
-        "El País",
-        "La Vanguardia"
+        "El País"
       ],
-      "consenso": 2,
-      "fecha": "2026-12-25T16:37:56+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html"
+      "consenso": 1,
+      "fecha": "2026-12-26T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html"
     },
     {
       "titular": "El euro cumple 25 años: así ha cambiado la economía española con la moneda única",
@@ -33,13 +32,13 @@
       "enlace": "https://www.lavanguardia.com/economia/20261226/11716717/euro-cumple-25-anos-asi-cambiado-economia-espanola-moneda-unica.html"
     },
     {
-      "titular": "La NASA realizará al menos dos caminatas espaciales para solucionar la incidencia en la Estación Espacial Internacional",
+      "titular": "El edil del PSOE detenido por el caso Forestalia guardaba datos sobre obras públicas y copias de informes de la UCO",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T02:15:47+02:00",
-      "enlace": "https://www.abc.es/ciencia/nasa-realizara-dos-caminatas-espaciales-solucionar-incidencia-20261223124037-nt.html"
+      "fecha": "2026-12-26T04:10:39+02:00",
+      "enlace": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -51,14 +50,13 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Iberia e Ikea se suman a la oleada de ciberataques de este diciembre",
+      "titular": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
       "medios": [
-        "El País",
-        "La Vanguardia"
+        "El País"
       ],
-      "consenso": 2,
-      "fecha": "2026-12-25T17:39:31+02:00",
-      "enlace": "https://www.lavanguardia.com/vida/20261225/11717011/iberia-e-ikea-suman-oleda-ciberataques-espana.html"
+      "consenso": 1,
+      "fecha": "2026-12-26T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html"
     },
     {
       "titular": "Entre el redondeo y la euforia: cómo llegó el euro hace 25 años",
@@ -76,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 5,
+    "antiguedad_minima_min": 38,
     "detalle": [
       {
         "medio": "RTVE",
@@ -84,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2390476,
+        "antiguedad_min": 2390838,
         "descartados_por_gancho": 0
       },
       {
@@ -92,17 +90,17 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 429",
+        "error": "HTTP 500",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 127,
+        "items": 130,
         "error": null,
-        "antiguedad_min": 165,
-        "descartados_por_gancho": 9
+        "antiguedad_min": 38,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "La Vanguardia",
@@ -110,7 +108,7 @@
         "ok": true,
         "items": 115,
         "error": null,
-        "antiguedad_min": 76,
+        "antiguedad_min": 438,
         "descartados_por_gancho": 13
       },
       {
@@ -119,7 +117,7 @@
         "ok": true,
         "items": 24,
         "error": null,
-        "antiguedad_min": 5,
+        "antiguedad_min": 252,
         "descartados_por_gancho": 1
       }
     ]
