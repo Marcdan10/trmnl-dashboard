@@ -2,25 +2,25 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "ultimas",
-  "generado": "2026-12-26T15:33:46+02:00",
+  "generado": "2026-12-26T20:35:28+02:00",
   "titulares": [
     {
-      "titular": "Este es el gol más rocambolesco del año y llega en el Boxing Day",
+      "titular": "Flick frena la salida de Balde en enero",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T15:24:44+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004266957/gol-comico-apertura-boxing.html"
+      "fecha": "2026-12-26T20:23:03+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004267023/flick-frena-salida-balde-enero.html"
     },
     {
-      "titular": "Oficial: Gio van Bronckhorst ya tiene sucesor en el Feyenoord",
+      "titular": "0-1: Hull City - Liverpool, en directo",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T15:03:47+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fichajes/oficial/20261226/1004266947/oficial-gio-bronckhorst-sucesor-feyenoord.html"
+      "fecha": "2026-12-26T20:19:23+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004265834/hull-city-liverpool-directo-partido-futbol-boxing-day-premier-league.html"
     },
     {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "Aviso a Mourinho: \"Juego menos en el Real Madrid de lo que me gustaría\"",
+      "titular": "Increíble: La esquiadora Lindsey Vonn no descarta regresar a la competición",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T15:00:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261226/1004266944/aviso-dumfries-mourinho-juego-real-madrid-me-gustaria.html"
+      "fecha": "2026-12-26T20:15:22+02:00",
+      "enlace": "https://www.mundodeportivo.com/deportes-invierno/20261226/1004267020/increible-esquiadora-lindsey-vonn-no-descarta-regresar-competicion-sufrir-nueve-operaciones-pierna-luchar-cancer-piel.html"
     },
     {
-      "titular": "Marotta reitera los contactos culés por Lautaro: \"El Barça fue respetuoso\"",
+      "titular": "El uso de mascarillas será obligatorio en centros sanitarios con nivel epidémico alto",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T14:58:27+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266949/marotta-reitera-contactos-cules-lautaro-barca-respetuoso.html"
+      "fecha": "2026-12-26T20:06:14+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261226/1004266979/mascarillas-sera-obligatorio-centros-sanitarios-nivel-epidemico-alto-dct.html"
     },
     {
-      "titular": "Barcelona, preparada para la llegada de las lluvias a partir de esta fecha",
+      "titular": "Confirmación de Unai Emery sobre Garnacho",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T14:57:55+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261226/1004266940/meteorologos-coinciden-barcelona-preparada-llegada-lluvias-partir-fecha-dct.html"
+      "fecha": "2026-12-26T20:05:43+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fichajes/20261226/1004267016/confirmacion-unai-emery-sobre-garnacho.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 9,
+    "antiguedad_minima_min": 12,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 4465,
+        "antiguedad_min": 4766,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 134,
+        "items": 135,
         "error": null,
-        "antiguedad_min": 9,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 12,
+        "descartados_por_gancho": 4
       },
       {
         "medio": "Sport",
