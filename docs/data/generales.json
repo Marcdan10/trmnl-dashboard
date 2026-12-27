@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-27T00:34:34+02:00",
+  "generado": "2026-12-27T04:10:12+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,15 +14,6 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "Díaz-Canel afirma que “no habrá rendición” si EE UU ataca Cuba",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-27T00:02:57+02:00",
-      "enlace": "https://elpais.com/us/2026-12-26/el-gobernante-de-cuba-afirma-que-no-habra-rendicion-si-ee-uu-ataca-la-isla.html"
-    },
-    {
       "titular": "Illa aboga por reforzar el autogobierno y el catalán",
       "medios": [
         "La Vanguardia"
@@ -32,13 +23,13 @@
       "enlace": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html"
     },
     {
-      "titular": "Un hombre asesina a puñaladas a tres de sus hijos y a su mujer en Florida",
+      "titular": "Federico Corasaniti, el forense que hizo la autopsia a Maradona: «Siempre creí que se le podía haber salvado, pero no puedo garantizarlo»",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-26T22:49:06+02:00",
-      "enlace": "https://www.abc.es/internacional/hombre-asesina-punaladas-tres-hijos-mujer-florida-20261226214906-nt.html"
+      "fecha": "2026-12-27T03:55:20+02:00",
+      "enlace": "https://www.abc.es/deportes/futbol/forense-maradona-habla-tras-sentencia-cuestiones-entorno-20261227014910-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -66,6 +57,15 @@
       "consenso": 1,
       "fecha": "2026-12-26T18:59:46+02:00",
       "enlace": "https://www.lavanguardia.com/internacional/20261226/11717217/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico.html"
+    },
+    {
+      "titular": "Carrilleras de cerdo con salsa de vino y ciruelas",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-27T03:38:05+02:00",
+      "enlace": "https://www.abc.es/gastronomia/falsa-rechupete-20240712032340-nt.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 24,
+    "antiguedad_minima_min": 14,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2391809,
+        "antiguedad_min": 2392025,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +97,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 126,
+        "items": 127,
         "error": null,
-        "antiguedad_min": 24,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 210,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 121,
+        "items": 122,
         "error": null,
-        "antiguedad_min": 91,
-        "descartados_por_gancho": 10
+        "antiguedad_min": 146,
+        "descartados_por_gancho": 16
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 23,
         "error": null,
-        "antiguedad_min": 105,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 14,
+        "descartados_por_gancho": 2
       }
     ]
   }
