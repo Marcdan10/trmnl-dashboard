@@ -2,8 +2,17 @@
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
   "modo": "ultimas",
-  "generado": "2026-12-27T18:26:28+02:00",
+  "generado": "2026-12-27T22:51:49+02:00",
   "titulares": [
+    {
+      "titular": "Los asesores y la experiencia, los últimos flecos de una especialidad de Genética que ya espera en Moncloa",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-27T18:59:48+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261227/los-asesores-la-experiencia-los-ultimos-flecos-de-una-especialidad-genetica-que-ya-espera-en-moncloa/369163_0.html"
+    },
     {
       "titular": "¿Por qué seguimos sin usar anestesia para poner un DIU?",
       "medios": [
@@ -21,15 +30,6 @@
       "consenso": 1,
       "fecha": "2026-12-27T16:45:20+02:00",
       "enlace": "https://diariofarma.com/2026/12/27/las-farmacias-rurales-de-madrid-se-incorporan-al-control-de-la-diabetes-con-pruebas-trimestrales"
-    },
-    {
-      "titular": "Nuevos presupuestos, la consolidación del Biocat y resultados de CAIROS: Los hitos sanitarios de Cataluña en 2026",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-27T15:53:33+02:00",
-      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261227/nuevos-presupuestos-la-consolidacion-del-biocat-resultados-de-cairos-los-hitos-sanitarios-cataluna-en/368579_0.html"
     },
     {
       "titular": "Confidencialidad de precios: el TS antepone la Ley de Garantías a la de Transparencia",
@@ -59,13 +59,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/autocuidado/aesgp-simplificar-normativa-europea-productos-sanitarios-negociaciones-mdr/"
     },
     {
-      "titular": "La suplementación con vitamina D mejora la salud de los huesos en un momento clave",
+      "titular": "Nuevos presupuestos, la consolidación del Biocat y resultados de CAIROS: Los hitos sanitarios de Cataluña en 2026",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-27T15:09:32+02:00",
-      "enlace": "https://www.redaccionmedica.com/nutricion/20261227/la-suplementacion-con-vitamina-mejora-la-salud-de-los-huesos-en-un-momento-clave/369249_0.html"
+      "fecha": "2026-12-27T15:53:33+02:00",
+      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261227/nuevos-presupuestos-la-consolidacion-del-biocat-resultados-de-cairos-los-hitos-sanitarios-cataluna-en/368579_0.html"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 33,
+    "antiguedad_minima_min": 231,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 100,
+        "antiguedad_min": 366,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 5705,
+        "antiguedad_min": 5970,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 33,
+        "antiguedad_min": 231,
         "descartados_por_gancho": 1
       },
       {

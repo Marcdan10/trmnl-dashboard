@@ -2,62 +2,61 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-12-27T18:26:10+02:00",
+  "generado": "2026-12-27T22:51:38+02:00",
   "titulares": [
     {
-      "titular": "La paz de resolver un crimen con papel y boli frente al ‘scroll infinito'",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-27T18:21:46+02:00",
-      "enlace": "https://www.abc.es/cultura/creadores-murdle-murdoku-explican-triunfan-navidad-20261226010009-nt.html"
-    },
-    {
-      "titular": "Magnesio: ¿qué pasa en tu cuerpo si tomas este suplemento cada día?",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-27T18:00:08+02:00",
-      "enlace": "https://www.abc.es/bienestar/que-pasa-cuerpo-tomamos-magnesio-dia-hora-consumo-20261227193000-nt.html"
-    },
-    {
-      "titular": "La Policía busca al autor del apuñalamiento mortal de un hombre en plena calle en Carabanchel",
-      "medios": [
-        "La Vanguardia",
-        "ABC"
-      ],
-      "consenso": 2,
-      "fecha": "2026-12-27T17:33:55+02:00",
-      "enlace": "https://www.abc.es/espana/madrid/muere-hombre-anos-tras-apunalado-cuchillo-cuello-20261227131319-nt.html"
-    },
-    {
-      "titular": "¿Qué hará el ciclismo en 2027 después de un 2026 con poca rebelión, muchas caídas y equipos sin líder?",
+      "titular": "El candidato de la Lista Estudiantil se impone de forma holgada en las presidenciales de Serbia, según las primeras proyecciones",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-27T17:30:46+02:00",
-      "enlace": "https://elpais.com/deportes/ciclismo/2026-12-27/que-hara-el-ciclismo-en-2027-despues-de-un-2026-con-poca-rebelion-muchas-caidas-y-equipos-sin-lider.html"
+      "fecha": "2026-12-27T22:40:28+02:00",
+      "enlace": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html"
     },
     {
-      "titular": "El vallista ucraniano Viktor Solianov muere en el frente de guerra a los 29 años",
+      "titular": "Un choque entre tres vehículos en Almodóvar del Río deja al menos un muerto y tres heridos",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-27T17:11:38+02:00",
-      "enlace": "https://www.lavanguardia.com/deportes/20261227/11717677/vallista-ucraniano-viktor-solianov-muere-frente-guerra-29-anos.html"
+      "fecha": "2026-12-27T21:55:36+02:00",
+      "enlace": "https://www.lavanguardia.com/sucesos/20261227/11717787/choque-tres-vehiculos-almodovar-rio-deja-muerto-tres-heridos.html"
     },
     {
-      "titular": "Los equipos de emergencia tratan de reflotar una embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
+      "titular": "Del glamur de Hollywood al boho-chic: looks de Nochevieja más allá de las lentejuelas",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-27T21:54:19+02:00",
+      "enlace": "https://www.lavanguardia.com/gente/20261227/11717783/glamur-hollywood-boho-chic-looks-nochevieja-mas-lentejuelas.html"
+    },
+    {
+      "titular": "Barça-Real Madrid en directo, el clásico despide el año en la ACB",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-27T21:33:47+02:00",
+      "enlace": "https://www.abc.es/deportes/baloncesto/barcelona-real-madrid-directo-jornada-liga-endesa-20261227120659-di.html"
+    },
+    {
+      "titular": "El Manchester United ofrece señales de vida en Old Trafford",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-27T16:44:55+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html"
+      "fecha": "2026-12-27T20:58:56+02:00",
+      "enlace": "https://elpais.com/deportes/futbol/2026-12-27/el-manchester-united-ofrece-senales-de-vida-en-old-trafford.html"
+    },
+    {
+      "titular": "El Manchester United sale del pozo",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-27T20:23:59+02:00",
+      "enlace": "https://www.abc.es/deportes/futbol/manchester-united-sale-pozo-20261227192359-nt.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -75,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 4,
+    "antiguedad_minima_min": 11,
     "detalle": [
       {
         "medio": "RTVE",
@@ -83,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2392881,
+        "antiguedad_min": 2393146,
         "descartados_por_gancho": 0
       },
       {
@@ -98,19 +97,19 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 124,
+        "items": 125,
         "error": null,
-        "antiguedad_min": 55,
+        "antiguedad_min": 11,
         "descartados_por_gancho": 9
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 125,
+        "items": 127,
         "error": null,
-        "antiguedad_min": 74,
-        "descartados_por_gancho": 26
+        "antiguedad_min": 56,
+        "descartados_por_gancho": 25
       },
       {
         "medio": "ABC",
@@ -118,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 4,
+        "antiguedad_min": 77,
         "descartados_por_gancho": 0
       }
     ]
