@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-27T11:08:08+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-27T18:26:14+02:00",
   "titulares": [
     {
-      "titular": "Los 'fichajes' de enero para Hansi Flick",
+      "titular": "1-3: Joao Pedro es lo que necesita Xabi Alonso",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-27T07:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267048/fichajes-enero-hansi-flick.html"
+      "fecha": "2026-12-27T17:55:12+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/premier-league/20261227/1004267213/joao-pedro-necesita-xabi-alonso.html"
+    },
+    {
+      "titular": "A partir del 1 de enero, se confirma un cambio en las nóminas de los trabajadores en España",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-27T17:20:04+02:00",
+      "enlace": "https://www.mundodeportivo.com/actualidad/20261227/1004267210/oficial-gobierno-cambia-normas-partir-1-enero-confirma-cambio-nominas-trabajadores-espana-finanzas-dct.html"
     },
     {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
     },
     {
-      "titular": "Así rescató el Madrid a José Plaza: el 'caso Guruceta' y el aviso de Camacho",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-27T06:00:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004266939/asi-rescato-madrid-jose-plaza-caso-guruceta-aviso-camacho.html"
-    },
-    {
       "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T12:38:34+02:00",
-      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
-    },
-    {
-      "titular": "Un enero muy cargado para el Barça, con tres frentes y pocos partidos en casa",
+      "titular": "Horario y canal del Barça - Real Madrid: dónde ver por TV el Clásico de la Liga Endesa de baloncesto",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-27T05:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004266916/enero-cargado-barca-tres-frentes-pocos-partidos-casa.html"
+      "fecha": "2026-12-27T17:12:49+02:00",
+      "enlace": "https://www.mundodeportivo.com/horarios/baloncesto/20261225/1004266825/horario-canal-ver-tv-barca-real-madrid-basket-liga-endesa.html"
     },
     {
-      "titular": "Nacho Palencia: \"Simeone es lo más grande que le ha pasado al Atlético de Madrid\"",
+      "titular": "105-88: La Laguna Tenerife cierra el año a lo grande ante Bilbao Basket",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T12:26:48+02:00",
-      "enlace": "https://www.marca.com/radio/2026/12/23/nacho-palencia-simeone-grande-le-pasado-atletico-madr-video.html"
+      "fecha": "2026-12-27T17:09:56+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261227/1004267208/105-88-laguna-tenerife-cierra-ano-grande-bilbao-basket.html"
+    },
+    {
+      "titular": "Mapas offline, GPS doble banda o 30 días de batería: qué HAYLOU elegir",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-27T16:50:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261227/1004266064/siempre-corres-mismo-parque-gps-puede-esperar-relojes-haylou-rebajados-segun-entrenes-mkt-alie.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 12,
+    "antiguedad_minima_min": 31,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 5639,
+        "antiguedad_min": 6077,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 137,
+        "items": 136,
         "error": null,
-        "antiguedad_min": 12,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 31,
+        "descartados_por_gancho": 2
       },
       {
         "medio": "Sport",
