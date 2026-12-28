@@ -2,7 +2,7 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "portadas",
-  "generado": "2026-12-28T02:29:30+02:00",
+  "generado": "2026-12-28T09:15:41+02:00",
   "titulares": [
     {
       "titular": "Haaland, el fichaje soñado para el verano",
@@ -41,15 +41,6 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "Laporta sube la nota y roza el excelente en lo deportivo",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-28T01:10:22+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267283/laporta-sube-nota-roza-excelente-deportivo.html"
-    },
-    {
       "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
       "medios": [
         "Marca"
@@ -59,13 +50,22 @@
       "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
     },
     {
-      "titular": "Los socios ficharían un central para este mercado de invierno",
+      "titular": "Laporta sube la nota y roza el excelente en lo deportivo",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-28T01:11:47+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267204/socios-ficharian-central-mercado-invierno.html"
+      "fecha": "2026-12-28T01:10:22+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267283/laporta-sube-nota-roza-excelente-deportivo.html"
+    },
+    {
+      "titular": "Nacho Palencia: \"Simeone es lo más grande que le ha pasado al Atlético de Madrid\"",
+      "medios": [
+        "Marca"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-23T12:26:48+02:00",
+      "enlace": "https://www.marca.com/radio/2026/12/23/nacho-palencia-simeone-grande-le-pasado-atletico-madr-video.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 59,
+    "antiguedad_minima_min": 18,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 6560,
+        "antiguedad_min": 6967,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 140,
+        "items": 136,
         "error": null,
-        "antiguedad_min": 59,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 18,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "Sport",

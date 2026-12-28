@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-28T02:29:25+02:00",
+  "generado": "2026-12-28T09:15:38+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,22 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "Trump afirma que EE UU tiene “la oportunidad de liberar a Cuba” y el presidente Díaz-Canel asegura que no temen una guerra y se defenderán",
+      "titular": "El Rey comienza la ronda de consultas sin acuerdo cerrado entre PP y Vox",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-27T23:47:58+02:00",
-      "enlace": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html"
+      "fecha": "2026-12-28T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-28/el-rey-comienza-la-ronda-de-consultas-sin-acuerdo-cerrado-entre-pp-y-vox.html"
     },
     {
-      "titular": "La maldición de la serie de Harry Potter: llegar demasiado pronto para borrar a los clásicos",
+      "titular": "PP y Vox acelerarán las negociaciones tras la ronda de consultas del Rey",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-28T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261228/11717720/pp-vox-aceleraran-negociaciones-ronda-consultas-rey.html"
+    },
+    {
+      "titular": "«Tenemos que respetar los planes de los abuelos. No digamos 'te llevo a los niños', sino '¿te viene bien que te lleve a los niños?'»",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-28T02:21:03+02:00",
-      "enlace": "https://www.abc.es/play/series/criticas/harry-potter-magia-sobrevivio-generacion-conquistar-20261226163331-nt.html"
+      "fecha": "2026-12-28T09:08:59+02:00",
+      "enlace": "https://www.abc.es/familia/rocio-ramospaul-psicologa-supernanny-navidad-respetar-planes-20261228054500-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -41,32 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "El candidato del movimiento estudiantil arrasa en las elecciones presidenciales de Serbia",
+      "titular": "La izquierda alternativa busca rumbo en plena digestión del golpe electoral",
       "medios": [
-        "El País",
-        "ABC"
+        "El País"
       ],
-      "consenso": 2,
-      "fecha": "2026-12-28T02:07:09+02:00",
-      "enlace": "https://www.abc.es/internacional/candidato-movimiento-estudiantil-vence-claridad-elecciones-presidenciales-20261227215106-nt.html"
+      "consenso": 1,
+      "fecha": "2026-12-28T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-28/la-izquierda-alternativa-busca-rumbo-en-plena-digestion-del-golpe-electoral.html"
     },
     {
-      "titular": "“La carpeta de Catalunya tendrá fórmula propia en el gobierno”",
+      "titular": "Felipe VI, once consultas y tres presidentes",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-27T07:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/politica/20261227/11716006/albiol-carpeta-catalunya-tendra-formula-propia-gobierno.html"
-    },
-    {
-      "titular": "La vivienda encara un 2027 con precios en máximos y una demanda al límite",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-28T02:15:28+02:00",
-      "enlace": "https://www.abc.es/economia/vivienda-encara-2027-marcado-precios-maximos-demanda-20261227015316-nt.html"
+      "fecha": "2026-12-28T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/politica/20261228/11717703/felipe-vi-once-consultas-tres-presidentes.html"
     }
   ],
   "salud": {
@@ -75,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 8,
+    "antiguedad_minima_min": 6,
     "detalle": [
       {
         "medio": "RTVE",
@@ -83,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2393364,
+        "antiguedad_min": 2393770,
         "descartados_por_gancho": 0
       },
       {
@@ -98,18 +97,18 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 124,
+        "items": 130,
         "error": null,
-        "antiguedad_min": 113,
-        "descartados_por_gancho": 8
+        "antiguedad_min": 8,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 126,
+        "items": 104,
         "error": null,
-        "antiguedad_min": 59,
+        "antiguedad_min": 75,
         "descartados_por_gancho": 17
       },
       {
@@ -118,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 8,
+        "antiguedad_min": 6,
         "descartados_por_gancho": 0
       }
     ]
