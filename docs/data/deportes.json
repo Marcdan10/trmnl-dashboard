@@ -1,17 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-28T09:15:41+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-28T20:00:03+02:00",
   "titulares": [
     {
-      "titular": "Haaland, el fichaje soñado para el verano",
+      "titular": "Globe Soccer Awards 2026, en directo",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-28T01:11:10+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267262/haaland-fichaje-sonado-verano.html"
+      "fecha": "2026-12-28T19:25:39+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267281/globe-soccer-awards-2026-directo-sigue-gala-futbol-dubai.html"
+    },
+    {
+      "titular": "Cristiano afirma que su gol 1.000 será \"mejor\" que su primera Champions o Balón de Oro",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-28T19:16:57+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261228/1004267622/cristiano-afirma-gol-1-000-sera-mejor-primera-champions-balon-oro.html"
     },
     {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
@@ -23,15 +32,6 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
     },
     {
-      "titular": "Excelente para Flick y su Barça",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-28T01:30:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267271/excelente-flick-barca.html"
-    },
-    {
       "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T12:38:34+02:00",
-      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
-    },
-    {
-      "titular": "Laporta sube la nota y roza el excelente en lo deportivo",
+      "titular": "Acuerdo para que la Liga F se vea en 66 países de cuatro continentes",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-28T01:10:22+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267283/laporta-sube-nota-roza-excelente-deportivo.html"
+      "fecha": "2026-12-28T19:16:05+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/femenino/20261228/1004267621/acuerdo-liga-f-vea-66-paises-cuatro-continentes.html"
     },
     {
-      "titular": "Nacho Palencia: \"Simeone es lo más grande que le ha pasado al Atlético de Madrid\"",
+      "titular": "Cubarsí se lleva su tercer premio en Dubai",
       "medios": [
-        "Marca"
+        "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T12:26:48+02:00",
-      "enlace": "https://www.marca.com/radio/2026/12/23/nacho-palencia-simeone-grande-le-pasado-atletico-madr-video.html"
+      "fecha": "2026-12-28T19:15:13+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267538/cubarsi-lleva-tercer-premio-dubai.html"
+    },
+    {
+      "titular": "\"Cristiano me explicó lo que significa el Real Madrid, la presión\"",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-28T19:11:06+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261228/1004267619/cristiano-me-explico-significa-real-madrid-presion.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 18,
+    "antiguedad_minima_min": 34,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 6967,
+        "antiguedad_min": 7611,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 136,
+        "items": 144,
         "error": null,
-        "antiguedad_min": 18,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 34,
+        "descartados_por_gancho": 2
       },
       {
         "medio": "Sport",
