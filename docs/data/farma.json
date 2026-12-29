@@ -1,36 +1,9 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-28T20:00:15+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-29T03:41:55+02:00",
   "titulares": [
-    {
-      "titular": "Lorenzo Cotino (AEPD), ante la oleada de ciberataques: \"Las empresas sanitarias deben actuar mucho más rápido\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-28T18:57:17+02:00",
-      "enlace": "https://www.redaccionmedica.com/empresas/20261228/lorenzo-cotino-aepd-ante-la-oleada-de-ciberataques-las-empresas-sanitarias-deben-actuar-mucho-mas-rapido/369297_0.html"
-    },
-    {
-      "titular": "El dilema presupuestario de los fármacos contra la obesidad: por qué solo 7 de 27 países los financian",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-28T18:47:37+02:00",
-      "enlace": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261228/el-dilema-presupuestario-de-los-farmacos-contra-la-obesidad-por-que-solo-paises-financian/369319_0.html"
-    },
-    {
-      "titular": "Hefame transforma el 93% de su flota en vehículos ecológicos",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-28T17:52:31+02:00",
-      "enlace": "https://elglobalfarma.com/farmacia/hefame-flota-ecologica-vehiculos-sostenibles-2026/"
-    },
     {
       "titular": "Más de 90 farmacias rurales de Granada contarán con desfibriladores externos DEA",
       "medios": [
@@ -39,6 +12,24 @@
       "consenso": 1,
       "fecha": "2026-12-28T12:30:00+02:00",
       "enlace": "https://diariofarma.com/2026/12/28/mas-de-90-farmacias-rurales-de-granada-contaran-con-desfibriladores-externos-dea"
+    },
+    {
+      "titular": "Los informes de financiación de fármacos de la CIPM publicados en 2026",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-28T21:13:39+02:00",
+      "enlace": "https://elglobalfarma.com/politica/informes-financiacion-farmacos-cipm-2026/"
+    },
+    {
+      "titular": "Lorenzo Cotino (AEPD), ante la oleada de ciberataques: \"Las empresas sanitarias deben actuar mucho más rápido\"",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-28T18:57:17+02:00",
+      "enlace": "https://www.redaccionmedica.com/empresas/20261228/lorenzo-cotino-aepd-ante-la-oleada-de-ciberataques-las-empresas-sanitarias-deben-actuar-mucho-mas-rapido/369297_0.html"
     },
     {
       "titular": "FARO una iniciativa para conectar hospitales y generar evidencia real en oncología, sin mover datos",
@@ -50,22 +41,31 @@
       "enlace": "https://diariofarma.com/2026/12/28/faro-una-iniciativa-para-conectar-hospitalesy-generar-evidencia-real-en-oncologia-sin-mover-datos"
     },
     {
-      "titular": "Cogabdication: ¿somos mejores ejecutivos o simplemente lo parecemos?",
+      "titular": "Hefame transforma el 93% de su flota en vehículos ecológicos",
       "medios": [
         "El Global"
       ],
       "consenso": 1,
-      "fecha": "2026-12-28T11:39:17+02:00",
-      "enlace": "https://elglobalfarma.com/opinion/editorial/carta-del-editor/cogabdication-somos-mejores-ejecutivos-o-simplemente-lo-parecemos-2/"
+      "fecha": "2026-12-28T17:52:31+02:00",
+      "enlace": "https://elglobalfarma.com/farmacia/hefame-flota-ecologica-vehiculos-sostenibles-2026/"
     },
     {
-      "titular": "La \"preocupación\" de un médico cubano en España por el ataque de EEUU: \"La sanidad está tocando fondo y puede ir a peor\"",
+      "titular": "El recorte de la sanidad universal en 2012 restó 1,5 millones de usuarios al SNS y trastocó el reparto de fondos",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-28T18:45:14+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/internacional/20261228/la-preocupacion-de-un-medico-cubano-en-espana-por-el-ataque-eeuu-sanidad-esta-tocando-fondo-puede-ir-peor/369307_0.html"
+      "fecha": "2026-12-28T16:11:34+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261228/el-recorte-de-la-sanidad-universal-en-resto-millones-usuarios-al-sns-trastoco-el-reparto-fondos/369302_0.html"
+    },
+    {
+      "titular": "Las farmacias rurales de Madrid se incorporan al control de la diabetes con pruebas trimestrales",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-27T16:45:20+02:00",
+      "enlace": "https://diariofarma.com/2026/12/27/las-farmacias-rurales-de-madrid-se-incorporan-al-control-de-la-diabetes-con-pruebas-trimestrales"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 62,
+    "antiguedad_minima_min": 388,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 450,
+        "antiguedad_min": 911,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 127,
+        "antiguedad_min": 388,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 62,
+        "antiguedad_min": 524,
         "descartados_por_gancho": 1
       },
       {
