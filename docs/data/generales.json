@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-29T03:41:43+02:00",
+  "generado": "2026-12-29T10:59:33+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,16 +14,16 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+      "titular": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-29T01:15:51+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html"
+      "fecha": "2026-12-29T06:30:00+02:00",
+      "enlace": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html"
     },
     {
-      "titular": "EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
+      "titular": "“No era una bomba, era la guerra”: EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
       "medios": [
         "La Vanguardia"
       ],
@@ -32,13 +32,13 @@
       "enlace": "https://www.lavanguardia.com/internacional/20261229/11718428/bomba-guerra-ee-uu-bombardea-primera-vez-cuba-triunfo-castrista.html"
     },
     {
-      "titular": "Probamos las Ray Neo GT Max e iO: dos formas de llevar gafas inteligente sin invadir la privacidad de los demás",
+      "titular": "Llega 'La bola negra' a las plataformas: cuándo y dónde se podrá ver la película de Los Javis candidata a los Oscar",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-29T02:43:12+02:00",
-      "enlace": "https://www.abc.es/tecnologia/probamos-ray-neo-max-dos-formas-llevar-20261229011416-nt.html"
+      "fecha": "2026-12-29T10:22:31+02:00",
+      "enlace": "https://www.abc.es/play/cine/noticias/llega-bola-negra-plataformas-espana-cuando-donde-podra-ver-pelicula-javis-20261229070000-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+      "titular": "Ataque de EE UU a Cuba, en vivo | La UE muestra su “preocupación” por el ataque, pero evita condenarlo",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-29T02:35:17+02:00",
-      "enlace": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html"
+      "fecha": "2026-12-29T10:56:50+02:00",
+      "enlace": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html"
     },
     {
-      "titular": "Los cubanos, a la espera del cambio",
+      "titular": "Bahía de Cochinos: cómo JFK tomó con Cuba la peor decisión de su presidencia",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-28T10:53:11+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261228/11717989/cubanos-espera-cambio-eeuu-ataque-cuba.html"
+      "fecha": "2026-12-29T07:24:26+02:00",
+      "enlace": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261229/11718349/bahia-cochinos-como-jfk-tomo-cuba-peor-decision-presidencia.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 58,
+    "antiguedad_minima_min": 2,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2394876,
+        "antiguedad_min": 2395314,
         "descartados_por_gancho": 0
       },
       {
@@ -97,19 +97,19 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 143,
+        "items": 135,
         "error": null,
-        "antiguedad_min": 66,
-        "descartados_por_gancho": 4
+        "antiguedad_min": 2,
+        "descartados_por_gancho": 10
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 126,
+        "items": 99,
         "error": null,
-        "antiguedad_min": 131,
-        "descartados_por_gancho": 18
+        "antiguedad_min": 18,
+        "descartados_por_gancho": 21
       },
       {
         "medio": "ABC",
@@ -117,7 +117,7 @@
         "ok": true,
         "items": 24,
         "error": null,
-        "antiguedad_min": 58,
+        "antiguedad_min": 37,
         "descartados_por_gancho": 1
       }
     ]
