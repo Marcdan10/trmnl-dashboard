@@ -2,61 +2,62 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "ultimas",
-  "generado": "2026-12-30T13:01:29+02:00",
+  "generado": "2026-12-30T20:37:13+02:00",
   "titulares": [
     {
-      "titular": "Vendida la antigua mansión de Florida de Céline Dion por 12 millones de euros",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T12:44:41+02:00",
-      "enlace": "https://www.abc.es/summum/living/casas/vendida-antigua-mansion-florida-celine-dion-millones-20261230083931-nt.html"
-    },
-    {
-      "titular": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
+      "titular": "Novak Djokovic - Lorenzo Musetti, en directo, la final del Six Kings Slam | Comienza la final",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T12:43:51+02:00",
-      "enlace": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html"
+      "fecha": "2026-12-30T20:32:23+02:00",
+      "enlace": "https://elpais.com/deportes/tenis/2026-12-30/carlos-alcaraz-alexander-zverev-en-directo-el-partido-del-six-kings-slam.html"
     },
     {
-      "titular": "La madre de Seth Rogen defiende al actor después de que Joyce Carol Oates lo llamase “poco atractivo”: “¡No eres una buena persona!”",
-      "medios": [
-        "El País"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T12:43:41+02:00",
-      "enlace": "https://elpais.com/gente/2026-12-30/la-madre-de-seth-rogen-defiende-al-actor-despues-de-que-joyce-carol-oates-lo-llamase-poco-atractivo-no-eres-una-buena-persona.html"
-    },
-    {
-      "titular": "Cómo conseguir que perros y gatos disfruten de la Navidad",
+      "titular": "El PSOE-A se prepara para un escenario sin Montero: «No aguanta otra campaña»",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T12:39:22+02:00",
-      "enlace": "https://www.abc.es/bienestar/perros-gatos-pueden-disfrutar-fiestas-20261230010710-nt.html"
+      "fecha": "2026-12-30T20:09:55+02:00",
+      "enlace": "https://www.abc.es/espana/andalucia/psoe-andaluz-prepara-escenario-maria-jesus-montero-20261230070717-nts.html"
     },
     {
-      "titular": "Barcelona se prepara para despedir el año con un dispositivo especial",
+      "titular": "Netanyahu rechaza abandonar la residencia destinada al nuevo primer ministro Eisenkot",
+      "medios": [
+        "El País",
+        "ABC"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-30T19:59:59+02:00",
+      "enlace": "https://www.abc.es/internacional/netanyahu-rechaza-abandonar-residencia-destinada-nuevo-primer-20261230185959-nt.html"
+    },
+    {
+      "titular": "Polonia y Rumanía, primeros objetivos de Rusia en caso de conflicto con la OTAN",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-30T19:58:38+02:00",
+      "enlace": "https://www.abc.es/internacional/rusia-amenaza-atacar-primero-polonia-rumania-conflicto-20261230111248-nt.html"
+    },
+    {
+      "titular": "Consumo amplía la alerta sobre semillas tóxicas a más marcas de pimientas",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T12:22:44+02:00",
-      "enlace": "https://www.lavanguardia.com/local/barcelona/20261230/11719359/barcelona-prepara-despedir-ano-dispositivo-especial.html"
+      "fecha": "2026-12-30T19:25:31+02:00",
+      "enlace": "https://www.lavanguardia.com/vida/20261230/11719763/consumo-amplia-alerta-sobre-semillas-toxicas-mas-marcas-sazonadores-pimientas.html"
     },
     {
-      "titular": "Incautadas seis toneladas de hachís en “guarderías” en una operación contra el narcotráfico en Almería",
+      "titular": "Detectados otros 13 casos de peste porcina en Collserola",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T12:13:56+02:00",
-      "enlace": "https://www.lavanguardia.com/sucesos/20261230/11719360/hachis-almeria-incautadas-toneladas-guarderias-narcotrafico.html"
+      "fecha": "2026-12-30T19:01:02+02:00",
+      "enlace": "https://www.lavanguardia.com/vida/20261230/11719750/detectados-otros-13-casos-peste-porcina-collserola.html"
     },
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -74,7 +75,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 16,
+    "antiguedad_minima_min": 4,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +83,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2396876,
+        "antiguedad_min": 2397332,
         "descartados_por_gancho": 0
       },
       {
@@ -90,26 +91,26 @@
         "url": "https://efe.com/feed/",
         "ok": false,
         "items": 0,
-        "error": "HTTP 429",
+        "error": "HTTP 500",
         "antiguedad_min": null
       },
       {
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 139,
+        "items": 142,
         "error": null,
-        "antiguedad_min": 17,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 4,
+        "descartados_por_gancho": 7
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 110,
+        "items": 125,
         "error": null,
-        "antiguedad_min": 38,
-        "descartados_por_gancho": 19
+        "antiguedad_min": 71,
+        "descartados_por_gancho": 16
       },
       {
         "medio": "ABC",
@@ -117,7 +118,7 @@
         "ok": true,
         "items": 24,
         "error": null,
-        "antiguedad_min": 16,
+        "antiguedad_min": 27,
         "descartados_por_gancho": 1
       }
     ]
