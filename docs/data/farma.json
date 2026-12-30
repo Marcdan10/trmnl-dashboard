@@ -1,9 +1,36 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "portadas",
-  "generado": "2026-12-30T05:11:47+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-30T13:01:41+02:00",
   "titulares": [
+    {
+      "titular": "La UE vacía la 'zona roja' de dermatosis nodular en España y levanta restricciones por brote",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-30T12:55:14+02:00",
+      "enlace": "https://www.redaccionmedica.com/salud-animal/20261230/la-ue-vacia-la-zona-roja-de-dermatosis-nodular-en-espana-levanta-restricciones-por-brote/369436_0.html"
+    },
+    {
+      "titular": "Galicia da luz verde a la OPE de 2026 del Sergas con 1.647 plazas",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-30T12:45:06+02:00",
+      "enlace": "https://www.redaccionmedica.com/autonomias/galicia/20261230/galicia-da-luz-verde-la-ope-de-del-sergas-con-plazas/369428_0.html"
+    },
+    {
+      "titular": "Oncología sigue en cabeza como el área con más IPT elaborados por la AEMPS en 2026",
+      "medios": [
+        "El Global"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-30T10:07:53+02:00",
+      "enlace": "https://elglobalfarma.com/politica/oncologia-cabeza-area-ipt-aemps-2026/"
+    },
     {
       "titular": "C. Valenciana destina más de 44 millones al copago farmacéutico y ortoprotésico en 2027",
       "medios": [
@@ -12,24 +39,6 @@
       "consenso": 1,
       "fecha": "2026-12-29T23:06:06+02:00",
       "enlace": "https://diariofarma.com/2026/12/29/c-valenciana-aprueba-mas-de-44-millones-para-el-copago-farmaceutico-y-ortoprotesico-en-2027"
-    },
-    {
-      "titular": "Estos son los 46 medicamentos financiados por la CIPM en 2026",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-29T16:46:12+02:00",
-      "enlace": "https://elglobalfarma.com/politica/medicamentos-financiados-cipm-2026/"
-    },
-    {
-      "titular": "El cálculo imposible sobre el coste de la lista de espera: \"Es necesario cruzar los registros\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-29T18:44:44+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261229/el-calculo-imposible-sobre-el-coste-de-la-lista-espera-es-necesario-cruzar-los-registros/368617_0.html"
     },
     {
       "titular": "El nuevo reglamento europeo de fármacos críticos exigirá criterios de resiliencia en compras",
@@ -41,31 +50,22 @@
       "enlace": "https://diariofarma.com/2026/12/29/el-nuevo-reglamento-europeo-de-farmacos-criticos-exigira-criterios-de-resiliencia-en-compras"
     },
     {
-      "titular": "Valencia autoriza un contrato de suministro de medicamentos para los centros de la sanidad valenciana",
+      "titular": "Estos son los 46 medicamentos financiados por la CIPM en 2026",
       "medios": [
         "El Global"
       ],
       "consenso": 1,
-      "fecha": "2026-12-29T15:20:41+02:00",
-      "enlace": "https://elglobalfarma.com/politica/consell-contrato-suministro-epoetinas-ingesa/"
+      "fecha": "2026-12-29T16:46:12+02:00",
+      "enlace": "https://elglobalfarma.com/politica/medicamentos-financiados-cipm-2026/"
     },
     {
-      "titular": "¿Gestión de cuidados o intrusismo encubierto? El peligroso atajo de la Enfermería de Práctica Avanzada",
+      "titular": "Atención Primaria reclama un estatuto médico común con condiciones específicas para Medicina de Familia",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-29T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/opinion/20261229/gestion-de-cuidados-intrusismo-encubierto-el-peligroso-atajo-la-enfermeria-practica-avanzada/369039_12.html"
-    },
-    {
-      "titular": "La Aemps lanza una web sobre los kits de autotoma de muestras",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-29T20:44:03+02:00",
-      "enlace": "https://diariofarma.com/2026/12/29/la-aemps-lanza-una-una-web-sobre-los-kits-de-autotoma-de-muestras"
+      "fecha": "2026-12-30T12:11:51+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261230/atencion-primaria-reclama-un-estatuto-medico-comun-con-condiciones-especificas-para-medicina-de-familia/369400_0.html"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 365,
+    "antiguedad_minima_min": 6,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 365,
+        "antiguedad_min": 835,
         "descartados_por_gancho": 0
       },
       {
@@ -94,17 +94,17 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 745,
+        "antiguedad_min": 173,
         "descartados_por_gancho": 0
       },
       {
         "medio": "Redacción Médica",
         "url": "https://www.redaccionmedica.com/rss/",
         "ok": true,
-        "items": 29,
+        "items": 30,
         "error": null,
-        "antiguedad_min": 574,
-        "descartados_por_gancho": 1
+        "antiguedad_min": 6,
+        "descartados_por_gancho": 0
       },
       {
         "medio": "PMFarma",

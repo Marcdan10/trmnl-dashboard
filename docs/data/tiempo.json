@@ -1,74 +1,10 @@
 {
   "ciudad": "Barcelona",
-  "generado": "2026-12-30T03:11:47",
+  "generado": "2026-12-30T11:01:41",
   "horas": [
     {
-      "hora": "04",
-      "temp": 11,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "05",
-      "temp": 11,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "06",
-      "temp": 10,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "luna"
-    },
-    {
-      "hora": "07",
-      "temp": 10,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "08",
-      "temp": 10,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "09",
-      "temp": 10,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "10",
-      "temp": 10,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
-      "hora": "11",
-      "temp": 12,
-      "prob": 0,
-      "mm": 0,
-      "mostrar_prob": false,
-      "icono": "nube"
-    },
-    {
       "hora": "12",
-      "temp": 13,
+      "temp": 12,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -97,14 +33,78 @@
       "mm": 0,
       "mostrar_prob": false,
       "icono": "nube"
+    },
+    {
+      "hora": "16",
+      "temp": 15,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "17",
+      "temp": 14,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "18",
+      "temp": 14,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "19",
+      "temp": 13,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "20",
+      "temp": 13,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "21",
+      "temp": 12,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "luna"
+    },
+    {
+      "hora": "22",
+      "temp": 11,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
+    },
+    {
+      "hora": "23",
+      "temp": 11,
+      "prob": 0,
+      "mm": 0,
+      "mostrar_prob": false,
+      "icono": "nube"
     }
   ],
   "dias": [
     {
       "etiqueta": "jue 31",
       "max": 14,
-      "min": 10,
-      "prob": 5,
+      "min": 9,
+      "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
       "destacar": false,
@@ -112,8 +112,8 @@
     },
     {
       "etiqueta": "vie 1",
-      "max": 13,
-      "min": 8,
+      "max": 14,
+      "min": 7,
       "prob": 0,
       "mm": 0,
       "mostrar_prob": false,
@@ -124,7 +124,7 @@
       "etiqueta": "sáb 2",
       "max": 18,
       "min": 12,
-      "prob": 8,
+      "prob": 9,
       "mm": 0,
       "mostrar_prob": false,
       "destacar": false,
@@ -132,29 +132,29 @@
     },
     {
       "etiqueta": "dom 3",
-      "max": 15,
-      "min": 11,
-      "prob": 12,
-      "mm": 0.6,
+      "max": 13,
+      "min": 9,
+      "prob": 25,
+      "mm": 0,
       "mostrar_prob": true,
       "destacar": false,
       "icono": "nube"
     },
     {
       "etiqueta": "lun 4",
-      "max": 11,
+      "max": 13,
       "min": 6,
-      "prob": 15,
-      "mm": 0.3,
+      "prob": 17,
+      "mm": 0,
       "mostrar_prob": true,
       "destacar": false,
-      "icono": "lluvia"
+      "icono": "nube"
     },
     {
       "etiqueta": "mar 5",
-      "max": 20,
+      "max": 18,
       "min": 6,
-      "prob": 4,
+      "prob": 1,
       "mm": 0,
       "mostrar_prob": false,
       "destacar": false,
@@ -162,9 +162,9 @@
     },
     {
       "etiqueta": "mié 6",
-      "max": 16,
-      "min": 6,
-      "prob": 1,
+      "max": 14,
+      "min": 4,
+      "prob": 2,
       "mm": 0,
       "mostrar_prob": false,
       "destacar": false,
