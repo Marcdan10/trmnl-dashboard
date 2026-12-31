@@ -2,7 +2,7 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "portadas",
-  "generado": "2026-12-31T02:15:08+02:00",
+  "generado": "2026-12-31T08:59:40+02:00",
   "titulares": [
     {
       "titular": "Este jueves, reunión por Sekulic, cuyo futuro como entrenador del Barça pinta mal",
@@ -14,15 +14,6 @@
       "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261231/1004268536/jueves-reunion-sekulic-cuyo-futuro-entrenador-barca-pinta-mal.html"
     },
     {
-      "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
-      "medios": [
-        "Marca"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-23T13:08:41+02:00",
-      "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
-    },
-    {
       "titular": "101-75: Vergonzosa derrota del Barça en Estambul y el futuro de Sekulic, en el aire",
       "medios": [
         "Mundo Deportivo"
@@ -32,40 +23,50 @@
       "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261230/1004268446/cronica-anadolu-efes-barca.html"
     },
     {
-      "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
+      "titular": "Quesos El Hidalgo Manzanares saca el sexto billete para la Copa de España de S. M. El Rey",
       "medios": [
         "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T12:45:45+02:00",
-      "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
+      "fecha": "2026-12-31T00:36:56+02:00",
+      "enlace": "https://www.marca.com/futbol/futbol-sala/primera-division/2026/12/30/quesos-hidalgo-manzanares-saca-sexto-billete-copa-espana-s-m-rey.html"
     },
     {
-      "titular": "Prudencia con Joan Garcia: apunta a decisión de última hora",
+      "titular": "Muere Carlos Robles, actor de series como ‘Águila Roja’ o ‘El Internado’, a los 46 años",
+      "medios": [
+        "Marca",
+        "Mundo Deportivo"
+      ],
+      "consenso": 2,
+      "fecha": "2026-12-30T14:54:28+02:00",
+      "enlace": "https://www.marca.com/tiramillas/series/2026/12/30/muere-carlos-robles-actor-series-aguila-roja-internado-46-anos.html"
+    },
+    {
+      "titular": "Rybakina: \"Convertirme en número 1 del mundo era uno de mis grandes objetivos\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T18:40:51+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268415/prudencia-joan-garcia-apunta-decision-ultima-hora.html"
+      "fecha": "2026-12-31T07:15:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/tenis/20261231/1004266794/entrevista-rybakina.html"
     },
     {
-      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
+      "titular": "La fuerza del deporte femenino",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-31T08:00:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/opinion/20261231/1004268497/fuerza-deporte-femenino.html"
+    },
+    {
+      "titular": "El Arbeloa más espartano: \"Soy un luchador...\"",
       "medios": [
         "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-23T12:38:34+02:00",
-      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
-    },
-    {
-      "titular": "La única oferta seria por Balde para enero no fue del Liverpool",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T07:00:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268181/unica-oferta-seria-balde-enero-no-liverpool.html"
+      "fecha": "2026-12-31T00:29:22+02:00",
+      "enlace": "https://www.marca.com/futbol/premier-league/2026/12/30/arbeloa-luchador-estare-listo-proxima-batalla.html"
     }
   ],
   "salud": {
@@ -75,16 +76,16 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 16,
+    "antiguedad_minima_min": 49,
     "detalle": [
       {
         "medio": "Marca",
         "url": "https://e00-marca.uecdn.es/rss/portada.xml",
         "ok": true,
-        "items": 68,
+        "items": 58,
         "error": null,
-        "antiguedad_min": 10866,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 502,
+        "descartados_por_gancho": 19
       },
       {
         "medio": "AS",
@@ -99,10 +100,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 136,
+        "items": 134,
         "error": null,
-        "antiguedad_min": 16,
-        "descartados_por_gancho": 2
+        "antiguedad_min": 49,
+        "descartados_por_gancho": 3
       },
       {
         "medio": "Sport",

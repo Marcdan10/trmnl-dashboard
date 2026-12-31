@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2026-12-31T02:15:03+02:00",
+  "generado": "2026-12-31T08:59:34+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,31 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "Díaz-Canel asegura que Cuba no va a “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+      "titular": "2026 cierra con un calentamiento récord mientras se diluye la lucha climática internacional",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T17:30:36+02:00",
-      "enlace": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html"
+      "fecha": "2026-12-31T06:30:00+02:00",
+      "enlace": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/2026-cierra-con-un-calentamiento-record-mientras-se-diluye-la-lucha-climatica-internacional.html"
     },
     {
-      "titular": "El juez envía a prisión al hacker chino sospechoso del ciberataque contra la DGT",
+      "titular": "La IA impulsa la oleada de ciberataques por parte de hackers inexpertos",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T08:36:52+02:00",
-      "enlace": "https://www.lavanguardia.com/vida/20261230/11719268/detenido-barcelona-sospechoso-ciberataque-dgt.html"
+      "fecha": "2026-12-31T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/vida/20261231/11719729/ciberataques-herramientas-ia-explotan-atacantes-conocimientos-limitados.html"
     },
     {
-      "titular": "El Barça de Sekulic muere en Estambul",
+      "titular": "Recorrido de la San Silvestre Vallecana",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T02:04:05+02:00",
-      "enlace": "https://www.abc.es/deportes/baloncesto/barca-sekulic-muere-estambul-20261230202304-nt.html"
+      "fecha": "2026-12-31T08:40:17+02:00",
+      "enlace": "https://www.abc.es/espana/madrid/recorrido-san-silvestre-vallecana-2026-kilometro-kilometro-20261231040000-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+      "titular": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T08:51:40+02:00",
-      "enlace": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html"
+      "fecha": "2026-12-31T06:30:01+02:00",
+      "enlace": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html"
     },
     {
-      "titular": "Quién es el hacker de la DGT: un estudiante con nociones de informática",
+      "titular": "EE.UU. pide acelerar el remplazo de sistemas de cifrado ante los avances de la IA",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T14:43:37+02:00",
-      "enlace": "https://www.lavanguardia.com/vida/20261230/11719542/estudiante-21-anos-conocimientos-basicos-informatica-hackeo-dgt.html"
+      "fecha": "2026-12-31T07:20:37+02:00",
+      "enlace": "https://www.lavanguardia.com/vida/20261231/11720044/inteligencia-artificial-sistemas-riesgo-cifrado-poscuantico.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 10,
+    "antiguedad_minima_min": 19,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2397670,
+        "antiguedad_min": 2398074,
         "descartados_por_gancho": 0
       },
       {
@@ -99,8 +99,8 @@
         "ok": true,
         "items": 143,
         "error": null,
-        "antiguedad_min": 97,
-        "descartados_por_gancho": 7
+        "antiguedad_min": 39,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
@@ -108,8 +108,8 @@
         "ok": true,
         "items": 122,
         "error": null,
-        "antiguedad_min": 45,
-        "descartados_por_gancho": 15
+        "antiguedad_min": 60,
+        "descartados_por_gancho": 17
       },
       {
         "medio": "ABC",
@@ -117,7 +117,7 @@
         "ok": true,
         "items": 25,
         "error": null,
-        "antiguedad_min": 10,
+        "antiguedad_min": 19,
         "descartados_por_gancho": 0
       }
     ]
