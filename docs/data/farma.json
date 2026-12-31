@@ -1,9 +1,36 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "portadas",
-  "generado": "2026-12-31T08:59:46+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-31T17:10:08+02:00",
   "titulares": [
+    {
+      "titular": "Atención Primaria respira con la propuesta de derivación de tareas administrativas: \"Todo el mundo gana\"",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-31T16:14:54+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261231/atencion-primaria-respira-con-la-propuesta-de-derivacion-tareas-administrativas-todo-el-mundo-gana/369506_0.html"
+    },
+    {
+      "titular": "El consumo de antibióticos varía hasta 4,5 veces según el grupo y la zona básica de salud",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-31T15:27:53+02:00",
+      "enlace": "https://diariofarma.com/2026/12/31/el-consumo-de-antibioticos-varia-hasta-45-veces-segun-el-grupo-y-la-zona-basica-de-salud"
+    },
+    {
+      "titular": "¿Y si la pérdida de fuerza en la vejez empezara en el cerebro y no en el músculo?",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-31T15:19:15+02:00",
+      "enlace": "https://www.redaccionmedica.com/longevidad/20261231/si-la-perdida-de-fuerza-en-vejez-empezara-el-cerebro-no-musculo/369386_0.html"
+    },
     {
       "titular": "La escalada gripal impulsa los ingresos por infección grave al final de diciembre",
       "medios": [
@@ -23,24 +50,6 @@
       "enlace": "https://elglobalfarma.com/industria/cipm-calendario-2027-consulta-fecha-reuniones/"
     },
     {
-      "titular": "'In memoriam' de la sanidad 2026: profesionales que nos han dejado este año",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261231/in-memoriam-de-la-sanidad-profesionales-que-nos-han-dejado-este-ano/369121_0.html"
-    },
-    {
-      "titular": "C. Valenciana: Los PAC dispensarán medicación en pueblos cuya farmacia quede exenta de guardia",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T19:23:16+02:00",
-      "enlace": "https://diariofarma.com/2026/12/30/c-valenciana-los-pac-dispensaran-medicacion-urgente-en-pueblos-cuya-farmacia-quede-exenta-de-guardia"
-    },
-    {
       "titular": "Los hitos que han marcado la transformación de la Farmacia este 2026",
       "medios": [
         "El Global"
@@ -50,22 +59,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/hitos-marcado-transformacion-farmacia-2026/"
     },
     {
-      "titular": "Un director de hospital percibe hasta 22.000 euros más en Bilbao que en Málaga",
+      "titular": "Rebelión veterinaria contra las agresiones: \"Lo malo de verdad viene cuando te ponen una navaja en la mesa\"",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T06:05:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/empleo/20261231/un-director-de-hospital-percibe-hasta-euros-mas-en-bilbao-que-malaga/369135_0.html"
-    },
-    {
-      "titular": "Europa baja el peso administrativo en cosméticos y redefine los plazos de transición",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T17:53:02+02:00",
-      "enlace": "https://diariofarma.com/2026/12/30/bruselas-reduce-la-carga-administrativa-en-cosmeticos-y-redefine-los-plazos-de-transicion"
+      "fecha": "2026-12-31T15:15:52+02:00",
+      "enlace": "https://www.redaccionmedica.com/salud-animal/20261231/rebelion-veterinaria-contra-las-agresiones-lo-malo-de-verdad-viene-cuando-te-ponen-una-navaja-en-la-mesa/369312_0.html"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 174,
+    "antiguedad_minima_min": 55,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 783,
+        "antiguedad_min": 102,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 846,
+        "antiguedad_min": 1336,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 174,
+        "antiguedad_min": 55,
         "descartados_por_gancho": 1
       },
       {

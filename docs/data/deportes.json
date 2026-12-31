@@ -1,26 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2026-12-31T08:59:40+02:00",
+  "modo": "ultimas",
+  "generado": "2026-12-31T17:10:02+02:00",
   "titulares": [
     {
-      "titular": "Este jueves, reunión por Sekulic, cuyo futuro como entrenador del Barça pinta mal",
+      "titular": "Pila para 10 años, resistencia 100 m y acero dorado: 3 relojes Casio retro para olvidar el smartwatch",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T01:15:43+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261231/1004268536/jueves-reunion-sekulic-cuyo-futuro-entrenador-barca-pinta-mal.html"
+      "fecha": "2026-12-31T17:00:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/elrecomendador/ofertas/20261231/1004267422/toque-retro-falta-look-basico-relojes-digitales-casio-poco-36-euros-mkt-alie.html"
     },
     {
-      "titular": "101-75: Vergonzosa derrota del Barça en Estambul y el futuro de Sekulic, en el aire",
+      "titular": "Courtois rebaja la alarma: \"Un susto pero nada serio\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T21:26:46+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261230/1004268446/cronica-anadolu-efes-barca.html"
+      "fecha": "2026-12-31T16:51:33+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268707/courtois-rebaja-alarma-susto-serio.html"
     },
     {
       "titular": "Quesos El Hidalgo Manzanares saca el sexto billete para la Copa de España de S. M. El Rey",
@@ -32,34 +32,6 @@
       "enlace": "https://www.marca.com/futbol/futbol-sala/primera-division/2026/12/30/quesos-hidalgo-manzanares-saca-sexto-billete-copa-espana-s-m-rey.html"
     },
     {
-      "titular": "Muere Carlos Robles, actor de series como ‘Águila Roja’ o ‘El Internado’, a los 46 años",
-      "medios": [
-        "Marca",
-        "Mundo Deportivo"
-      ],
-      "consenso": 2,
-      "fecha": "2026-12-30T14:54:28+02:00",
-      "enlace": "https://www.marca.com/tiramillas/series/2026/12/30/muere-carlos-robles-actor-series-aguila-roja-internado-46-anos.html"
-    },
-    {
-      "titular": "Rybakina: \"Convertirme en número 1 del mundo era uno de mis grandes objetivos\"",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T07:15:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/tenis/20261231/1004266794/entrevista-rybakina.html"
-    },
-    {
-      "titular": "La fuerza del deporte femenino",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T08:00:00+02:00",
-      "enlace": "https://www.mundodeportivo.com/opinion/20261231/1004268497/fuerza-deporte-femenino.html"
-    },
-    {
       "titular": "El Arbeloa más espartano: \"Soy un luchador...\"",
       "medios": [
         "Marca"
@@ -67,6 +39,33 @@
       "consenso": 1,
       "fecha": "2026-12-31T00:29:22+02:00",
       "enlace": "https://www.marca.com/futbol/premier-league/2026/12/30/arbeloa-luchador-estare-listo-proxima-batalla.html"
+    },
+    {
+      "titular": "Imanol Alguacil sigue apretando por Hinojo, también tentado por Arabia",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-31T16:51:11+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261231/1004268706/imanol-alguacil-sigue-apretando-hinojo-tentado-arabia.html"
+    },
+    {
+      "titular": "Claudi Martí hace balance del 2026 del Club Natació Sabadell",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-31T16:50:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/natacion/20261231/1004268705/claudi-marti-balance-2026-club-natacio-sabadell.html"
+    },
+    {
+      "titular": "La motivación de Lamine y Fermín en el derbi",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-31T16:36:26+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268702/motivacion-lamine-fermin-derbi.html"
     }
   ],
   "salud": {
@@ -76,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 49,
+    "antiguedad_minima_min": 10,
     "detalle": [
       {
         "medio": "Marca",
@@ -84,7 +83,7 @@
         "ok": true,
         "items": 58,
         "error": null,
-        "antiguedad_min": 502,
+        "antiguedad_min": 993,
         "descartados_por_gancho": 19
       },
       {
@@ -100,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 134,
+        "items": 152,
         "error": null,
-        "antiguedad_min": 49,
-        "descartados_por_gancho": 3
+        "antiguedad_min": 10,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",
