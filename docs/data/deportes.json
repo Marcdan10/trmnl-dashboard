@@ -1,26 +1,17 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "ultimas",
-  "generado": "2026-12-30T20:37:19+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-31T02:15:08+02:00",
   "titulares": [
     {
-      "titular": "Benjamín Noval, la joya del ciclismo español, debutará en el ciclismo profesional en la Volta a la Comunitat Valenciana",
+      "titular": "Este jueves, reunión por Sekulic, cuyo futuro como entrenador del Barça pinta mal",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T20:22:04+02:00",
-      "enlace": "https://www.mundodeportivo.com/ciclismo/20261230/1004268462/oficial-benjamin-noval-joya-ciclismo-espanol-debutara-ciclismo-profesional-volta-comunitat-valenciana-entrenando-muchas-ganas.html"
-    },
-    {
-      "titular": "El Gobierno concederá ayudas de hasta 600 euros por vehículo a los conductores profesionales",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T20:21:06+02:00",
-      "enlace": "https://www.mundodeportivo.com/actualidad/20261230/1004268441/oficial-gobierno-cambia-normas-partir-1-febrero-2027-concedera-ayudas-600-euros-vehiculo-conductores-profesionales-finanzas-cmt-dct.html"
+      "fecha": "2026-12-31T01:15:43+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261231/1004268536/jueves-reunion-sekulic-cuyo-futuro-entrenador-barca-pinta-mal.html"
     },
     {
       "titular": "Rodri: \"Vengo a dar un empujón que sirva para ganar la Champions que se le resiste al Barça\"",
@@ -32,6 +23,15 @@
       "enlace": "https://www.marca.com/futbol/barcelona/2026/12/23/rodri-vengo-dar-empujon-sirva-ganar-champions-le-resiste-barca.html"
     },
     {
+      "titular": "101-75: Vergonzosa derrota del Barça en Estambul y el futuro de Sekulic, en el aire",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-30T21:26:46+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261230/1004268446/cronica-anadolu-efes-barca.html"
+    },
+    {
       "titular": "Feijóo, a las preguntas sobre si habrá pacto de Gobierno entre PP y Vox: \"Esto es muy importante\"",
       "medios": [
         "Marca"
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/tiramillas/politica/2026/12/23/postura-feijoo-preguntas-sobre-habra-pacto-gobierno-pp-vox-esto-importante.html"
     },
     {
-      "titular": "El 'Huracán Alcaraz' arrasa en 49 minutos a Zverev, el nº 1 mundial, tras una reacción de genio",
+      "titular": "Prudencia con Joan Garcia: apunta a decisión de última hora",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T20:05:17+02:00",
-      "enlace": "https://www.mundodeportivo.com/tenis/20261230/1004268458/reaccion-genio-alcaraz-liquidar-49-minutos-zverev-no-1-mundial.html"
+      "fecha": "2026-12-30T18:40:51+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268415/prudencia-joan-garcia-apunta-decision-ultima-hora.html"
     },
     {
-      "titular": "Anadolu Efes - Barça, en directo",
+      "titular": "La modelo vetada aviva los rumores sobre la infidelidad del tenista Taylor Fritz con una publicación eliminada",
       "medios": [
-        "Mundo Deportivo"
+        "Marca"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T20:02:58+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/euroliga/20261230/1004267527/anadolu-efes-barca-directo-euroliga-baloncesto.html"
+      "fecha": "2026-12-23T12:38:34+02:00",
+      "enlace": "https://www.marca.com/tenis/2026/12/23/morgan-riddle-aviva-rumores-sobre-infidelidad-tenista-taylor-fritz-publicacion-eliminada-video.html"
     },
     {
-      "titular": "Intensa sesión en la vuelta al trabajo del Real Madrid",
+      "titular": "La única oferta seria por Balde para enero no fue del Liverpool",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T20:02:49+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261230/1004268457/intensa-sesion-vuelta-trabajo-real-madrid.html"
+      "fecha": "2026-12-30T07:00:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268181/unica-oferta-seria-balde-enero-no-liverpool.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 15,
+    "antiguedad_minima_min": 16,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 68,
         "error": null,
-        "antiguedad_min": 10528,
+        "antiguedad_min": 10866,
         "descartados_por_gancho": 7
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 134,
+        "items": 136,
         "error": null,
-        "antiguedad_min": 15,
-        "descartados_por_gancho": 4
+        "antiguedad_min": 16,
+        "descartados_por_gancho": 2
       },
       {
         "medio": "Sport",

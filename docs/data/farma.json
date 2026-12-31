@@ -1,8 +1,8 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-30T20:37:26+02:00",
+  "modo": "portadas",
+  "generado": "2026-12-31T02:15:15+02:00",
   "titulares": [
     {
       "titular": "La escalada gripal impulsa los ingresos por infección grave al final de diciembre",
@@ -14,22 +14,22 @@
       "enlace": "https://diariofarma.com/2026/12/30/la-escalada-gripal-impulsa-los-ingresos-por-infeccion-grave-al-final-de-diciembre"
     },
     {
-      "titular": "Psiquiatría tilda de \"torpe\" la resolución sobre internamientos involuntarios pero descarta cambios en la práctica clínica",
+      "titular": "La CIPM ya tiene calendario para 2027: consulta aquí la fecha de las reuniones",
       "medios": [
-        "Redacción Médica"
+        "El Global"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T19:55:19+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261230/psiquiatria-tilda-de-torpe-la-resolucion-sobre-internamientos-involuntarios-pero-descarta-cambios-en-practica-clinica/369487_0.html"
+      "fecha": "2026-12-30T18:53:37+02:00",
+      "enlace": "https://elglobalfarma.com/industria/cipm-calendario-2027-consulta-fecha-reuniones/"
     },
     {
-      "titular": "Enfermería expresa su \"profunda preocupación\" por la falta de regulación de la Práctica Avanzada",
+      "titular": "El Clínic se juega en 2027 el futuro europeo de su CAR-T: no puede retrasar más el ensayo",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T19:34:20+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/enfermeria/20261230/enfermeria-expresa-su-profunda-preocupacion-por-la-falta-de-regulacion-practica-avanzada/369489_0.html"
+      "fecha": "2026-12-30T18:57:50+02:00",
+      "enlace": "https://www.redaccionmedica.com/autonomias/catalunya/20261230/el-clinic-se-juega-en-el-futuro-europeo-de-su-car-t-no-puede-retrasar-mas-ensayo/369096_0.html"
     },
     {
       "titular": "C. Valenciana: Los PAC dispensarán medicación en pueblos cuya farmacia quede exenta de guardia",
@@ -41,15 +41,6 @@
       "enlace": "https://diariofarma.com/2026/12/30/c-valenciana-los-pac-dispensaran-medicacion-urgente-en-pueblos-cuya-farmacia-quede-exenta-de-guardia"
     },
     {
-      "titular": "La CIPM ya tiene calendario para 2027: consulta aquí la fecha de las reuniones",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T18:53:37+02:00",
-      "enlace": "https://elglobalfarma.com/industria/cipm-calendario-2027-consulta-fecha-reuniones/"
-    },
-    {
       "titular": "Los hitos que han marcado la transformación de la Farmacia este 2026",
       "medios": [
         "El Global"
@@ -59,13 +50,22 @@
       "enlace": "https://elglobalfarma.com/farmacia/hitos-marcado-transformacion-farmacia-2026/"
     },
     {
-      "titular": "Consumo detecta más pimienta contaminada y amplía el número de marcas afectadas por la alerta sanitaria",
+      "titular": "Las tres víctimas de los eventos adversos de las profesiones sanitarias",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T19:11:32+02:00",
-      "enlace": "https://www.redaccionmedica.com/actualidad/20261230/consumo-detecta-mas-pimienta-contaminada-amplia-el-numero-de-marcas-afectadas-por-la-alerta-sanitaria/369425_0.html"
+      "fecha": "2026-12-30T13:21:53+02:00",
+      "enlace": "https://www.redaccionmedica.com/opinion/20261230/las-tres-victimas-de-los-eventos-adversos-las-profesiones-sanitarias/369422_12.html"
+    },
+    {
+      "titular": "Europa baja el peso administrativo en cosméticos y redefine los plazos de transición",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-30T17:53:02+02:00",
+      "enlace": "https://diariofarma.com/2026/12/30/bruselas-reduce-la-carga-administrativa-en-cosmeticos-y-redefine-los-plazos-de-transicion"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 40,
+    "antiguedad_minima_min": 378,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 40,
+        "antiguedad_min": 378,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 103,
+        "antiguedad_min": 441,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 30,
         "error": null,
-        "antiguedad_min": 42,
+        "antiguedad_min": 379,
         "descartados_por_gancho": 0
       },
       {
