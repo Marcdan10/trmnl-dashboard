@@ -2,16 +2,25 @@
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
   "modo": "ultimas",
-  "generado": "2026-12-31T17:10:08+02:00",
+  "generado": "2026-12-31T23:28:23+02:00",
   "titulares": [
     {
-      "titular": "Atención Primaria respira con la propuesta de derivación de tareas administrativas: \"Todo el mundo gana\"",
+      "titular": "Cuidar sin romperse: la profesión sanitaria reclama mejores plantillas, más especialidades y mayor estabilidad para 2027",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T16:14:54+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261231/atencion-primaria-respira-con-la-propuesta-de-derivacion-tareas-administrativas-todo-el-mundo-gana/369506_0.html"
+      "fecha": "2026-12-31T18:32:09+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/20261231/cuidar-sin-romperse-la-profesion-sanitaria-reclama-mejores-plantillas-mas-especialidades-mayor-estabilidad-para/368922_0.html"
+    },
+    {
+      "titular": "Adiós a memorizar apuntes en Medicina: el nuevo reto de los futuros médicos será detectar los fallos de la IA clínica",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-31T18:30:10+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/estudiantes/20261231/adios-memorizar-apuntes-en-medicina-el-nuevo-reto-de-los-futuros-medicos-sera-detectar-fallos-la-ia-clinica/369507_0.html"
     },
     {
       "titular": "El consumo de antibióticos varía hasta 4,5 veces según el grupo y la zona básica de salud",
@@ -21,15 +30,6 @@
       "consenso": 1,
       "fecha": "2026-12-31T15:27:53+02:00",
       "enlace": "https://diariofarma.com/2026/12/31/el-consumo-de-antibioticos-varia-hasta-45-veces-segun-el-grupo-y-la-zona-basica-de-salud"
-    },
-    {
-      "titular": "¿Y si la pérdida de fuerza en la vejez empezara en el cerebro y no en el músculo?",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T15:19:15+02:00",
-      "enlace": "https://www.redaccionmedica.com/longevidad/20261231/si-la-perdida-de-fuerza-en-vejez-empezara-el-cerebro-no-musculo/369386_0.html"
     },
     {
       "titular": "La escalada gripal impulsa los ingresos por infección grave al final de diciembre",
@@ -59,13 +59,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/hitos-marcado-transformacion-farmacia-2026/"
     },
     {
-      "titular": "Rebelión veterinaria contra las agresiones: \"Lo malo de verdad viene cuando te ponen una navaja en la mesa\"",
+      "titular": "¿Cuánto cobrarán los médicos y enfermeras a partir del 1 de enero de 2027? Así se aplica su subida salarial",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T15:15:52+02:00",
-      "enlace": "https://www.redaccionmedica.com/salud-animal/20261231/rebelion-veterinaria-contra-las-agresiones-lo-malo-de-verdad-viene-cuando-te-ponen-una-navaja-en-la-mesa/369312_0.html"
+      "fecha": "2026-12-31T17:06:19+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/20261231/cuanto-cobraran-los-medicos-enfermeras-partir-del-de-enero-asi-se-aplica-su-subida-salarial/369440_0.html"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 55,
+    "antiguedad_minima_min": 296,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 102,
+        "antiguedad_min": 480,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 1336,
+        "antiguedad_min": 1714,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 55,
+        "antiguedad_min": 296,
         "descartados_por_gancho": 1
       },
       {
