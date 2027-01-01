@@ -1,26 +1,26 @@
 {
   "pantalla": "deportes",
   "titulo": "Deportes",
-  "modo": "portadas",
-  "generado": "2027-01-01T11:31:24+02:00",
+  "modo": "ultimas",
+  "generado": "2027-01-01T19:52:47+02:00",
   "titulares": [
     {
-      "titular": "Paolo Galbiati entrenará al Barça hasta 2029, a falta de confirmación oficial",
+      "titular": "Adrián, veterinario: \"El uso de perfumes hace que cambie la comunicación del perro con sus congéneres\"",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T09:49:58+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20270101/1004268818/paolo-galbiati-entrenara-barca-2029-falta-confirmacion-oficial.html"
+      "fecha": "2027-01-01T19:08:16+02:00",
+      "enlace": "https://www.mundodeportivo.com/elotromundo/mascotas/20270101/1004268934/adrian-conde-veterinario-perro-huele-determinada-manera-perfumes-cambiar-comunicacion-congeneres-pjm-dct.html"
     },
     {
-      "titular": "Relevo traumático: el Barça sigue estudiando la destitución de Sekulic",
+      "titular": "Soler se cae de la convocatoria de la Real",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T18:08:48+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261231/1004268730/relevo-traumatico-barca-sigue-estudiando-destitucion-sekulic.html"
+      "fecha": "2027-01-01T19:05:15+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/real-sociedad/20270101/1004268933/soler-cae-convocatoria-real.html"
     },
     {
       "titular": "Quesos El Hidalgo Manzanares saca el sexto billete para la Copa de España de S. M. El Rey",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/premier-league/2026/12/30/arbeloa-luchador-estare-listo-proxima-batalla.html"
     },
     {
-      "titular": "La indiscreción de la pareja de Galbiatti: confirma el acuerdo con el Barça",
+      "titular": "Ya hay árbitras para la Copa de Campeones femenina del Barcelona en Miami",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T11:23:11+02:00",
-      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20270101/1004268830/pareja-galbiatti-confirma-acuerdo-barca-hay-suenos-parecen-lejanos-dia-realidad-hoy-idioma-blaugrana.html"
+      "fecha": "2027-01-01T18:56:12+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268932/hay-arbitras-copa-campeones-femenina-barcelona-miami.html"
     },
     {
-      "titular": "Así pasaron el Fin de Año los jugadores del Barça con fiesta de Szczesny y Lewandowski",
+      "titular": "Llega el maxiscooter GT español de gran autonomía, con hueco para dos cascos y a precio muy, muy ajustado",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T09:59:58+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268820/asi-pasaron-ano-jugadores-barca-fiesta-szczesny-lewandowski.html"
+      "fecha": "2027-01-01T18:30:00+02:00",
+      "enlace": "https://www.mundodeportivo.com/solomoto/electricas/20270101/1004267903/llega-maxiscooter-espanol-gran-autonomia-hueco-dos-cascos-precio-ajustado.html"
     },
     {
-      "titular": "Fin de Año de Laporta en Dubai con Jorge Mendes",
+      "titular": "Tragedia en el fútbol: muere Arthur Sales a los 24 años, cuyo último partido fue ante el PSG",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T17:23:31+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268712/ano-laporta-dubai.html"
+      "fecha": "2027-01-01T18:28:03+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/internacional/20270101/1004268925/tragedia-futbol-muere-arthur-sales-24-anos-cuyo-ultimo-partido-psg.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 8,
+    "antiguedad_minima_min": 44,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 58,
         "error": null,
-        "antiguedad_min": 2094,
+        "antiguedad_min": 2595,
         "descartados_por_gancho": 19
       },
       {
@@ -99,10 +99,10 @@
         "medio": "Mundo Deportivo",
         "url": "https://www.mundodeportivo.com/rss/home.xml",
         "ok": true,
-        "items": 152,
+        "items": 154,
         "error": null,
-        "antiguedad_min": 8,
-        "descartados_por_gancho": 6
+        "antiguedad_min": 44,
+        "descartados_por_gancho": 5
       },
       {
         "medio": "Sport",

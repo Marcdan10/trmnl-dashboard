@@ -1,9 +1,27 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "portadas",
-  "generado": "2027-01-01T11:31:30+02:00",
+  "modo": "ultimas",
+  "generado": "2027-01-01T19:53:11+02:00",
   "titulares": [
+    {
+      "titular": "2027, el año del ultimátum sanitario: las profesiones exigen al Gobierno rescatar el Estatuto Marco, la Ley del Medicamento y la LOPS",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2027-01-01T18:31:19+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/20270101/el-ano-del-ultimatum-sanitario-las-profesiones-exigen-al-gobierno-rescatar-estatuto-marco-la-ley-medicamento-lops/368912_0.html"
+    },
+    {
+      "titular": "Los decanos de Medicina dicen \"no\" a la evaluación única: \"La empatía y la práctica no caben en un test\"",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2027-01-01T16:51:19+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/estudiantes/20270101/los-decanos-de-medicina-dicen-no-la-evaluacion-unica-la-empatia-practica-caben-en-un-test/369315_0.html"
+    },
     {
       "titular": "El consumo de antibióticos varía hasta 4,5 veces según el grupo y la zona básica de salud",
       "medios": [
@@ -12,24 +30,6 @@
       "consenso": 1,
       "fecha": "2026-12-31T15:27:53+02:00",
       "enlace": "https://diariofarma.com/2026/12/31/el-consumo-de-antibioticos-varia-hasta-45-veces-segun-el-grupo-y-la-zona-basica-de-salud"
-    },
-    {
-      "titular": "La CIPM ya tiene calendario para 2027: consulta aquí la fecha de las reuniones",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T18:53:37+02:00",
-      "enlace": "https://elglobalfarma.com/industria/cipm-calendario-2027-consulta-fecha-reuniones/"
-    },
-    {
-      "titular": "¿Caerá el sueldo médico con los 30.000 extranjeros homologados?: \"El problema vendrá cuando desaparezca la prioridad del especialista\"",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2027-01-01T11:07:35+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/medicina/20270101/caera-el-sueldo-medico-con-los-extranjeros-homologados-el-problema-vendra-cuando-desaparezca-la-prioridad-del-especialista/369167_0.html"
     },
     {
       "titular": "La escalada gripal impulsa los ingresos por infección grave al final de diciembre",
@@ -41,43 +41,44 @@
       "enlace": "https://diariofarma.com/2026/12/30/la-escalada-gripal-impulsa-los-ingresos-por-infeccion-grave-al-final-de-diciembre"
     },
     {
-      "titular": "Los hitos que han marcado la transformación de la Farmacia este 2026",
-      "medios": [
-        "El Global"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T18:06:04+02:00",
-      "enlace": "https://elglobalfarma.com/farmacia/hitos-marcado-transformacion-farmacia-2026/"
-    },
-    {
-      "titular": "Muface encara el último año de su concierto con un enero decisivo para el trasvase hacia la sanidad pública",
+      "titular": "El sprint decisivo hacia el MIR: por qué entrenarse con exámenes pasados rinde más que memorizar",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T06:00:00+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/muface/20270101/muface-encara-el-ultimo-ano-de-su-concierto-con-un-enero-decisivo-para-trasvase-hacia-la-sanidad-publica/368316_0.html"
+      "fecha": "2027-01-01T15:03:03+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/mir/20270101/el-sprint-decisivo-hacia-el-mir-por-que-entrenarse-con-examenes-pasados-rinde-mas-memorizar/369374_0.html"
     },
     {
-      "titular": "C. Valenciana: Los PAC dispensarán medicación en pueblos cuya farmacia quede exenta de guardia",
+      "titular": "El 'trabajo invisible' de los MIR: así afecta la carga oculta de los hospitales a su formación y a su salud mental",
       "medios": [
-        "Diariofarma"
+        "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T19:23:16+02:00",
-      "enlace": "https://diariofarma.com/2026/12/30/c-valenciana-los-pac-dispensaran-medicacion-urgente-en-pueblos-cuya-farmacia-quede-exenta-de-guardia"
+      "fecha": "2027-01-01T13:22:55+02:00",
+      "enlace": "https://www.redaccionmedica.com/formacion/mir/20270101/el-trabajo-invisible-de-los-mir-asi-afecta-la-carga-oculta-hospitales-su-formacion-salud-mental/369510_0.html"
+    },
+    {
+      "titular": "Los profesionales de la sanidad privada urgen a Feijóo: “No se puede pedir vocación sin unas condiciones dignas”",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2027-01-01T13:08:16+02:00",
+      "enlace": "https://www.redaccionmedica.com/empresas/sanidad-privada/20270101/los-profesionales-de-la-sanidad-privada-urgen-feijoo-no-se-puede-pedir-vocacion-sin-unas-condiciones-dignas/368380_0.html"
     }
   ],
   "salud": {
     "feeds_totales": 7,
-    "feeds_ok": 3,
+    "feeds_ok": 2,
     "feeds_caidos": [
+      "El Global",
       "PMFarma",
       "AEMPS",
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 23,
+    "antiguedad_minima_min": 81,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,17 +86,16 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 1203,
+        "antiguedad_min": 1704,
         "descartados_por_gancho": 0
       },
       {
         "medio": "El Global",
         "url": "https://elglobal.es/feed/",
-        "ok": true,
-        "items": 10,
-        "error": null,
-        "antiguedad_min": 2437,
-        "descartados_por_gancho": 0
+        "ok": false,
+        "items": 0,
+        "error": "URLError: <urlopen error timed out>",
+        "antiguedad_min": null
       },
       {
         "medio": "Redacción Médica",
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 28,
         "error": null,
-        "antiguedad_min": 23,
+        "antiguedad_min": 81,
         "descartados_por_gancho": 2
       },
       {
