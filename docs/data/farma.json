@@ -1,27 +1,9 @@
 {
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
-  "modo": "ultimas",
-  "generado": "2026-12-31T23:28:23+02:00",
+  "modo": "portadas",
+  "generado": "2027-01-01T03:59:38+02:00",
   "titulares": [
-    {
-      "titular": "Cuidar sin romperse: la profesión sanitaria reclama mejores plantillas, más especialidades y mayor estabilidad para 2027",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T18:32:09+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/20261231/cuidar-sin-romperse-la-profesion-sanitaria-reclama-mejores-plantillas-mas-especialidades-mayor-estabilidad-para/368922_0.html"
-    },
-    {
-      "titular": "Adiós a memorizar apuntes en Medicina: el nuevo reto de los futuros médicos será detectar los fallos de la IA clínica",
-      "medios": [
-        "Redacción Médica"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T18:30:10+02:00",
-      "enlace": "https://www.redaccionmedica.com/formacion/estudiantes/20261231/adios-memorizar-apuntes-en-medicina-el-nuevo-reto-de-los-futuros-medicos-sera-detectar-fallos-la-ia-clinica/369507_0.html"
-    },
     {
       "titular": "El consumo de antibióticos varía hasta 4,5 veces según el grupo y la zona básica de salud",
       "medios": [
@@ -30,15 +12,6 @@
       "consenso": 1,
       "fecha": "2026-12-31T15:27:53+02:00",
       "enlace": "https://diariofarma.com/2026/12/31/el-consumo-de-antibioticos-varia-hasta-45-veces-segun-el-grupo-y-la-zona-basica-de-salud"
-    },
-    {
-      "titular": "La escalada gripal impulsa los ingresos por infección grave al final de diciembre",
-      "medios": [
-        "Diariofarma"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-30T19:56:22+02:00",
-      "enlace": "https://diariofarma.com/2026/12/30/la-escalada-gripal-impulsa-los-ingresos-por-infeccion-grave-al-final-de-diciembre"
     },
     {
       "titular": "La CIPM ya tiene calendario para 2027: consulta aquí la fecha de las reuniones",
@@ -50,6 +23,24 @@
       "enlace": "https://elglobalfarma.com/industria/cipm-calendario-2027-consulta-fecha-reuniones/"
     },
     {
+      "titular": "Cuidar sin romperse: la profesión sanitaria reclama mejores plantillas, más especialidades y mayor estabilidad para 2027",
+      "medios": [
+        "Redacción Médica"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-31T18:32:09+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/20261231/cuidar-sin-romperse-la-profesion-sanitaria-reclama-mejores-plantillas-mas-especialidades-mayor-estabilidad-para/368922_0.html"
+    },
+    {
+      "titular": "La escalada gripal impulsa los ingresos por infección grave al final de diciembre",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-30T19:56:22+02:00",
+      "enlace": "https://diariofarma.com/2026/12/30/la-escalada-gripal-impulsa-los-ingresos-por-infeccion-grave-al-final-de-diciembre"
+    },
+    {
       "titular": "Los hitos que han marcado la transformación de la Farmacia este 2026",
       "medios": [
         "El Global"
@@ -59,13 +50,22 @@
       "enlace": "https://elglobalfarma.com/farmacia/hitos-marcado-transformacion-farmacia-2026/"
     },
     {
-      "titular": "¿Cuánto cobrarán los médicos y enfermeras a partir del 1 de enero de 2027? Así se aplica su subida salarial",
+      "titular": "La rigidez administrativa lastra la reacción de los hospitales públicos ante grandes emergencias",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T17:06:19+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/20261231/cuanto-cobraran-los-medicos-enfermeras-partir-del-de-enero-asi-se-aplica-su-subida-salarial/369440_0.html"
+      "fecha": "2026-12-31T17:04:46+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261231/la-rigidez-administrativa-lastra-la-reaccion-de-los-hospitales-publicos-ante-grandes-emergencias/369289_0.html"
+    },
+    {
+      "titular": "C. Valenciana: Los PAC dispensarán medicación en pueblos cuya farmacia quede exenta de guardia",
+      "medios": [
+        "Diariofarma"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-30T19:23:16+02:00",
+      "enlace": "https://diariofarma.com/2026/12/30/c-valenciana-los-pac-dispensaran-medicacion-urgente-en-pueblos-cuya-farmacia-quede-exenta-de-guardia"
     }
   ],
   "salud": {
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 296,
+    "antiguedad_minima_min": 567,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 480,
+        "antiguedad_min": 751,
         "descartados_por_gancho": 0
       },
       {
@@ -94,7 +94,7 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 1714,
+        "antiguedad_min": 1985,
         "descartados_por_gancho": 0
       },
       {
@@ -103,7 +103,7 @@
         "ok": true,
         "items": 29,
         "error": null,
-        "antiguedad_min": 296,
+        "antiguedad_min": 567,
         "descartados_por_gancho": 1
       },
       {

@@ -1,17 +1,17 @@
 {
   "pantalla": "generales",
   "titulo": "Titulares",
-  "modo": "ultimas",
-  "generado": "2026-12-31T23:28:12+02:00",
+  "modo": "portadas",
+  "generado": "2027-01-01T03:59:30+02:00",
   "titulares": [
     {
-      "titular": "La San Silvestre llora a Sabugueiro y celebra a Marta García, ya tricampeona en Vallecas",
+      "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
       "medios": [
-        "El País"
+        "RTVE"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T22:51:15+02:00",
-      "enlace": "https://elpais.com/deportes/2026-12-31/la-san-silvestre-llora-a-sabugueiro-y-celebra-a-marta-garcia-ya-tricampeona-en-vallecas.html"
+      "fecha": "2022-06-10T01:05:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
       "titular": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
@@ -23,49 +23,49 @@
       "enlace": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
     },
     {
-      "titular": "Juanma Moreno pide derribar los muros en su mensaje de Nochevieja: «2027 debe ser de reconciliación social y política»",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T22:37:30+02:00",
-      "enlace": "https://www.abc.es/espana/andalucia/juanma-moreno-pide-batir-muros-mensaje-nochevieja-20261231210230-nts.html"
-    },
-    {
-      "titular": "Gressier arrasa y Marta García hace triplete en la San Silvestre Vallecana",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T22:31:04+02:00",
-      "enlace": "https://www.abc.es/deportes/gressier-arrasa-marta-garcia-triplete-san-silvestre-20261231212427-nt.html"
-    },
-    {
-      "titular": "Trump dice que su gobierno está trabajando para sacar a los estadounidenses de Cuba",
+      "titular": "La mujer-lámpara y el trío parlanchín",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T21:43:50+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261231/11720426/trump-dice-gobierno-esta-trabajando-sacar-estadounidenses-cuba.html"
+      "fecha": "2027-01-01T02:17:50+02:00",
+      "enlace": "https://www.lavanguardia.com/television/20270101/11720457/mujer-lampara-trio-parlanchin.html"
     },
     {
-      "titular": "Macron defiende sus diez años de mandato: “La historia juzgará”",
-      "medios": [
-        "La Vanguardia"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T21:34:02+02:00",
-      "enlace": "https://www.lavanguardia.com/internacional/20261231/11720417/macron-defiende-diez-anos-mandato-historia-juzgara.html"
-    },
-    {
-      "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
+      "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
       "medios": [
         "RTVE"
       ],
       "consenso": 1,
-      "fecha": "2022-06-10T01:05:00+02:00",
-      "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
+      "fecha": "2022-06-10T00:03:00+02:00",
+      "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
+    },
+    {
+      "titular": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
+      "medios": [
+        "El País"
+      ],
+      "consenso": 1,
+      "fecha": "2026-12-30T23:11:33+02:00",
+      "enlace": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html"
+    },
+    {
+      "titular": "El vestido de Nochevieja de Sílvia Abril: 50 metros de plumas y una piedra preciosa azul con diamantes",
+      "medios": [
+        "La Vanguardia"
+      ],
+      "consenso": 1,
+      "fecha": "2027-01-01T00:40:00+02:00",
+      "enlace": "https://www.lavanguardia.com/magazine/moda/20261231/11718980/vestido-nochevieja-silvia-abril-50-metros-plumas-piedra-preciosa-azul-diamantes.html"
+    },
+    {
+      "titular": "Huelga de guionistas en televisión",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2027-01-01T03:36:31+02:00",
+      "enlace": "https://www.abc.es/opinion/rebeca-argudo-huelga-guionistas-television-20270101023547-nt.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 36,
+    "antiguedad_minima_min": 22,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2398943,
+        "antiguedad_min": 2399214,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +97,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 148,
+        "items": 151,
         "error": null,
-        "antiguedad_min": 36,
+        "antiguedad_min": 35,
         "descartados_por_gancho": 5
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 129,
+        "items": 127,
         "error": null,
-        "antiguedad_min": 104,
-        "descartados_por_gancho": 16
+        "antiguedad_min": 93,
+        "descartados_por_gancho": 14
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 23,
         "error": null,
-        "antiguedad_min": 50,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 22,
+        "descartados_por_gancho": 2
       }
     ]
   }
