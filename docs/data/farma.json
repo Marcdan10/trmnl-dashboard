@@ -2,7 +2,7 @@
   "pantalla": "farma",
   "titulo": "Farma y sanidad",
   "modo": "portadas",
-  "generado": "2027-01-01T03:59:38+02:00",
+  "generado": "2027-01-01T11:31:30+02:00",
   "titulares": [
     {
       "titular": "El consumo de antibióticos varía hasta 4,5 veces según el grupo y la zona básica de salud",
@@ -23,13 +23,13 @@
       "enlace": "https://elglobalfarma.com/industria/cipm-calendario-2027-consulta-fecha-reuniones/"
     },
     {
-      "titular": "Cuidar sin romperse: la profesión sanitaria reclama mejores plantillas, más especialidades y mayor estabilidad para 2027",
+      "titular": "¿Caerá el sueldo médico con los 30.000 extranjeros homologados?: \"El problema vendrá cuando desaparezca la prioridad del especialista\"",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T18:32:09+02:00",
-      "enlace": "https://www.redaccionmedica.com/profesionales/20261231/cuidar-sin-romperse-la-profesion-sanitaria-reclama-mejores-plantillas-mas-especialidades-mayor-estabilidad-para/368922_0.html"
+      "fecha": "2027-01-01T11:07:35+02:00",
+      "enlace": "https://www.redaccionmedica.com/profesionales/medicina/20270101/caera-el-sueldo-medico-con-los-extranjeros-homologados-el-problema-vendra-cuando-desaparezca-la-prioridad-del-especialista/369167_0.html"
     },
     {
       "titular": "La escalada gripal impulsa los ingresos por infección grave al final de diciembre",
@@ -50,13 +50,13 @@
       "enlace": "https://elglobalfarma.com/farmacia/hitos-marcado-transformacion-farmacia-2026/"
     },
     {
-      "titular": "La rigidez administrativa lastra la reacción de los hospitales públicos ante grandes emergencias",
+      "titular": "Muface encara el último año de su concierto con un enero decisivo para el trasvase hacia la sanidad pública",
       "medios": [
         "Redacción Médica"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T17:04:46+02:00",
-      "enlace": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261231/la-rigidez-administrativa-lastra-la-reaccion-de-los-hospitales-publicos-ante-grandes-emergencias/369289_0.html"
+      "fecha": "2027-01-01T06:00:00+02:00",
+      "enlace": "https://www.redaccionmedica.com/politica/muface/20270101/muface-encara-el-ultimo-ano-de-su-concierto-con-un-enero-decisivo-para-trasvase-hacia-la-sanidad-publica/368316_0.html"
     },
     {
       "titular": "C. Valenciana: Los PAC dispensarán medicación en pueblos cuya farmacia quede exenta de guardia",
@@ -77,7 +77,7 @@
       "EMA",
       "FiercePharma"
     ],
-    "antiguedad_minima_min": 567,
+    "antiguedad_minima_min": 23,
     "detalle": [
       {
         "medio": "Diariofarma",
@@ -85,7 +85,7 @@
         "ok": true,
         "items": 35,
         "error": null,
-        "antiguedad_min": 751,
+        "antiguedad_min": 1203,
         "descartados_por_gancho": 0
       },
       {
@@ -94,17 +94,17 @@
         "ok": true,
         "items": 10,
         "error": null,
-        "antiguedad_min": 1985,
+        "antiguedad_min": 2437,
         "descartados_por_gancho": 0
       },
       {
         "medio": "Redacción Médica",
         "url": "https://www.redaccionmedica.com/rss/",
         "ok": true,
-        "items": 29,
+        "items": 28,
         "error": null,
-        "antiguedad_min": 567,
-        "descartados_por_gancho": 1
+        "antiguedad_min": 23,
+        "descartados_por_gancho": 2
       },
       {
         "medio": "PMFarma",

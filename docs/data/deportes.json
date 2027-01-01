@@ -2,8 +2,17 @@
   "pantalla": "deportes",
   "titulo": "Deportes",
   "modo": "portadas",
-  "generado": "2027-01-01T03:59:33+02:00",
+  "generado": "2027-01-01T11:31:24+02:00",
   "titulares": [
+    {
+      "titular": "Paolo Galbiati entrenará al Barça hasta 2029, a falta de confirmación oficial",
+      "medios": [
+        "Mundo Deportivo"
+      ],
+      "consenso": 1,
+      "fecha": "2027-01-01T09:49:58+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20270101/1004268818/paolo-galbiati-entrenara-barca-2029-falta-confirmacion-oficial.html"
+    },
     {
       "titular": "Relevo traumático: el Barça sigue estudiando la destitución de Sekulic",
       "medios": [
@@ -12,15 +21,6 @@
       "consenso": 1,
       "fecha": "2026-12-31T18:08:48+02:00",
       "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20261231/1004268730/relevo-traumatico-barca-sigue-estudiando-destitucion-sekulic.html"
-    },
-    {
-      "titular": "Se confirma la lesión de Courtois y el tiempo que estará de baja",
-      "medios": [
-        "Mundo Deportivo"
-      ],
-      "consenso": 1,
-      "fecha": "2026-12-31T15:08:10+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268684/confirma-lesion-courtois-estara-baja.html"
     },
     {
       "titular": "Quesos El Hidalgo Manzanares saca el sexto billete para la Copa de España de S. M. El Rey",
@@ -41,31 +41,31 @@
       "enlace": "https://www.marca.com/futbol/premier-league/2026/12/30/arbeloa-luchador-estare-listo-proxima-batalla.html"
     },
     {
-      "titular": "Los otros derbis de los debutantes culés",
+      "titular": "La indiscreción de la pareja de Galbiatti: confirma el acuerdo con el Barça",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T16:14:01+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268698/otros-derbis-debutantes-cules.html"
+      "fecha": "2027-01-01T11:23:11+02:00",
+      "enlace": "https://www.mundodeportivo.com/baloncesto/acb/20270101/1004268830/pareja-galbiatti-confirma-acuerdo-barca-hay-suenos-parecen-lejanos-dia-realidad-hoy-idioma-blaugrana.html"
     },
     {
-      "titular": "Fichaje de fin de año en el Madrid",
+      "titular": "Así pasaron el Fin de Año los jugadores del Barça con fiesta de Szczesny y Lewandowski",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T19:10:08+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268749/fichaje-ano-madrid.html"
+      "fecha": "2027-01-01T09:59:58+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268820/asi-pasaron-ano-jugadores-barca-fiesta-szczesny-lewandowski.html"
     },
     {
-      "titular": "¡Endrick, KO, y podría decir adiós a la temporada!",
+      "titular": "Fin de Año de Laporta en Dubai con Jorge Mendes",
       "medios": [
         "Mundo Deportivo"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T19:36:27+02:00",
-      "enlace": "https://www.mundodeportivo.com/futbol/real-madrid/20261231/1004268755/endrick-ko-decir-adios-temporada.html"
+      "fecha": "2026-12-31T17:23:31+02:00",
+      "enlace": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268712/ano-laporta-dubai.html"
     }
   ],
   "salud": {
@@ -75,7 +75,7 @@
       "Sport",
       "NBA"
     ],
-    "antiguedad_minima_min": 366,
+    "antiguedad_minima_min": 8,
     "detalle": [
       {
         "medio": "Marca",
@@ -83,7 +83,7 @@
         "ok": true,
         "items": 58,
         "error": null,
-        "antiguedad_min": 1642,
+        "antiguedad_min": 2094,
         "descartados_por_gancho": 19
       },
       {
@@ -101,8 +101,8 @@
         "ok": true,
         "items": 152,
         "error": null,
-        "antiguedad_min": 366,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 8,
+        "descartados_por_gancho": 6
       },
       {
         "medio": "Sport",

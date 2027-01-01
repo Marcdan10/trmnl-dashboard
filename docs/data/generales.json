@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2027-01-01T03:59:30+02:00",
+  "generado": "2027-01-01T11:31:18+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,22 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+      "titular": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-31T22:50:41+02:00",
-      "enlace": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+      "fecha": "2027-01-01T06:45:01+02:00",
+      "enlace": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html"
     },
     {
-      "titular": "La mujer-lámpara y el trío parlanchín",
+      "titular": "Año nuevo, precios nuevos: lo que sube y lo que baja en 2027",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T02:17:50+02:00",
-      "enlace": "https://www.lavanguardia.com/television/20270101/11720457/mujer-lampara-trio-parlanchin.html"
+      "fecha": "2027-01-01T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html"
+    },
+    {
+      "titular": "Sorteo del Cupón Extra de Navidad: la ONCE reparte 90 premios de 600.000 euros",
+      "medios": [
+        "ABC"
+      ],
+      "consenso": 1,
+      "fecha": "2027-01-01T11:23:32+02:00",
+      "enlace": "https://www.abc.es/loterias/once/sorteo-cupon-extra-navidad-once-hoy-directo-20270101093000-di.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -41,31 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
+      "titular": "2026 termina con 52 mujeres asesinadas en un año marcado por la llegada del negacionismo al Gobierno",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2026-12-30T23:11:33+02:00",
-      "enlace": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html"
+      "fecha": "2027-01-01T06:30:01+02:00",
+      "enlace": "https://elpais.com/sociedad/2027-01-01/2026-termina-con-52-mujeres-asesinadas-en-un-ano-marcado-por-la-llegada-del-negacionismo-al-gobierno.html"
     },
     {
-      "titular": "El vestido de Nochevieja de Sílvia Abril: 50 metros de plumas y una piedra preciosa azul con diamantes",
+      "titular": "La jubilación cambia desde hoy: los años que tendrás que cotizar para retirarte a los 65",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T00:40:00+02:00",
-      "enlace": "https://www.lavanguardia.com/magazine/moda/20261231/11718980/vestido-nochevieja-silvia-abril-50-metros-plumas-piedra-preciosa-azul-diamantes.html"
-    },
-    {
-      "titular": "Huelga de guionistas en televisión",
-      "medios": [
-        "ABC"
-      ],
-      "consenso": 1,
-      "fecha": "2027-01-01T03:36:31+02:00",
-      "enlace": "https://www.abc.es/opinion/rebeca-argudo-huelga-guionistas-television-20270101023547-nt.html"
+      "fecha": "2027-01-01T07:00:00+02:00",
+      "enlace": "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 22,
+    "antiguedad_minima_min": 7,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2399214,
+        "antiguedad_min": 2399666,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +97,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 151,
+        "items": 136,
         "error": null,
-        "antiguedad_min": 35,
-        "descartados_por_gancho": 5
+        "antiguedad_min": 36,
+        "descartados_por_gancho": 2
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 127,
+        "items": 120,
         "error": null,
-        "antiguedad_min": 93,
-        "descartados_por_gancho": 14
+        "antiguedad_min": 43,
+        "descartados_por_gancho": 15
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 23,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 22,
-        "descartados_por_gancho": 2
+        "antiguedad_min": 7,
+        "descartados_por_gancho": 1
       }
     ]
   }
