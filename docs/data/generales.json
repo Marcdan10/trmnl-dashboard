@@ -2,7 +2,7 @@
   "pantalla": "generales",
   "titulo": "Titulares",
   "modo": "portadas",
-  "generado": "2027-01-02T01:07:44+02:00",
+  "generado": "2027-01-02T05:35:12+02:00",
   "titulares": [
     {
       "titular": "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
@@ -14,31 +14,31 @@
       "enlace": "http://www.rtve.es/noticias/20220610/tres-muertos-tres-heridos-nuevo-tiroteo-masivo-estados-unidos/2372502.shtml"
     },
     {
-      "titular": "Cuba celebra 68 años de Revolución bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+      "titular": "Estados Unidos e Israel lanzan una nueva ola de ataques contra Irán",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T19:44:51+02:00",
-      "enlace": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html"
+      "fecha": "2027-01-02T04:41:36+02:00",
+      "enlace": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
     },
     {
-      "titular": "La jubilación cambia desde hoy en España: los años que tendrás que cotizar para retirarte a los 65",
+      "titular": "Estados Unidos e Israel vuelven a atacar Irán",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T07:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html"
+      "fecha": "2027-01-02T01:00:20+02:00",
+      "enlace": "https://www.lavanguardia.com/internacional/20270102/11720820/medios-estatales-iranies-informan-explosiones-teheran-mashhad.html"
     },
     {
-      "titular": "Un terremoto de magnitud 3,3 con epicentro en Ogíjares sacude Granada y otras localidades cercanas",
+      "titular": "Roger Hinojo, el heredero de Jarque: «Sarabia nos ha ayudado a aumentar la competitividad»",
       "medios": [
         "ABC"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T22:08:01+02:00",
-      "enlace": "https://www.abc.es/espana/andalucia/granada/terremoto-magnitud-epicentro-ogijares-sacude-granada-localidades-20270101210124-nts.html"
+      "fecha": "2027-01-02T04:31:52+02:00",
+      "enlace": "https://www.abc.es/deportes/futbol/roger-hinojo-heredero-jarque-desafia-barca-sentimiento-20270102023105-nt.html"
     },
     {
       "titular": "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
@@ -50,22 +50,22 @@
       "enlace": "http://www.rtve.es/noticias/20220610/ucrania-rusia-ultima-hora-guerra-zelenski-anuncia-nuevas-sanciones-contra-putin-principales-aliados-kremlin/2372402.shtml"
     },
     {
-      "titular": "Cuba admite que fabricaba drones en la base atacada por EE UU, pero solo de carácter “defensivo”",
+      "titular": "Trump justifica el ataque y acusa a Irán de desarrollar armas químicas",
       "medios": [
         "El País"
       ],
       "consenso": 1,
-      "fecha": "2027-01-01T19:32:52+02:00",
-      "enlace": "https://elpais.com/america/2027-01-01/cuba-admite-que-fabricaba-drones-en-la-base-atacada-por-ee-uu-pero-solo-de-caracter-defensivo.html"
+      "fecha": "2027-01-02T04:35:20+02:00",
+      "enlace": "https://elpais.com/us/2027-01-02/trump-justifica-el-ataque-y-acusa-a-iran-de-desarrollar-armas-quimicas.html"
     },
     {
-      "titular": "Año nuevo, precios nuevos: lo que sube y lo que baja en 2027",
+      "titular": "El precio supremo que muchas mujeres todavía pagan por quitarse el velo",
       "medios": [
         "La Vanguardia"
       ],
       "consenso": 1,
       "fecha": "2027-01-01T07:00:00+02:00",
-      "enlace": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html"
+      "enlace": "https://www.lavanguardia.com/internacional/20270101/11720391/precio-supremo-muchas-mujeres-todavia-pagan-quitarse-velo-iran.html"
     }
   ],
   "salud": {
@@ -74,7 +74,7 @@
     "feeds_caidos": [
       "EFE"
     ],
-    "antiguedad_minima_min": 79,
+    "antiguedad_minima_min": 53,
     "detalle": [
       {
         "medio": "RTVE",
@@ -82,7 +82,7 @@
         "ok": true,
         "items": 40,
         "error": null,
-        "antiguedad_min": 2400482,
+        "antiguedad_min": 2400750,
         "descartados_por_gancho": 0
       },
       {
@@ -97,28 +97,28 @@
         "medio": "El País",
         "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
         "ok": true,
-        "items": 141,
+        "items": 140,
         "error": null,
-        "antiguedad_min": 79,
+        "antiguedad_min": 53,
         "descartados_por_gancho": 2
       },
       {
         "medio": "La Vanguardia",
         "url": "https://www.lavanguardia.com/rss/home.xml",
         "ok": true,
-        "items": 124,
+        "items": 128,
         "error": null,
-        "antiguedad_min": 90,
-        "descartados_por_gancho": 12
+        "antiguedad_min": 111,
+        "descartados_por_gancho": 14
       },
       {
         "medio": "ABC",
         "url": "https://www.abc.es/rss/2.0/portada/",
         "ok": true,
-        "items": 25,
+        "items": 24,
         "error": null,
-        "antiguedad_min": 179,
-        "descartados_por_gancho": 0
+        "antiguedad_min": 63,
+        "descartados_por_gancho": 1
       }
     ]
   }
